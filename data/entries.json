@@ -39,6 +39,11 @@
       "id": "developer-tools",
       "en": "Developer tools",
       "ru": "Инструменты разработчика"
+    },
+    {
+      "id": "rich-text-editors",
+      "en": "Rich-text editors",
+      "ru": "Редакторы форматированного текста"
     }
   ],
   "entries": [
@@ -1816,6 +1821,314 @@
         "pushed_at": "2026-12-01T03:13:59+00:00"
       },
       "link_state": "ok"
+    },
+    {
+      "id": "prosemirror",
+      "name": "ProseMirror",
+      "category": "rich-text-editors",
+      "url": "https://code.haverbeke.berlin/prosemirror/prosemirror",
+      "description": {
+        "en": "Schema-driven editor toolkit; upstream moved off GitHub.",
+        "ru": "Редактор со схемами документов; разработка переехала с GitHub."
+      },
+      "crdt": "optional",
+      "sync": {
+        "en": "Central steps / CRDT adapters",
+        "ru": "Сервер шагов / CRDT-адаптеры"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/ProseMirror/prosemirror",
+      "kind": "project",
+      "license_source": "https://github.com/ProseMirror/prosemirror/blob/master/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "license_scope": "Toolkit; archived GitHub mirror is not the active upstream"
+    },
+    {
+      "id": "tiptap",
+      "name": "Tiptap",
+      "category": "rich-text-editors",
+      "url": "https://github.com/ueberdosis/tiptap",
+      "description": {
+        "en": "Headless ProseMirror-based editor with optional Yjs collaboration.",
+        "ru": "Headless-редактор на ProseMirror с подключаемой совместной работой через Yjs."
+      },
+      "crdt": "optional",
+      "sync": {
+        "en": "Yjs providers",
+        "ru": "Провайдеры Yjs"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/ueberdosis/tiptap",
+      "kind": "project",
+      "license_source": "https://github.com/ueberdosis/tiptap/blob/main/LICENSE.md",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "ueberdosis/tiptap",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T12:16:19+00:00"
+      },
+      "license_scope": "Open editor core; paid extensions and services separate"
+    },
+    {
+      "id": "lexical",
+      "name": "Lexical",
+      "category": "rich-text-editors",
+      "url": "https://github.com/meta/lexical",
+      "description": {
+        "en": "Extensible editing framework with Yjs integration for collaborative documents.",
+        "ru": "Расширяемый редактор с интеграцией Yjs для совместных документов."
+      },
+      "crdt": "optional",
+      "sync": {
+        "en": "Yjs integration",
+        "ru": "Интеграция Yjs"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/meta/lexical",
+      "kind": "project",
+      "license_source": "https://github.com/meta/lexical/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "meta/lexical",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T13:18:50+00:00"
+      }
+    },
+    {
+      "id": "slate",
+      "name": "Slate",
+      "category": "rich-text-editors",
+      "url": "https://github.com/ianstormtaylor/slate",
+      "description": {
+        "en": "React editing framework with a collaboration-ready nested document model.",
+        "ru": "Фреймворк редактирования на React с вложенной моделью для совместной работы."
+      },
+      "crdt": "optional",
+      "sync": {
+        "en": "External binding",
+        "ru": "Внешний адаптер"
+      },
+      "license": "MIT",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://docs.slatejs.org/",
+      "kind": "project",
+      "license_source": "https://github.com/ianstormtaylor/slate/blob/main/packages/slate/package.json",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "ianstormtaylor/slate",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T00:32:06+00:00"
+      }
+    },
+    {
+      "id": "quill",
+      "name": "Quill",
+      "category": "rich-text-editors",
+      "url": "https://github.com/slab/quill",
+      "description": {
+        "en": "Rich-text editor using Delta; compatible with the y-quill adapter.",
+        "ru": "Редактор на модели Delta, совместимый с адаптером y-quill."
+      },
+      "crdt": "optional",
+      "sync": {
+        "en": "External binding",
+        "ru": "Внешний адаптер"
+      },
+      "license": "BSD-3-Clause",
+      "stage": "active",
+      "status": "stale",
+      "source": "https://github.com/slab/quill",
+      "kind": "project",
+      "license_source": "https://github.com/slab/quill/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "slab/quill",
+      "github": {
+        "archived": false,
+        "pushed_at": "2025-07-25T06:09:23+00:00"
+      }
+    },
+    {
+      "id": "blocknote",
+      "name": "BlockNote",
+      "category": "rich-text-editors",
+      "url": "https://github.com/TypeCellOS/BlockNote",
+      "description": {
+        "en": "React block editor with Yjs collaboration; persistence and providers configurable.",
+        "ru": "Блочный редактор React с Yjs, настраиваемыми провайдерами и сохранением."
+      },
+      "crdt": "optional",
+      "sync": {
+        "en": "Yjs providers",
+        "ru": "Провайдеры Yjs"
+      },
+      "license": "MPL-2.0; XL GPL-3.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://www.blocknotejs.org/docs/features/collaboration",
+      "kind": "project",
+      "license_source": "https://github.com/TypeCellOS/BlockNote/blob/main/README.md",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "TypeCellOS/BlockNote",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T09:01:42+00:00"
+      },
+      "license_scope": "Core MPL-2.0; XL GPL-3.0 or commercial"
+    },
+    {
+      "id": "milkdown",
+      "name": "Milkdown",
+      "category": "rich-text-editors",
+      "url": "https://github.com/Milkdown/milkdown",
+      "description": {
+        "en": "Plugin-based WYSIWYG Markdown editor with an optional Yjs binding.",
+        "ru": "WYSIWYG-редактор Markdown с плагинами и опциональным Yjs-адаптером."
+      },
+      "crdt": "optional",
+      "sync": {
+        "en": "Yjs plugin",
+        "ru": "Плагин Yjs"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/yjs/docs/blob/main/ecosystem/editor-bindings/milkdown.md",
+      "kind": "project",
+      "license_source": "https://github.com/Milkdown/milkdown/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "Milkdown/milkdown",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T13:35:16+00:00"
+      }
+    },
+    {
+      "id": "remirror",
+      "name": "Remirror",
+      "category": "rich-text-editors",
+      "url": "https://github.com/remirror/remirror",
+      "description": {
+        "en": "ProseMirror toolkit for React; separate Yjs extension.",
+        "ru": "Набор инструментов ProseMirror для React с отдельным расширением Yjs."
+      },
+      "crdt": "optional",
+      "sync": {
+        "en": "Yjs extension",
+        "ru": "Расширение Yjs"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://www.remirror.io/docs/extensions/yjs-extension/",
+      "kind": "project",
+      "license_source": "https://github.com/remirror/remirror/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "remirror/remirror",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-11T12:33:42+00:00"
+      }
+    },
+    {
+      "id": "plate",
+      "name": "Plate",
+      "category": "rich-text-editors",
+      "url": "https://github.com/udecode/plate",
+      "description": {
+        "en": "Slate-based editor toolkit with Yjs plugin and optional IndexedDB persistence.",
+        "ru": "Редактор на Slate с Yjs-плагином и опциональным хранением IndexedDB."
+      },
+      "crdt": "optional",
+      "sync": {
+        "en": "Yjs / configurable providers",
+        "ru": "Yjs / подключаемые провайдеры"
+      },
+      "license": "MIT (core)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://platejs.org/docs/yjs",
+      "kind": "project",
+      "license_source": "https://github.com/udecode/plate/blob/next/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "udecode/plate",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T14:14:19+00:00"
+      },
+      "license_scope": "Repository default MIT; package-specific exceptions"
+    },
+    {
+      "id": "ckeditor5",
+      "name": "CKEditor 5",
+      "category": "rich-text-editors",
+      "url": "https://github.com/ckeditor/ckeditor5",
+      "description": {
+        "en": "Structured editor framework; real-time collaboration is a separate commercial feature.",
+        "ru": "Редактор структурированных документов; совместная работа — отдельная коммерческая функция."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "Optional collaboration service",
+        "ru": "Опциональный сервис совместной работы"
+      },
+      "license": "GPL-2.0-or-later OR commercial",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/ckeditor/ckeditor5",
+      "kind": "project",
+      "license_source": "https://github.com/ckeditor/ckeditor5/blob/master/packages/ckeditor5/LICENSE.md",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "ckeditor/ckeditor5",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T07:32:10+00:00"
+      },
+      "license_scope": "CKEditor 5 editor; premium plugins separate"
+    },
+    {
+      "id": "editorjs",
+      "name": "Editor.js",
+      "category": "rich-text-editors",
+      "url": "https://github.com/codex-team/editor.js",
+      "description": {
+        "en": "Block editor that emits JSON; application owns persistence and synchronization.",
+        "ru": "Блочный редактор с JSON-выводом; сохранение и синхронизацию реализует приложение."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Application-managed",
+        "ru": "На стороне приложения"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/codex-team/editor.js",
+      "kind": "project",
+      "license_source": "https://github.com/codex-team/editor.js/blob/next/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "codex-team/editor.js",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-02T10:25:45+00:00"
+      }
     }
   ]
 }

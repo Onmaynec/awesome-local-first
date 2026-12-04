@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**71 записей · 8 категорий.**
+**82 записей · 9 категорий.**
 
 ## Содержание
 
@@ -22,6 +22,7 @@
 - [Хранение и сохранность данных](#storage-persistence) (11)
 - [Приложения](#applications) (10)
 - [Инструменты разработчика](#developer-tools) (8)
+- [Редакторы форматированного текста](#rich-text-editors) (11)
 - [Сравнение движков](docs/comparison.ru.md)
 - [Как дополнить каталог](CONTRIBUTING.md#ru)
 - [План развития](ROADMAP.md)
@@ -162,6 +163,24 @@
 | [sqlite-utils](https://github.com/simonw/sqlite-utils) | CLI и Python-библиотека для просмотра, импорта и преобразования данных SQLite. | n/a | Локальный просмотр | Apache-2.0 | active |
 | [Y-Sweet debugger](https://github.com/jamsocket/y-sweet/tree/main/debugger) | Просмотр содержимого Yjs-документов и состояния присутствия в Y-Sweet. | n/a | Диагностика Y-Sweet | MIT | active |
 | [Yjs Inspector](https://github.com/yjs/yjs-inspector) | Загрузка документа, изучение внутреннего состояния Yjs и экспорт снимка. | n/a | Просмотр документа | MIT | active |
+
+<a id="rich-text-editors"></a>
+
+## Редакторы форматированного текста
+
+| Название | Описание | CRDT | Sync | Лицензия | Статус |
+| --- | --- | --- | --- | --- | --- |
+| [BlockNote](https://github.com/TypeCellOS/BlockNote) | Блочный редактор React с Yjs, настраиваемыми провайдерами и сохранением. | optional | Провайдеры Yjs | MPL-2.0; XL GPL-3.0 | active |
+| [CKEditor 5](https://github.com/ckeditor/ckeditor5) | Редактор структурированных документов; совместная работа — отдельная коммерческая функция. | unknown | Опциональный сервис совместной работы | GPL-2.0-or-later OR commercial | active |
+| [Editor.js](https://github.com/codex-team/editor.js) | Блочный редактор с JSON-выводом; сохранение и синхронизацию реализует приложение. | no | На стороне приложения | Apache-2.0 | active |
+| [Lexical](https://github.com/meta/lexical) | Расширяемый редактор с интеграцией Yjs для совместных документов. | optional | Интеграция Yjs | MIT | active |
+| [Milkdown](https://github.com/Milkdown/milkdown) | WYSIWYG-редактор Markdown с плагинами и опциональным Yjs-адаптером. | optional | Плагин Yjs | MIT | active |
+| [Plate](https://github.com/udecode/plate) | Редактор на Slate с Yjs-плагином и опциональным хранением IndexedDB. | optional | Yjs / подключаемые провайдеры | MIT (core) | active |
+| [ProseMirror](https://code.haverbeke.berlin/prosemirror/prosemirror) | Редактор со схемами документов; разработка переехала с GitHub. | optional | Сервер шагов / CRDT-адаптеры | MIT | active |
+| [Quill](https://github.com/slab/quill) | Редактор на модели Delta, совместимый с адаптером y-quill. | optional | Внешний адаптер | BSD-3-Clause | stale |
+| [Remirror](https://github.com/remirror/remirror) | Набор инструментов ProseMirror для React с отдельным расширением Yjs. | optional | Расширение Yjs | MIT | active |
+| [Slate](https://github.com/ianstormtaylor/slate) | Фреймворк редактирования на React с вложенной моделью для совместной работы. | optional | Внешний адаптер | MIT | beta |
+| [Tiptap](https://github.com/ueberdosis/tiptap) | Headless-редактор на ProseMirror с подключаемой совместной работой через Yjs. | optional | Провайдеры Yjs | MIT | active |
 
 ## Участие
 

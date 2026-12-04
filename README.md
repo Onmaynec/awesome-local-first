@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**71 entries · 8 categories.**
+**82 entries · 9 categories.**
 
 ## Contents
 
@@ -22,6 +22,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Storage & persistence](#storage-persistence) (11)
 - [Applications](#applications) (10)
 - [Developer tools](#developer-tools) (8)
+- [Rich-text editors](#rich-text-editors) (11)
 - [Engine comparison](docs/comparison.md)
 - [Contributing](CONTRIBUTING.md)
 - [Roadmap](ROADMAP.md)
@@ -162,6 +163,24 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [sqlite-utils](https://github.com/simonw/sqlite-utils) | CLI and Python library for inspecting, importing and transforming SQLite data. | n/a | Local inspection | Apache-2.0 | active |
 | [Y-Sweet debugger](https://github.com/jamsocket/y-sweet/tree/main/debugger) | Inspect Yjs document contents and presence from the Y-Sweet project. | n/a | Y-Sweet diagnostics | MIT | active |
 | [Yjs Inspector](https://github.com/yjs/yjs-inspector) | Load a document, examine Yjs internals and export a snapshot. | n/a | Document inspection | MIT | active |
+
+<a id="rich-text-editors"></a>
+
+## Rich-text editors
+
+| Name | Description | CRDT | Sync | License | Status |
+| --- | --- | --- | --- | --- | --- |
+| [BlockNote](https://github.com/TypeCellOS/BlockNote) | React block editor with Yjs collaboration; persistence and providers configurable. | optional | Yjs providers | MPL-2.0; XL GPL-3.0 | active |
+| [CKEditor 5](https://github.com/ckeditor/ckeditor5) | Structured editor framework; real-time collaboration is a separate commercial feature. | unknown | Optional collaboration service | GPL-2.0-or-later OR commercial | active |
+| [Editor.js](https://github.com/codex-team/editor.js) | Block editor that emits JSON; application owns persistence and synchronization. | no | Application-managed | Apache-2.0 | active |
+| [Lexical](https://github.com/meta/lexical) | Extensible editing framework with Yjs integration for collaborative documents. | optional | Yjs integration | MIT | active |
+| [Milkdown](https://github.com/Milkdown/milkdown) | Plugin-based WYSIWYG Markdown editor with an optional Yjs binding. | optional | Yjs plugin | MIT | active |
+| [Plate](https://github.com/udecode/plate) | Slate-based editor toolkit with Yjs plugin and optional IndexedDB persistence. | optional | Yjs / configurable providers | MIT (core) | active |
+| [ProseMirror](https://code.haverbeke.berlin/prosemirror/prosemirror) | Schema-driven editor toolkit; upstream moved off GitHub. | optional | Central steps / CRDT adapters | MIT | active |
+| [Quill](https://github.com/slab/quill) | Rich-text editor using Delta; compatible with the y-quill adapter. | optional | External binding | BSD-3-Clause | stale |
+| [Remirror](https://github.com/remirror/remirror) | ProseMirror toolkit for React; separate Yjs extension. | optional | Yjs extension | MIT | active |
+| [Slate](https://github.com/ianstormtaylor/slate) | React editing framework with a collaboration-ready nested document model. | optional | External binding | MIT | beta |
+| [Tiptap](https://github.com/ueberdosis/tiptap) | Headless ProseMirror-based editor with optional Yjs collaboration. | optional | Yjs providers | MIT | active |
 
 ## Contributing
 
