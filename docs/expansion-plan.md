@@ -139,12 +139,12 @@ adjust the totals if that improves quality.
   and review dates. Existing 71 records are retained and still due for a metadata audit.
 - Added repository-alias checks, metadata validation, resource lifecycle support,
   generated TOC checks and a read-only link check on development branch pushes.
-  Source-URL health and redirect detection remain follow-up work.
+  Source-URL health and redirect detection were left to batch 6.
 - Этап 5: 93 записи, 10 категорий; 22 новых проекта с источниками лицензий и датой проверки.
   Исходные 71 запись сохранены, их метаданные предстоит дополнить.
 - Добавлены проверки алиасов репозиториев и метаданных, классификация ресурсов,
   проверка оглавления и проверка ссылок без записи в ветку разработки. Проверка
-  первоисточников и сетевых редиректов — следующий технический этап.
+  первоисточников и редиректов перенесена на этап 6.
 
 - Batch 6: 115 entries, 12 categories. Added 11 mobile and 11 desktop tools with
   license scope and review dates; expanded the native-storage comparison and
@@ -153,6 +153,13 @@ adjust the totals if that improves quality.
   инструментов с источниками лицензий и датой проверки; дополнены сравнение
   нативных хранилищ и чек-лист жизненного цикла. Локальное хранение без репликации
   явно обозначено.
+- Batch 6 maintenance: check distinct source and license URLs, report redirects
+  without changing project status, retry transient HTTP errors once, and use
+  setup-python v6. Manual review of older entries and redirect collisions is still pending.
+- Сопровождение на этапе 6: отдельные проверки источников и лицензий, отчёт
+  о редиректах, одна повторная попытка при временной ошибке, setup-python v6.
+  Ручная проверка старых записей и поиск совпадающих адресов после редиректов
+  ещё предстоят.
 
 ## Completion gates / Критерии готовности
 

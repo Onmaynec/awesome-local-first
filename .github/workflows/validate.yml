@@ -25,7 +25,7 @@ jobs:
           git -c protocol.version=2 fetch --no-tags --depth=1 origin "$GITHUB_SHA"
           git checkout --detach FETCH_HEAD
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt
@@ -38,6 +38,6 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           cp data/entries.json "$RUNNER_TEMP/entries.json"
-          python scripts/check_links.py --data "$RUNNER_TEMP/entries.json" --report "$RUNNER_TEMP/link-report.md"
+          python scripts/check_links.py --check-sources --data "$RUNNER_TEMP/entries.json" --report "$RUNNER_TEMP/link-report.md"
           cat "$RUNNER_TEMP/link-report.md" | tee -a "$GITHUB_STEP_SUMMARY"
           git diff --exit-code

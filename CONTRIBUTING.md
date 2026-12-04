@@ -23,6 +23,11 @@ the license only applies to a component. Use `kind: "resource"` for papers, talk
 documentation that should not be classified by repository push activity.
 Existing entries may omit these fields until reviewed.
 
+For a network check against a throwaway copy of the catalogue, run
+`python scripts/check_links.py --data /path/to/copy.json --report /path/to/report.md --check-sources`.
+Source and license links are checked separately; failures there are review findings,
+not evidence that the project itself is dead. Redirects are reported for manual review.
+
 Non-code resources use `n/a` for CRDT where appropriate. Never call something open source
 merely because its source is on GitHub. See the [code of conduct](CODE_OF_CONDUCT.md).
 
@@ -46,6 +51,11 @@ merely because its source is on GitHub. See the [code of conduct](CODE_OF_CONDUC
 к отдельному компоненту. Для статей, докладов и документации используйте
 `kind: "resource"`: активность репозитория не определяет актуальность материала.
 Старые записи дополняются этими полями по мере проверки.
+
+Для сетевой проверки на копии каталога выполните
+`python scripts/check_links.py --data /path/to/copy.json --report /path/to/report.md --check-sources`.
+Ошибки ссылок на источники и лицензии отражаются отдельно и не меняют статус
+проекта; перенаправления требуют ручной проверки.
 
 Для статей и материалов CRDT может быть `n/a`. Доступный исходный код не равнозначен открытой лицензии.
 Общение регулирует [кодекс поведения](CODE_OF_CONDUCT.md).

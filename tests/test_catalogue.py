@@ -10,7 +10,7 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from render import DATA, ROOT, render, validate, url_key
-from check_links import classify_link, update_entry
+from check_links import check_sources, classify_link, redirect_note, update_entry
 
 
 class CatalogueTests(unittest.TestCase):
@@ -116,6 +116,42 @@ class LinkTests(unittest.TestCase):
         session = self.session(200)
         session.head.side_effect = requests.Timeout()
         self.assertEqual(classify_link("https://example.com", session)[0], "unknown")
+
+    def test_transient_http_error_retried_once(self):
+        session = self.session(503, 503)
+        self.assertEqual(classify_link("https://example.com", session), ("unknown", "503"))
+        self.assertEqual(session.head.call_count, 2)
+        self.assertEqual(session.get.call_count, 2)
+        session = self.session(429, 429)
+        self.assertEqual(classify_link("https://example.com", session), ("unknown", "429"))
+        session.head.assert_called_once()
+
+    def test_redirect_is_reported_without_marking_dead(self):
+        session = self.session(200)
+        session.head.return_value.__enter__.return_value.url = "https://example.com/new"
+        entry, notes = update_entry(self.entry(), self.now, session)
+        self.assertEqual(entry["status"], "active")
+        self.assertIn("redirect → https://example.com/new", notes)
+        self.assertIsNone(redirect_note("https://example.com/a#example", "https://example.com/a"))
+        self.assertIsNotNone(redirect_note("https://example.com/a", "http://example.com/a"))
+
+    def test_source_links_deduplicated_and_reported_separately(self):
+        entries = [
+            {"name": "A", "url": "https://example.com", "source": "https://example.com",
+             "license_source": "https://example.com/license#notice", "status": "active"},
+            {"name": "B", "url": "https://other.example", "source": "https://example.com/license",
+             "license_source": "https://example.com/license", "status": "active"},
+        ]
+        before = copy.deepcopy(entries)
+        session = self.session(404, 404)
+        count, findings = check_sources(entries, workers=1, session=session)
+        self.assertEqual(count, 1)
+        self.assertEqual(len(findings), 1)
+        self.assertIn("dead: 404", findings[0])
+        self.assertIn("A (license_source)", findings[0])
+        self.assertIn("B (source)", findings[0])
+        session.head.assert_called_once()
+        self.assertEqual(entries, before)
 
     def test_recovered_link(self):
         e, _ = update_entry({**self.entry(previous="dead"), "link_state": "dead"}, self.now, self.session(200))
