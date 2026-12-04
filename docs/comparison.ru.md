@@ -212,6 +212,21 @@ absurd-sql и localForage учитывайте состояние поддерж
   Шифрование сетевого соединения не шифрует локальную базу. Отдельно проверить
   хранение ключей и политику резервного копирования.
 
+## Service workers и фоновая работа
+
+| Инструмент | Слой | Ограничение |
+| --- | --- | --- |
+| [Workbox](https://developer.chrome.com/docs/workbox/modules/workbox-background-sync) | Оболочка, кеш, повтор запросов | Настроить очередь и повторы; HTTP-ошибки могут требовать отдельной обработки |
+| [Serwist](https://serwist.pages.dev/) | Worker-инструментарий на основе Workbox | Выбрать политики кеша и обновления worker |
+| [Vite PWA](https://vite-pwa-org.netlify.app/guide/) | Интеграция сборки | Предкеширование не сохраняет мутации API |
+| [Angular Service Worker](https://angular.dev/ecosystem/service-workers) | Базовое кеширование | Новые возможности не принимаются; только исправления безопасности |
+| [TanStack Query](https://tanstack.com/query/latest/docs/framework/react/guides/mutations) | Сохраняемое состояние мутаций | Для восстановления после перезапуска нужна функция мутации по умолчанию |
+| [urql Graphcache](https://urql.dev/docs/api/graphcache/) | Нормализованный кеш, offline exchange | Подключить хранилище и обработку конфликтов |
+| [WorkManager](https://developer.android.com/develop/background-work/background-tasks/persistent) / [Expo BackgroundTask](https://docs.expo.dev/versions/latest/sdk/background-task/) | Планирование задач ОС | Время запуска ограничено ОС; хранить очередь и состояние долговременно |
+
+[Шаблоны offline-first](offline-patterns.ru.md) связывают эти слои: очередь
+исходящих операций, идемпотентные повторы, обновления service worker и восстановление.
+
 ## Что проверить до выбора
 
 - Создайте записи без сети и перезапустите приложение.

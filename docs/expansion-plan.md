@@ -164,6 +164,13 @@ adjust the totals if that improves quality.
   адрес документации Apache PouchDB и область действия лицензий. Остаются
   62 исходные записи и поиск совпадающих адресов после редиректов.
 
+- Batch 7: 137 entries, 14 categories. Service workers/PWA and background sync
+  include 22 libraries, integrations and platform references. Added practical
+  offline patterns (outbox, retry, upgrades, conflict and recovery scenarios).
+- Этап 7: 137 записей, 14 категорий. Service Workers/PWA и фоновая синхронизация:
+  22 библиотеки, интеграции и спецификации. Добавлены шаблоны offline-first:
+  outbox, повторы, обновления, конфликты и восстановление.
+
 ## Completion gates / Критерии готовности
 
 - [ ] 250–350 unique entries / уникальных записей.

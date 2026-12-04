@@ -175,6 +175,7 @@ def render(data, lang):
     lines.extend(f"- [{c[lang]}](#{c['id']}) ({counts[c['id']]})" for c in published)
     lines += [
         "- [Сравнение движков](docs/comparison.ru.md)" if ru else "- [Engine comparison](docs/comparison.md)",
+        "- [Шаблоны offline-first](docs/offline-patterns.ru.md)" if ru else "- [Offline architecture patterns](docs/offline-patterns.md)",
         "- [Как дополнить каталог](CONTRIBUTING.md#ru)" if ru else "- [Contributing](CONTRIBUTING.md)",
         "- [План развития](ROADMAP.md)" if ru else "- [Roadmap](ROADMAP.md)",
         "",

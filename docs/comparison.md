@@ -212,6 +212,21 @@ warns against relying on its current data-file encryption.
   differently. An encrypted network connection doesn't encrypt the local
   database; check local key storage and backup policy separately.
 
+## Service workers and background work
+
+| Tool | Layer | Caveat |
+| --- | --- | --- |
+| [Workbox](https://developer.chrome.com/docs/workbox/modules/workbox-background-sync) | App shell, cache and failed-request replay | Configure queue/retry behavior; HTTP errors may require custom handling |
+| [Serwist](https://serwist.pages.dev/) | Workbox-derived worker toolkit | Choose cache policies and a service worker update strategy |
+| [Vite PWA](https://vite-pwa-org.netlify.app/guide/) | Build integration | Precache doesn't make API mutations durable |
+| [Angular Service Worker](https://angular.dev/ecosystem/service-workers) | Basic asset/data caching | Upstream states new features are not accepted; security fixes only |
+| [TanStack Query](https://tanstack.com/query/latest/docs/framework/react/guides/mutations) | Persistable client mutation state | Register a default mutation function for reload recovery |
+| [urql Graphcache](https://urql.dev/docs/api/graphcache/) | Normalized cache, offline exchange | Provide storage and conflict handling |
+| [WorkManager](https://developer.android.com/develop/background-work/background-tasks/persistent) / [Expo BackgroundTask](https://docs.expo.dev/versions/latest/sdk/background-task/) | OS-scheduled work | Timing is constrained by OS; keep state and queue durable |
+
+The [offline architecture patterns](offline-patterns.md) guide connects these layers
+using an outbox, idempotent retry, service worker upgrades and recovery scenarios.
+
 ## What to test before committing
 
 - Create records with the network disconnected and restart the app.

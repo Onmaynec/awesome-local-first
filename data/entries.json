@@ -64,6 +64,11 @@
       "id": "service-workers-pwa",
       "en": "Service workers & PWA",
       "ru": "Service Workers и PWA"
+    },
+    {
+      "id": "background-sync",
+      "en": "Background sync",
+      "ru": "Фоновая синхронизация"
     }
   ],
   "entries": [
@@ -3423,6 +3428,308 @@
         "archived": false,
         "pushed_at": "2026-10-12T18:40:39+00:00"
       }
+    },
+    {
+      "id": "tanstack-query",
+      "name": "TanStack Query",
+      "category": "background-sync",
+      "url": "https://github.com/TanStack/query",
+      "description": {
+        "en": "Paused mutations can be persisted and resumed with a persister and default mutation function.",
+        "ru": "Отложенные мутации можно сохранить и возобновить с persister и функцией мутации по умолчанию."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "API mutations / retry",
+        "ru": "Мутации API / повтор"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://tanstack.com/query/latest/docs/framework/react/guides/mutations",
+      "kind": "project",
+      "license_source": "https://github.com/TanStack/query/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "TanStack/query",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T13:44:20+00:00"
+      }
+    },
+    {
+      "id": "urql-graphcache",
+      "name": "urql Graphcache",
+      "category": "background-sync",
+      "url": "https://github.com/urql-graphql/urql",
+      "description": {
+        "en": "Normalized GraphQL cache with optional storage-backed offlineExchange.",
+        "ru": "Нормализованный GraphQL-кеш с offlineExchange и подключаемым хранилищем."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "GraphQL mutations",
+        "ru": "Мутации GraphQL"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://urql.dev/docs/api/graphcache/",
+      "kind": "project",
+      "license_source": "https://github.com/urql-graphql/urql/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "urql-graphql/urql",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T05:19:47+00:00"
+      },
+      "license_scope": "@urql/exchange-graphcache package"
+    },
+    {
+      "id": "background-sync-api",
+      "name": "Background Sync API",
+      "category": "background-sync",
+      "url": "https://wicg.github.io/background-sync/spec/",
+      "description": {
+        "en": "Draft API for requesting a one-off service worker event when connectivity returns.",
+        "ru": "Проект API для одиночного события service worker после восстановления сети."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Scheduling only",
+        "ru": "Только планирование"
+      },
+      "license": "W3C Community CLA",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://wicg.github.io/background-sync/spec/",
+      "kind": "resource",
+      "license_source": "https://github.com/WICG/background-sync/blob/main/LICENSE.md",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "WICG/background-sync",
+      "license_scope": "Community Group report; W3C Software and Document License applies to reports in the repository"
+    },
+    {
+      "id": "periodic-background-sync-api",
+      "name": "Periodic Background Sync API",
+      "category": "background-sync",
+      "url": "https://wicg.github.io/background-sync/spec/PeriodicBackgroundSync-index.html",
+      "description": {
+        "en": "Draft API for opportunistic periodic refresh; availability and timing are browser-controlled.",
+        "ru": "Проект API периодического обновления; доступность и время выполнения определяет браузер."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Scheduling only",
+        "ru": "Только планирование"
+      },
+      "license": "W3C Community CLA",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://wicg.github.io/background-sync/spec/PeriodicBackgroundSync-index.html",
+      "kind": "resource",
+      "license_source": "https://github.com/WICG/background-sync/blob/main/LICENSE.md",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "WICG/background-sync",
+      "license_scope": "Community Group report; W3C Software and Document License applies to reports in the repository"
+    },
+    {
+      "id": "android-workmanager",
+      "name": "Android WorkManager",
+      "category": "background-sync",
+      "url": "https://github.com/androidx/androidx/tree/androidx-main/work",
+      "description": {
+        "en": "Persistent Android work scheduling with network constraints and retry policies.",
+        "ru": "Долговременное планирование задач Android с сетевыми ограничениями и повторными попытками."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Scheduling only",
+        "ru": "Только планирование"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://developer.android.com/develop/background-work/background-tasks/persistent",
+      "kind": "project",
+      "license_source": "https://github.com/androidx/androidx/blob/androidx-main/LICENSE.txt",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "androidx/androidx",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T14:23:04+00:00"
+      },
+      "license_scope": "AndroidX WorkManager library"
+    },
+    {
+      "id": "capacitor-background-runner",
+      "name": "Capacitor Background Runner",
+      "category": "background-sync",
+      "url": "https://github.com/ionic-team/capacitor-background-runner",
+      "description": {
+        "en": "Runs event-based JavaScript work outside a Capacitor webview, subject to OS limits.",
+        "ru": "Выполняет событийные JavaScript-задачи вне webview Capacitor с ограничениями ОС."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Scheduling only",
+        "ru": "Только планирование"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/ionic-team/capacitor-background-runner/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/ionic-team/capacitor-background-runner/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "ionic-team/capacitor-background-runner",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-30T19:26:06+00:00"
+      }
+    },
+    {
+      "id": "expo-background-task",
+      "name": "Expo BackgroundTask",
+      "category": "background-sync",
+      "url": "https://github.com/expo/expo/tree/main/packages/expo-background-task",
+      "description": {
+        "en": "Deferrable React Native tasks using WorkManager and BGTaskScheduler.",
+        "ru": "Отложенные задачи React Native через WorkManager и BGTaskScheduler."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Scheduling only",
+        "ru": "Только планирование"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://docs.expo.dev/versions/latest/sdk/background-task/",
+      "kind": "project",
+      "license_source": "https://github.com/expo/expo/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "expo/expo",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T15:10:42+00:00"
+      },
+      "license_scope": "expo-background-task package"
+    },
+    {
+      "id": "flutter-workmanager",
+      "name": "Flutter Workmanager",
+      "category": "background-sync",
+      "url": "https://github.com/fluttercommunity/flutter_workmanager",
+      "description": {
+        "en": "Flutter plugin for OS-scheduled Dart background work on mobile.",
+        "ru": "Flutter-плагин для фоновых Dart-задач по расписанию мобильной ОС."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Scheduling only",
+        "ru": "Только планирование"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/fluttercommunity/flutter_workmanager/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/fluttercommunity/flutter_workmanager/blob/main/workmanager/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "fluttercommunity/flutter_workmanager",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-09-07T10:28:40+00:00"
+      },
+      "license_scope": "workmanager package"
+    },
+    {
+      "id": "react-native-background-fetch",
+      "name": "react-native-background-fetch",
+      "category": "background-sync",
+      "url": "https://github.com/transistorsoft/react-native-background-fetch",
+      "description": {
+        "en": "Background fetch callbacks on iOS and Android; delivery is best-effort.",
+        "ru": "Фоновые вызовы iOS и Android без гарантий времени доставки."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Scheduling only",
+        "ru": "Только планирование"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/transistorsoft/react-native-background-fetch/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/transistorsoft/react-native-background-fetch/blob/master/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "transistorsoft/react-native-background-fetch",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-17T16:27:47+00:00"
+      }
+    },
+    {
+      "id": "react-native-netinfo",
+      "name": "React Native NetInfo",
+      "category": "background-sync",
+      "url": "https://github.com/react-native-netinfo/react-native-netinfo",
+      "description": {
+        "en": "Connection and reachability signals for triggering foreground retries; not a queue.",
+        "ru": "Сигналы соединения и доступности сети для повторов на переднем плане; не очередь."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Connectivity signals",
+        "ru": "Сигналы соединения"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/react-native-netinfo/react-native-netinfo/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/react-native-netinfo/react-native-netinfo/blob/master/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "react-native-netinfo/react-native-netinfo",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-02-15T14:37:30+00:00"
+      }
+    },
+    {
+      "id": "apple-background-tasks",
+      "name": "Apple BackgroundTasks",
+      "category": "background-sync",
+      "url": "https://developer.apple.com/documentation/backgroundtasks",
+      "description": {
+        "en": "Platform guide for scheduling and handling iOS background tasks, including expiration.",
+        "ru": "Руководство по планированию и обработке фоновых задач iOS, включая истечение времени."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Scheduling only",
+        "ru": "Только планирование"
+      },
+      "license": "unknown",
+      "stage": "active",
+      "status": "active",
+      "source": "https://developer.apple.com/documentation/backgroundtasks/choosing-background-strategies-for-your-app",
+      "kind": "resource",
+      "license_source": "https://developer.apple.com/support/terms/",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "license_scope": "Platform API documentation; no open documentation license verified"
     }
   ]
 }

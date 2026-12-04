@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**126 записей · 13 категорий.**
+**137 записей · 14 категорий.**
 
 ## Содержание
 
@@ -27,7 +27,9 @@
 - [Мобильная разработка](#mobile) (11)
 - [Настольная разработка](#desktop) (11)
 - [Service Workers и PWA](#service-workers-pwa) (11)
+- [Фоновая синхронизация](#background-sync) (11)
 - [Сравнение движков](docs/comparison.ru.md)
+- [Шаблоны offline-first](docs/offline-patterns.ru.md)
 - [Как дополнить каталог](CONTRIBUTING.md#ru)
 - [План развития](ROADMAP.md)
 
@@ -257,6 +259,24 @@
 | [Vite PWA](https://github.com/vite-pwa/vite-plugin-pwa) | Плагин Vite для манифеста, предкеширования и регистрации service worker. | no | Нет встроенной | MIT | active |
 | [Web App Manifest](https://www.w3.org/TR/appmanifest/) | Спецификация метаданных установки веб-приложений, области действия и отображения. | n/a | Нет репликации | W3C Software and Document License | active |
 | [Workbox](https://github.com/GoogleChrome/workbox) | Библиотеки service worker для предкеширования, маршрутизации, кеша и повторной отправки запросов. | no | Повтор запросов (опционально) | MIT | active |
+
+<a id="background-sync"></a>
+
+## Фоновая синхронизация
+
+| Название | Описание | CRDT | Sync | Лицензия | Статус |
+| --- | --- | --- | --- | --- | --- |
+| [Android WorkManager](https://github.com/androidx/androidx/tree/androidx-main/work) | Долговременное планирование задач Android с сетевыми ограничениями и повторными попытками. | no | Только планирование | Apache-2.0 | active |
+| [Apple BackgroundTasks](https://developer.apple.com/documentation/backgroundtasks) | Руководство по планированию и обработке фоновых задач iOS, включая истечение времени. | n/a | Только планирование | unknown | active |
+| [Background Sync API](https://wicg.github.io/background-sync/spec/) | Проект API для одиночного события service worker после восстановления сети. | n/a | Только планирование | W3C Community CLA | beta |
+| [Capacitor Background Runner](https://github.com/ionic-team/capacitor-background-runner) | Выполняет событийные JavaScript-задачи вне webview Capacitor с ограничениями ОС. | no | Только планирование | MIT | active |
+| [Expo BackgroundTask](https://github.com/expo/expo/tree/main/packages/expo-background-task) | Отложенные задачи React Native через WorkManager и BGTaskScheduler. | no | Только планирование | MIT | active |
+| [Flutter Workmanager](https://github.com/fluttercommunity/flutter_workmanager) | Flutter-плагин для фоновых Dart-задач по расписанию мобильной ОС. | no | Только планирование | MIT | active |
+| [Periodic Background Sync API](https://wicg.github.io/background-sync/spec/PeriodicBackgroundSync-index.html) | Проект API периодического обновления; доступность и время выполнения определяет браузер. | n/a | Только планирование | W3C Community CLA | beta |
+| [React Native NetInfo](https://github.com/react-native-netinfo/react-native-netinfo) | Сигналы соединения и доступности сети для повторов на переднем плане; не очередь. | no | Сигналы соединения | MIT | active |
+| [react-native-background-fetch](https://github.com/transistorsoft/react-native-background-fetch) | Фоновые вызовы iOS и Android без гарантий времени доставки. | no | Только планирование | MIT | active |
+| [TanStack Query](https://github.com/TanStack/query) | Отложенные мутации можно сохранить и возобновить с persister и функцией мутации по умолчанию. | no | Мутации API / повтор | MIT | active |
+| [urql Graphcache](https://github.com/urql-graphql/urql) | Нормализованный GraphQL-кеш с offlineExchange и подключаемым хранилищем. | no | Мутации GraphQL | MIT | active |
 
 ## Участие
 

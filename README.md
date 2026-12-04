@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**126 entries · 13 categories.**
+**137 entries · 14 categories.**
 
 ## Contents
 
@@ -27,7 +27,9 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Mobile](#mobile) (11)
 - [Desktop](#desktop) (11)
 - [Service workers & PWA](#service-workers-pwa) (11)
+- [Background sync](#background-sync) (11)
 - [Engine comparison](docs/comparison.md)
+- [Offline architecture patterns](docs/offline-patterns.md)
 - [Contributing](CONTRIBUTING.md)
 - [Roadmap](ROADMAP.md)
 
@@ -257,6 +259,24 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [Vite PWA](https://github.com/vite-pwa/vite-plugin-pwa) | Vite plugin for manifest generation, precaching and service worker registration. | no | None built in | MIT | active |
 | [Web App Manifest](https://www.w3.org/TR/appmanifest/) | Specification for web app installation metadata, scope and presentation. | n/a | No replication | W3C Software and Document License | active |
 | [Workbox](https://github.com/GoogleChrome/workbox) | Service worker libraries for precaching, routing, runtime caching and failed-request replay. | no | Optional request replay | MIT | active |
+
+<a id="background-sync"></a>
+
+## Background sync
+
+| Name | Description | CRDT | Sync | License | Status |
+| --- | --- | --- | --- | --- | --- |
+| [Android WorkManager](https://github.com/androidx/androidx/tree/androidx-main/work) | Persistent Android work scheduling with network constraints and retry policies. | no | Scheduling only | Apache-2.0 | active |
+| [Apple BackgroundTasks](https://developer.apple.com/documentation/backgroundtasks) | Platform guide for scheduling and handling iOS background tasks, including expiration. | n/a | Scheduling only | unknown | active |
+| [Background Sync API](https://wicg.github.io/background-sync/spec/) | Draft API for requesting a one-off service worker event when connectivity returns. | n/a | Scheduling only | W3C Community CLA | beta |
+| [Capacitor Background Runner](https://github.com/ionic-team/capacitor-background-runner) | Runs event-based JavaScript work outside a Capacitor webview, subject to OS limits. | no | Scheduling only | MIT | active |
+| [Expo BackgroundTask](https://github.com/expo/expo/tree/main/packages/expo-background-task) | Deferrable React Native tasks using WorkManager and BGTaskScheduler. | no | Scheduling only | MIT | active |
+| [Flutter Workmanager](https://github.com/fluttercommunity/flutter_workmanager) | Flutter plugin for OS-scheduled Dart background work on mobile. | no | Scheduling only | MIT | active |
+| [Periodic Background Sync API](https://wicg.github.io/background-sync/spec/PeriodicBackgroundSync-index.html) | Draft API for opportunistic periodic refresh; availability and timing are browser-controlled. | n/a | Scheduling only | W3C Community CLA | beta |
+| [React Native NetInfo](https://github.com/react-native-netinfo/react-native-netinfo) | Connection and reachability signals for triggering foreground retries; not a queue. | no | Connectivity signals | MIT | active |
+| [react-native-background-fetch](https://github.com/transistorsoft/react-native-background-fetch) | Background fetch callbacks on iOS and Android; delivery is best-effort. | no | Scheduling only | MIT | active |
+| [TanStack Query](https://github.com/TanStack/query) | Paused mutations can be persisted and resumed with a persister and default mutation function. | no | API mutations / retry | MIT | active |
+| [urql Graphcache](https://github.com/urql-graphql/urql) | Normalized GraphQL cache with optional storage-backed offlineExchange. | no | GraphQL mutations | MIT | active |
 
 ## Contributing
 
