@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**93 записей · 10 категорий.**
+**104 записей · 11 категорий.**
 
 ## Содержание
 
@@ -24,6 +24,7 @@
 - [Инструменты разработчика](#developer-tools) (8)
 - [Редакторы форматированного текста](#rich-text-editors) (11)
 - [Компоненты совместной работы](#collaborative-ui) (11)
+- [Мобильная разработка](#mobile) (11)
 - [Сравнение движков](docs/comparison.ru.md)
 - [Как дополнить каталог](CONTRIBUTING.md#ru)
 - [План развития](ROADMAP.md)
@@ -200,6 +201,24 @@
 | [y-prosemirror](https://github.com/yjs/y-prosemirror) | Связывает документы ProseMirror с Yjs, курсорами и отменой действий. | yes | Провайдер Yjs отдельно | MIT | active |
 | [y-protocols](https://github.com/yjs/y-protocols) | Двоичные протоколы синхронизации Yjs и временного присутствия. | optional | Транспорт отдельно | MIT | active |
 | [y-quill](https://github.com/yjs/y-quill) | Адаптер Quill к общему Y.Text и опциональному присутствию. | yes | Провайдер Yjs отдельно | MIT | active |
+
+<a id="mobile"></a>
+
+## Мобильная разработка
+
+| Название | Описание | CRDT | Sync | Лицензия | Статус |
+| --- | --- | --- | --- | --- | --- |
+| [Brick Offline First](https://github.com/GetDutchie/brick/tree/main/packages/brick_offline_first) | Единый Dart-репозиторий для SQLite и удалённых источников с политиками запросов. | no | Удалённые источники | MIT | active |
+| [Couchbase Lite (iOS/macOS)](https://github.com/couchbase/couchbase-lite-ios) | Документная БД с офлайн-записью и репликацией через Sync Gateway. | no | Sync Gateway | Apache-2.0 | active |
+| [Drift](https://github.com/simolus3/drift) | Реактивное хранилище SQLite для Flutter и Dart. | no | Нет встроенной | MIT | active |
+| [GRDB.swift](https://github.com/groue/GRDB.swift) | SQLite для Swift: миграции и наблюдение за результатами запросов. | no | Нет встроенной | MIT | active |
+| [Hive CE](https://github.com/IO-Design-Team/hive_ce) | Лёгкая key-value база на Dart, продолжение Hive v2. | no | Нет встроенной | BSD-3-Clause; Apache-2.0 | active |
+| [ObjectBox (Dart)](https://github.com/objectbox/objectbox-dart) | Встраиваемая объектная БД для Flutter; Sync поставляется отдельно. | unknown | Отдельная коммерческая синхронизация | Apache-2.0; ObjectBox Binary License | active |
+| [OP-SQLite](https://github.com/OP-Engineering/op-sqlite) | SQLite для React Native с реактивными запросами и вариантами сборки. | no | Нет встроенной | MIT | active |
+| [react-native-mmkv](https://github.com/margelo/react-native-mmkv) | React Native-привязка к синхронному локальному key-value хранилищу MMKV. | no | Нет встроенной | MIT | active |
+| [SQLDelight](https://github.com/sqldelight/sqldelight) | Генерирует типобезопасный Kotlin API из SQL и проверяет миграции при сборке. | no | Нет встроенной | Apache-2.0 | active |
+| [Store5](https://github.com/MobileNativeFoundation/Store) | Слой данных Kotlin Multiplatform для координации диска, памяти и API. | no | Политики приложения | Apache-2.0 | active |
+| [WCDB](https://github.com/Tencent/wcdb) | Кроссплатформенный инструментарий SQLite/SQLCipher от WeChat с ORM. | no | Нет встроенной | BSD-3-Clause | active |
 
 ## Участие
 

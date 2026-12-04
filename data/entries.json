@@ -49,6 +49,11 @@
       "id": "collaborative-ui",
       "en": "Collaborative UI",
       "ru": "Компоненты совместной работы"
+    },
+    {
+      "id": "mobile",
+      "en": "Mobile",
+      "ru": "Мобильная разработка"
     }
   ],
   "entries": [
@@ -2444,6 +2449,321 @@
         "pushed_at": "2026-12-03T16:46:51+00:00"
       },
       "license_scope": "Most packages Apache-2.0; server package and CLI AGPL-3.0-or-later; hosted service separate"
+    },
+    {
+      "id": "grdb-swift",
+      "name": "GRDB.swift",
+      "category": "mobile",
+      "url": "https://github.com/groue/GRDB.swift",
+      "description": {
+        "en": "SQLite toolkit for Swift, with migrations and observable queries.",
+        "ru": "SQLite для Swift: миграции и наблюдение за результатами запросов."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/groue/GRDB.swift/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/groue/GRDB.swift/blob/master/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "groue/GRDB.swift",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T14:23:46+00:00"
+      }
+    },
+    {
+      "id": "sqldelight",
+      "name": "SQLDelight",
+      "category": "mobile",
+      "url": "https://github.com/sqldelight/sqldelight",
+      "description": {
+        "en": "Generates type-safe Kotlin APIs from SQL and checks migrations at build time.",
+        "ru": "Генерирует типобезопасный Kotlin API из SQL и проверяет миграции при сборке."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/sqldelight/sqldelight/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/sqldelight/sqldelight/blob/main/LICENSE.txt",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "sqldelight/sqldelight",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-18T22:06:02+00:00"
+      }
+    },
+    {
+      "id": "drift",
+      "name": "Drift",
+      "category": "mobile",
+      "url": "https://github.com/simolus3/drift",
+      "description": {
+        "en": "Reactive SQLite persistence for Flutter and Dart.",
+        "ru": "Реактивное хранилище SQLite для Flutter и Dart."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/simolus3/drift/blob/develop/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/simolus3/drift/blob/develop/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "simolus3/drift",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T21:03:56+00:00"
+      }
+    },
+    {
+      "id": "objectbox-dart",
+      "name": "ObjectBox (Dart)",
+      "category": "mobile",
+      "url": "https://github.com/objectbox/objectbox-dart",
+      "description": {
+        "en": "Embedded object database for Flutter; optional separate Sync product.",
+        "ru": "Встраиваемая объектная БД для Flutter; Sync поставляется отдельно."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "Separate commercial sync",
+        "ru": "Отдельная коммерческая синхронизация"
+      },
+      "license": "Apache-2.0; ObjectBox Binary License",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/objectbox/objectbox-dart/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://objectbox.io/faq/",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "objectbox/objectbox-dart",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-02T05:31:49+00:00"
+      },
+      "license_scope": "Dart binding Apache-2.0; native library uses ObjectBox Binary License; Sync is separately licensed"
+    },
+    {
+      "id": "couchbase-lite-ios",
+      "name": "Couchbase Lite (iOS/macOS)",
+      "category": "mobile",
+      "url": "https://github.com/couchbase/couchbase-lite-ios",
+      "description": {
+        "en": "Document database with offline writes and replication through Sync Gateway.",
+        "ru": "Документная БД с офлайн-записью и репликацией через Sync Gateway."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Sync Gateway",
+        "ru": "Sync Gateway"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/couchbase/couchbase-lite-ios/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/couchbase/couchbase-lite-ios/blob/master/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "couchbase/couchbase-lite-ios",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-02T23:02:27+00:00"
+      },
+      "license_scope": "Community source; Enterprise packages and some replication features have separate terms"
+    },
+    {
+      "id": "brick-offline-first",
+      "name": "Brick Offline First",
+      "category": "mobile",
+      "url": "https://github.com/GetDutchie/brick/tree/main/packages/brick_offline_first",
+      "description": {
+        "en": "Dart repository combining SQLite with remote data providers and per-request policies.",
+        "ru": "Единый Dart-репозиторий для SQLite и удалённых источников с политиками запросов."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Remote providers",
+        "ru": "Удалённые источники"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/GetDutchie/brick/blob/main/packages/brick_offline_first/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/GetDutchie/brick/blob/main/packages/brick_offline_first/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "GetDutchie/brick",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-02-27T17:05:34+00:00"
+      },
+      "license_scope": "License applies to brick_offline_first package"
+    },
+    {
+      "id": "hive-ce",
+      "name": "Hive CE",
+      "category": "mobile",
+      "url": "https://github.com/IO-Design-Team/hive_ce",
+      "description": {
+        "en": "Pure Dart key-value database, continued from Hive v2.",
+        "ru": "Лёгкая key-value база на Dart, продолжение Hive v2."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "BSD-3-Clause; Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/IO-Design-Team/hive_ce/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/IO-Design-Team/hive_ce/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "IO-Design-Team/hive_ce",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-29T00:06:21+00:00"
+      },
+      "license_scope": "BSD-3-Clause for changes from commit 4eb0dbc; earlier code Apache-2.0"
+    },
+    {
+      "id": "react-native-mmkv",
+      "name": "react-native-mmkv",
+      "category": "mobile",
+      "url": "https://github.com/margelo/react-native-mmkv",
+      "description": {
+        "en": "React Native bindings for MMKV's synchronous local key-value storage.",
+        "ru": "React Native-привязка к синхронному локальному key-value хранилищу MMKV."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/margelo/react-native-mmkv/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/margelo/react-native-mmkv/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "margelo/react-native-mmkv",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-27T13:11:41+00:00"
+      },
+      "license_scope": "Binding only; MMKV native library has its own license"
+    },
+    {
+      "id": "op-sqlite",
+      "name": "OP-SQLite",
+      "category": "mobile",
+      "url": "https://github.com/OP-Engineering/op-sqlite",
+      "description": {
+        "en": "SQLite bindings for React Native, with reactive queries and optional build targets.",
+        "ru": "SQLite для React Native с реактивными запросами и вариантами сборки."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/OP-Engineering/op-sqlite/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/OP-Engineering/op-sqlite/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "OP-Engineering/op-sqlite",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T01:34:02+00:00"
+      },
+      "license_scope": "Binding; optional compilation targets and extensions have their own terms"
+    },
+    {
+      "id": "store5",
+      "name": "Store5",
+      "category": "mobile",
+      "url": "https://github.com/MobileNativeFoundation/Store",
+      "description": {
+        "en": "Kotlin Multiplatform data layer for coordinating disk, memory and API access.",
+        "ru": "Слой данных Kotlin Multiplatform для координации диска, памяти и API."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "App-defined policies",
+        "ru": "Политики приложения"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/MobileNativeFoundation/Store/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/MobileNativeFoundation/Store/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "MobileNativeFoundation/Store",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-02T17:29:07+00:00"
+      }
+    },
+    {
+      "id": "wcdb",
+      "name": "WCDB",
+      "category": "mobile",
+      "url": "https://github.com/Tencent/wcdb",
+      "description": {
+        "en": "Cross-platform SQLite/SQLCipher toolkit from WeChat, with object mapping.",
+        "ru": "Кроссплатформенный инструментарий SQLite/SQLCipher от WeChat с ORM."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "BSD-3-Clause",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/Tencent/wcdb/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/Tencent/wcdb/blob/master/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "Tencent/wcdb",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-10-08T11:42:44+00:00"
+      },
+      "license_scope": "WCDB code and binaries BSD-3-Clause; third-party components have other terms"
     }
   ]
 }

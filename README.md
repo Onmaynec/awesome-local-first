@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**93 entries · 10 categories.**
+**104 entries · 11 categories.**
 
 ## Contents
 
@@ -24,6 +24,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Developer tools](#developer-tools) (8)
 - [Rich-text editors](#rich-text-editors) (11)
 - [Collaborative UI](#collaborative-ui) (11)
+- [Mobile](#mobile) (11)
 - [Engine comparison](docs/comparison.md)
 - [Contributing](CONTRIBUTING.md)
 - [Roadmap](ROADMAP.md)
@@ -200,6 +201,24 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [y-prosemirror](https://github.com/yjs/y-prosemirror) | Maps ProseMirror documents to Yjs with collaboration-aware cursors and undo. | yes | Yjs provider separate | MIT | active |
 | [y-protocols](https://github.com/yjs/y-protocols) | Binary protocols for syncing Yjs state and ephemeral awareness. | optional | Transport separate | MIT | active |
 | [y-quill](https://github.com/yjs/y-quill) | Quill binding for shared Y.Text and optional awareness. | yes | Yjs provider separate | MIT | active |
+
+<a id="mobile"></a>
+
+## Mobile
+
+| Name | Description | CRDT | Sync | License | Status |
+| --- | --- | --- | --- | --- | --- |
+| [Brick Offline First](https://github.com/GetDutchie/brick/tree/main/packages/brick_offline_first) | Dart repository combining SQLite with remote data providers and per-request policies. | no | Remote providers | MIT | active |
+| [Couchbase Lite (iOS/macOS)](https://github.com/couchbase/couchbase-lite-ios) | Document database with offline writes and replication through Sync Gateway. | no | Sync Gateway | Apache-2.0 | active |
+| [Drift](https://github.com/simolus3/drift) | Reactive SQLite persistence for Flutter and Dart. | no | None built in | MIT | active |
+| [GRDB.swift](https://github.com/groue/GRDB.swift) | SQLite toolkit for Swift, with migrations and observable queries. | no | None built in | MIT | active |
+| [Hive CE](https://github.com/IO-Design-Team/hive_ce) | Pure Dart key-value database, continued from Hive v2. | no | None built in | BSD-3-Clause; Apache-2.0 | active |
+| [ObjectBox (Dart)](https://github.com/objectbox/objectbox-dart) | Embedded object database for Flutter; optional separate Sync product. | unknown | Separate commercial sync | Apache-2.0; ObjectBox Binary License | active |
+| [OP-SQLite](https://github.com/OP-Engineering/op-sqlite) | SQLite bindings for React Native, with reactive queries and optional build targets. | no | None built in | MIT | active |
+| [react-native-mmkv](https://github.com/margelo/react-native-mmkv) | React Native bindings for MMKV's synchronous local key-value storage. | no | None built in | MIT | active |
+| [SQLDelight](https://github.com/sqldelight/sqldelight) | Generates type-safe Kotlin APIs from SQL and checks migrations at build time. | no | None built in | Apache-2.0 | active |
+| [Store5](https://github.com/MobileNativeFoundation/Store) | Kotlin Multiplatform data layer for coordinating disk, memory and API access. | no | App-defined policies | Apache-2.0 | active |
+| [WCDB](https://github.com/Tencent/wcdb) | Cross-platform SQLite/SQLCipher toolkit from WeChat, with object mapping. | no | None built in | BSD-3-Clause | active |
 
 ## Contributing
 
