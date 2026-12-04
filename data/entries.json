@@ -54,6 +54,11 @@
       "id": "mobile",
       "en": "Mobile",
       "ru": "Мобильная разработка"
+    },
+    {
+      "id": "desktop",
+      "en": "Desktop",
+      "ru": "Настольная разработка"
     }
   ],
   "entries": [
@@ -2764,6 +2769,318 @@
         "pushed_at": "2026-10-08T11:42:44+00:00"
       },
       "license_scope": "WCDB code and binaries BSD-3-Clause; third-party components have other terms"
+    },
+    {
+      "id": "better-sqlite3",
+      "name": "better-sqlite3",
+      "category": "desktop",
+      "url": "https://github.com/WiseLibs/better-sqlite3",
+      "description": {
+        "en": "Synchronous Node.js SQLite API with transactions and worker-thread support.",
+        "ru": "Синхронный Node.js API SQLite с транзакциями и поддержкой рабочих потоков."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/WiseLibs/better-sqlite3/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/WiseLibs/better-sqlite3/blob/master/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "WiseLibs/better-sqlite3",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-14T09:02:55+00:00"
+      }
+    },
+    {
+      "id": "rusqlite",
+      "name": "rusqlite",
+      "category": "desktop",
+      "url": "https://github.com/rusqlite/rusqlite",
+      "description": {
+        "en": "Rust bindings for SQLite, including an optional bundled SQLite build.",
+        "ru": "Rust-привязки к SQLite, в том числе со встроенной сборкой движка."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/rusqlite/rusqlite/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/rusqlite/rusqlite/blob/master/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "rusqlite/rusqlite",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T13:14:39+00:00"
+      }
+    },
+    {
+      "id": "litedb",
+      "name": "LiteDB",
+      "category": "desktop",
+      "url": "https://github.com/litedb-org/LiteDB",
+      "description": {
+        "en": "Embedded .NET document store with transactions in a single data file.",
+        "ru": "Встраиваемая документная БД .NET с транзакциями в одном файле."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/litedb-org/LiteDB/blob/dev/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/litedb-org/LiteDB/blob/dev/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "litedb-org/LiteDB",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-10T00:17:40+00:00"
+      }
+    },
+    {
+      "id": "tauri-plugin-sql",
+      "name": "Tauri SQL plugin",
+      "category": "desktop",
+      "url": "https://github.com/tauri-apps/plugins-workspace/tree/v2/plugins/sql",
+      "description": {
+        "en": "SQLx-based database bridge for Tauri; enable SQLite for local storage.",
+        "ru": "Мост к БД через SQLx для Tauri; SQLite используется для локального хранения."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "Apache-2.0 OR MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/tauri-apps/plugins-workspace/blob/v2/plugins/sql/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/tauri-apps/plugins-workspace/blob/v2/Cargo.toml",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "tauri-apps/plugins-workspace",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T08:27:02+00:00"
+      },
+      "license_scope": "SQL plugin inherits the workspace license"
+    },
+    {
+      "id": "electron-store",
+      "name": "electron-store",
+      "category": "desktop",
+      "url": "https://github.com/sindresorhus/electron-store",
+      "description": {
+        "en": "JSON persistence for small Electron settings and app state, not a document database.",
+        "ru": "JSON-хранилище небольших настроек и состояния Electron; не документная БД."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/sindresorhus/electron-store/blob/main/readme.md",
+      "kind": "project",
+      "license_source": "https://github.com/sindresorhus/electron-store/blob/main/license",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "sindresorhus/electron-store",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-10-12T19:53:29+00:00"
+      }
+    },
+    {
+      "id": "redb",
+      "name": "redb",
+      "category": "desktop",
+      "url": "https://github.com/cberner/redb",
+      "description": {
+        "en": "Pure Rust embedded key-value store with ACID transactions.",
+        "ru": "Встраиваемая key-value база на Rust с ACID-транзакциями."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT OR Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/cberner/redb/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/cberner/redb/blob/master/Cargo.toml",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "cberner/redb",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-02T21:12:23+00:00"
+      }
+    },
+    {
+      "id": "lmdb-js",
+      "name": "lmdb-js",
+      "category": "desktop",
+      "url": "https://github.com/kriszyp/lmdb-js",
+      "description": {
+        "en": "Transactional LMDB storage for structured JavaScript values.",
+        "ru": "Транзакционное LMDB-хранилище структурированных JavaScript-значений."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT; OpenLDAP",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/kriszyp/lmdb-js/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/kriszyp/lmdb-js/blob/master/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "kriszyp/lmdb-js",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-02T16:32:58+00:00"
+      },
+      "license_scope": "MIT wrapper; bundled LMDB under the OpenLDAP Public License"
+    },
+    {
+      "id": "microsoft-data-sqlite",
+      "name": "Microsoft.Data.Sqlite",
+      "category": "desktop",
+      "url": "https://github.com/dotnet/efcore#microsoftdatasqlite",
+      "description": {
+        "en": "ADO.NET provider for accessing local SQLite files from .NET.",
+        "ru": "Провайдер ADO.NET для доступа к локальным файлам SQLite из .NET."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/dotnet/efcore/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/dotnet/efcore/blob/main/LICENSE.txt",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "dotnet/efcore",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T10:39:55+00:00"
+      },
+      "license_scope": "Microsoft.Data.Sqlite component in EF Core repository"
+    },
+    {
+      "id": "sqlite-jdbc",
+      "name": "SQLite JDBC",
+      "category": "desktop",
+      "url": "https://github.com/xerial/sqlite-jdbc",
+      "description": {
+        "en": "Java SQLite driver packaging native libraries for major desktop OSes.",
+        "ru": "Java-драйвер SQLite с нативными библиотеками для основных настольных ОС."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "Apache-2.0; BSD-2-Clause",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/xerial/sqlite-jdbc/blob/master/README.adoc",
+      "kind": "project",
+      "license_source": "https://github.com/xerial/sqlite-jdbc/blob/master/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "xerial/sqlite-jdbc",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-01T02:32:43+00:00"
+      },
+      "license_scope": "Apache-2.0 driver; legacy Zentus code under BSD-2-Clause"
+    },
+    {
+      "id": "sqlite-net",
+      "name": "SQLite-net",
+      "category": "desktop",
+      "url": "https://github.com/praeclarum/sqlite-net",
+      "description": {
+        "en": "Small .NET SQLite wrapper and reflection-based ORM for mobile and desktop.",
+        "ru": "Компактная .NET-обёртка SQLite и ORM для мобильных и настольных приложений."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/praeclarum/sqlite-net/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/praeclarum/sqlite-net/blob/master/LICENSE.txt",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "praeclarum/sqlite-net",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-07-13T16:23:53+00:00"
+      }
+    },
+    {
+      "id": "go-sqlite3",
+      "name": "go-sqlite3",
+      "category": "desktop",
+      "url": "https://github.com/mattn/go-sqlite3",
+      "description": {
+        "en": "CGO-based SQLite driver for Go's database/sql.",
+        "ru": "SQLite-драйвер на CGO для стандартного Go database/sql."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/mattn/go-sqlite3/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/mattn/go-sqlite3/blob/master/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "mattn/go-sqlite3",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-17T13:47:45+00:00"
+      }
     }
   ]
 }

@@ -146,6 +146,14 @@ adjust the totals if that improves quality.
   проверка оглавления и проверка ссылок без записи в ветку разработки. Проверка
   первоисточников и сетевых редиректов — следующий технический этап.
 
+- Batch 6: 115 entries, 12 categories. Added 11 mobile and 11 desktop tools with
+  license scope and review dates; expanded the native-storage comparison and
+  lifecycle checklist. Local persistence without replication is explicitly marked.
+- Этап 6: 115 записей, 12 категорий. Добавлено по 11 мобильных и настольных
+  инструментов с источниками лицензий и датой проверки; дополнены сравнение
+  нативных хранилищ и чек-лист жизненного цикла. Локальное хранение без репликации
+  явно обозначено.
+
 ## Completion gates / Критерии готовности
 
 - [ ] 250–350 unique entries / уникальных записей.

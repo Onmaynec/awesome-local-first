@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**104 записей · 11 категорий.**
+**115 записей · 12 категорий.**
 
 ## Содержание
 
@@ -25,6 +25,7 @@
 - [Редакторы форматированного текста](#rich-text-editors) (11)
 - [Компоненты совместной работы](#collaborative-ui) (11)
 - [Мобильная разработка](#mobile) (11)
+- [Настольная разработка](#desktop) (11)
 - [Сравнение движков](docs/comparison.ru.md)
 - [Как дополнить каталог](CONTRIBUTING.md#ru)
 - [План развития](ROADMAP.md)
@@ -219,6 +220,24 @@
 | [SQLDelight](https://github.com/sqldelight/sqldelight) | Генерирует типобезопасный Kotlin API из SQL и проверяет миграции при сборке. | no | Нет встроенной | Apache-2.0 | active |
 | [Store5](https://github.com/MobileNativeFoundation/Store) | Слой данных Kotlin Multiplatform для координации диска, памяти и API. | no | Политики приложения | Apache-2.0 | active |
 | [WCDB](https://github.com/Tencent/wcdb) | Кроссплатформенный инструментарий SQLite/SQLCipher от WeChat с ORM. | no | Нет встроенной | BSD-3-Clause | active |
+
+<a id="desktop"></a>
+
+## Настольная разработка
+
+| Название | Описание | CRDT | Sync | Лицензия | Статус |
+| --- | --- | --- | --- | --- | --- |
+| [better-sqlite3](https://github.com/WiseLibs/better-sqlite3) | Синхронный Node.js API SQLite с транзакциями и поддержкой рабочих потоков. | no | Нет встроенной | MIT | active |
+| [electron-store](https://github.com/sindresorhus/electron-store) | JSON-хранилище небольших настроек и состояния Electron; не документная БД. | no | Нет встроенной | MIT | active |
+| [go-sqlite3](https://github.com/mattn/go-sqlite3) | SQLite-драйвер на CGO для стандартного Go database/sql. | no | Нет встроенной | MIT | active |
+| [LiteDB](https://github.com/litedb-org/LiteDB) | Встраиваемая документная БД .NET с транзакциями в одном файле. | no | Нет встроенной | MIT | active |
+| [lmdb-js](https://github.com/kriszyp/lmdb-js) | Транзакционное LMDB-хранилище структурированных JavaScript-значений. | no | Нет встроенной | MIT; OpenLDAP | active |
+| [Microsoft.Data.Sqlite](https://github.com/dotnet/efcore#microsoftdatasqlite) | Провайдер ADO.NET для доступа к локальным файлам SQLite из .NET. | no | Нет встроенной | MIT | active |
+| [redb](https://github.com/cberner/redb) | Встраиваемая key-value база на Rust с ACID-транзакциями. | no | Нет встроенной | MIT OR Apache-2.0 | active |
+| [rusqlite](https://github.com/rusqlite/rusqlite) | Rust-привязки к SQLite, в том числе со встроенной сборкой движка. | no | Нет встроенной | MIT | active |
+| [SQLite JDBC](https://github.com/xerial/sqlite-jdbc) | Java-драйвер SQLite с нативными библиотеками для основных настольных ОС. | no | Нет встроенной | Apache-2.0; BSD-2-Clause | active |
+| [SQLite-net](https://github.com/praeclarum/sqlite-net) | Компактная .NET-обёртка SQLite и ORM для мобильных и настольных приложений. | no | Нет встроенной | MIT | active |
+| [Tauri SQL plugin](https://github.com/tauri-apps/plugins-workspace/tree/v2/plugins/sql) | Мост к БД через SQLx для Tauri; SQLite используется для локального хранения. | no | Нет встроенной | Apache-2.0 OR MIT | active |
 
 ## Участие
 

@@ -165,6 +165,53 @@ is explicitly beta, and [Liveblocks](https://github.com/liveblocks/liveblocks)
 needs its hosted infrastructure for remote collaboration. Don't infer full
 offline-first behavior from a working multiplayer demo.
 
+## Mobile and desktop storage
+
+Some of these libraries ship only a database or a language binding. They are the
+local durability layer, not a replication engine. Design the network path separately.
+
+| Tool | Local model / platform | Remote replication | Trade-off |
+| --- | --- | --- | --- |
+| [GRDB.swift](https://github.com/groue/GRDB.swift) | SQLite / Apple platforms | App-defined | Observe transactions, plan migrations and choose database protection appropriate for background access |
+| [SQLDelight](https://github.com/sqldelight/sqldelight) | SQL with generated Kotlin APIs / multiplatform | App-defined | Explicit schema; driver behavior and migrations vary by target |
+| [Drift](https://github.com/simolus3/drift) | Reactive SQLite / Dart & Flutter | App-defined | Manage database connections and isolates; reactive queries are local notifications |
+| [Brick Offline First](https://github.com/GetDutchie/brick/tree/main/packages/brick_offline_first) | SQLite-backed models / Dart | Remote provider and request policies | Decide which writes may be queued and how server conflicts are resolved |
+| [Couchbase Lite](https://docs.couchbase.com/couchbase-lite/current/swift/replication.html) | Documents / iOS & macOS SDK | Sync Gateway replication | Document conflicts and replication failures need handling; check edition terms |
+| [ObjectBox](https://objectbox.io/faq/) | Objects / Flutter, native library | Separate Sync product | Open-source binding does not imply an open-source native core or sync service |
+| [OP-SQLite](https://github.com/OP-Engineering/op-sqlite) | SQLite / React Native | Depends on chosen backend | Choose and test the compilation target; a reactive query does not replicate data |
+| [better-sqlite3](https://github.com/WiseLibs/better-sqlite3) | SQLite / Node.js, Electron | App-defined | Keep long synchronous operations off the UI path; package correct native binaries |
+| [Tauri SQL plugin](https://github.com/tauri-apps/plugins-workspace/tree/v2/plugins/sql) | SQLx / Tauri | App-defined | Build with SQLite enabled and restrict frontend capabilities |
+| [Microsoft.Data.Sqlite](https://github.com/dotnet/efcore#microsoftdatasqlite) | SQLite / .NET | App-defined | Low-level ADO.NET provider; scheduling, migrations and sync are application concerns |
+| [redb](https://github.com/cberner/redb) | Transactional key-value / Rust | App-defined | No built-in SQL or replica reconciliation; plan key and schema evolution |
+| [electron-store](https://github.com/sindresorhus/electron-store) | JSON file / Electron | None | Small preferences only; rewrites the file on change |
+
+The scope in the license column matters here as well. [Hive CE's LICENSE](https://github.com/IO-Design-Team/hive_ce/blob/main/LICENSE)
+separates the newer BSD-3-Clause contributions from the earlier Apache-2.0 code.
+[WCDB's LICENSE](https://github.com/Tencent/wcdb/blob/master/LICENSE) distinguishes
+its source and binaries from bundled third-party components. [SQLite JDBC](https://github.com/xerial/sqlite-jdbc/blob/master/LICENSE.zentus)
+contains separately licensed legacy code; [lmdb-js](https://github.com/kriszyp/lmdb-js/blob/master/LICENSE)
+bundles LMDB under its own OpenLDAP license. [ObjectBox Sync](https://sync.objectbox.io/sync-client)
+requires a separate sync-enabled library. For LiteDB, the [upstream README](https://github.com/litedb-org/LiteDB)
+warns against relying on its current data-file encryption.
+
+### A persistence and lifecycle checklist
+
+- Keep mutations and any pending-sync outbox in durable storage, preferably in
+  the same local transaction. Confirm the write before reporting it as saved.
+- On mobile, don't assume background tasks run at a fixed interval; resume
+  pending operations when the app returns to the foreground. Test force-stop,
+  reboot, low storage, and migration from the preceding app version.
+- On desktop, keep files in a stable per-user app-data location, not the
+  installation directory. Test updates, crash recovery, and a second process
+  trying to open or migrate the same database.
+- With native bindings, test the packaged app (not just the development
+  launcher) on every supported architecture. For SQLite backups, use the
+  database's backup facility or a correctly coordinated snapshot, not an
+  uncoordinated copy of a live database file.
+- Treat settings, rebuildable caches, durable documents and sync metadata
+  differently. An encrypted network connection doesn't encrypt the local
+  database; check local key storage and backup policy separately.
+
 ## What to test before committing
 
 - Create records with the network disconnected and restart the app.

@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**104 entries · 11 categories.**
+**115 entries · 12 categories.**
 
 ## Contents
 
@@ -25,6 +25,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Rich-text editors](#rich-text-editors) (11)
 - [Collaborative UI](#collaborative-ui) (11)
 - [Mobile](#mobile) (11)
+- [Desktop](#desktop) (11)
 - [Engine comparison](docs/comparison.md)
 - [Contributing](CONTRIBUTING.md)
 - [Roadmap](ROADMAP.md)
@@ -219,6 +220,24 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [SQLDelight](https://github.com/sqldelight/sqldelight) | Generates type-safe Kotlin APIs from SQL and checks migrations at build time. | no | None built in | Apache-2.0 | active |
 | [Store5](https://github.com/MobileNativeFoundation/Store) | Kotlin Multiplatform data layer for coordinating disk, memory and API access. | no | App-defined policies | Apache-2.0 | active |
 | [WCDB](https://github.com/Tencent/wcdb) | Cross-platform SQLite/SQLCipher toolkit from WeChat, with object mapping. | no | None built in | BSD-3-Clause | active |
+
+<a id="desktop"></a>
+
+## Desktop
+
+| Name | Description | CRDT | Sync | License | Status |
+| --- | --- | --- | --- | --- | --- |
+| [better-sqlite3](https://github.com/WiseLibs/better-sqlite3) | Synchronous Node.js SQLite API with transactions and worker-thread support. | no | None built in | MIT | active |
+| [electron-store](https://github.com/sindresorhus/electron-store) | JSON persistence for small Electron settings and app state, not a document database. | no | None built in | MIT | active |
+| [go-sqlite3](https://github.com/mattn/go-sqlite3) | CGO-based SQLite driver for Go's database/sql. | no | None built in | MIT | active |
+| [LiteDB](https://github.com/litedb-org/LiteDB) | Embedded .NET document store with transactions in a single data file. | no | None built in | MIT | active |
+| [lmdb-js](https://github.com/kriszyp/lmdb-js) | Transactional LMDB storage for structured JavaScript values. | no | None built in | MIT; OpenLDAP | active |
+| [Microsoft.Data.Sqlite](https://github.com/dotnet/efcore#microsoftdatasqlite) | ADO.NET provider for accessing local SQLite files from .NET. | no | None built in | MIT | active |
+| [redb](https://github.com/cberner/redb) | Pure Rust embedded key-value store with ACID transactions. | no | None built in | MIT OR Apache-2.0 | active |
+| [rusqlite](https://github.com/rusqlite/rusqlite) | Rust bindings for SQLite, including an optional bundled SQLite build. | no | None built in | MIT | active |
+| [SQLite JDBC](https://github.com/xerial/sqlite-jdbc) | Java SQLite driver packaging native libraries for major desktop OSes. | no | None built in | Apache-2.0; BSD-2-Clause | active |
+| [SQLite-net](https://github.com/praeclarum/sqlite-net) | Small .NET SQLite wrapper and reflection-based ORM for mobile and desktop. | no | None built in | MIT | active |
+| [Tauri SQL plugin](https://github.com/tauri-apps/plugins-workspace/tree/v2/plugins/sql) | SQLx-based database bridge for Tauri; enable SQLite for local storage. | no | None built in | Apache-2.0 OR MIT | active |
 
 ## Contributing
 
