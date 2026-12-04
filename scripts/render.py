@@ -2,8 +2,9 @@
 import argparse
 import json
 import re
+from datetime import date, datetime
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, parse_qsl
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data/entries.json"
@@ -14,46 +15,127 @@ SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 REPO = re.compile(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+")
 
 
+def require_text(value, label):
+    if not isinstance(value, str) or not value.strip() or "\n" in value or "\r" in value:
+        raise ValueError(f"Missing or invalid {label}")
+    return value
+
+
+def url_key(value):
+    require_text(value, "URL")
+    try:
+        parsed = urlsplit(value)
+        port = parsed.port
+    except ValueError as exc:
+        raise ValueError(f"Bad URL: {value}") from exc
+    if (parsed.scheme not in ("https", "http") or not parsed.hostname
+            or parsed.username or parsed.password or any(ch.isspace() for ch in value)):
+        raise ValueError(f"Bad URL: {value}")
+    host = parsed.hostname.lower()
+    path = parsed.path.rstrip("/")
+    if host in ("github.com", "www.github.com"):
+        host = "github.com"
+        # Repository identities are case insensitive. File paths and anchors aren't.
+        segments = path.split("/")
+        if len(segments) >= 3:
+            segments[1:3] = [part.lower() for part in segments[1:3]]
+            path = "/".join(segments)
+            if len(segments) == 3 and path.endswith(".git"):
+                path = path[:-4]
+    query = tuple(sorted((k, v) for k, v in parse_qsl(parsed.query, keep_blank_values=True)
+                         if not k.lower().startswith("utm_")))
+    default_port = 443 if parsed.scheme == "https" else 80
+    return (host, None if port == default_port else port, path, query, parsed.fragment)
+
+
 def validate(data):
+    if not isinstance(data, dict) or not all(isinstance(data.get(k), list) for k in ("categories", "entries")):
+        raise ValueError("Expected categories and entries lists")
     categories = {}
-    seen_ids, seen_urls = set(), set()
+    seen_ids, seen_urls, seen_repos = set(), set(), set()
+    counts = {}
     for cat in data["categories"]:
-        slug = cat["id"]
+        if not isinstance(cat, dict):
+            raise ValueError("Invalid category")
+        slug = require_text(cat.get("id"), "category ID")
         if not SLUG.fullmatch(slug) or slug in categories:
             raise ValueError(f"Bad or duplicate category: {slug}")
-        if any(not cat.get(lang, "").strip() for lang in LANGS):
-            raise ValueError(f"Missing category translation: {slug}")
+        for lang in LANGS:
+            require_text(cat.get(lang), f"{slug}.{lang}")
         categories[slug] = cat
+        counts[slug] = 0
+
     for entry in data["entries"]:
-        ident = entry["id"]
-        url = entry["url"]
+        if not isinstance(entry, dict):
+            raise ValueError("Invalid entry")
+        ident = require_text(entry.get("id"), "entry ID")
         if not SLUG.fullmatch(ident) or ident in seen_ids:
             raise ValueError(f"Bad or duplicate id: {ident}")
-        if entry["category"] not in categories:
+        if entry.get("category") not in categories:
             raise ValueError(f"Unknown category: {ident}")
-        parsed = urlsplit(url)
-        if parsed.scheme not in ("https", "http") or not parsed.hostname or parsed.username or parsed.password:
-            raise ValueError(f"Bad URL: {url}")
-        key = url.rstrip("/").lower()
+        counts[entry["category"]] += 1
+        key = url_key(entry.get("url"))
         if key in seen_urls:
-            raise ValueError(f"Duplicate URL: {url}")
-        if entry["crdt"] not in CRDT or entry["status"] not in STATUSES:
+            raise ValueError(f"Duplicate URL: {entry['url']}")
+        if entry.get("crdt") not in CRDT or entry.get("status") not in STATUSES:
             raise ValueError(f"Bad metadata: {ident}")
-        if entry["stage"] not in ("active", "beta", "archived"):
+        stage = entry.get("stage")
+        if stage not in ("active", "beta", "archived"):
             raise ValueError(f"Invalid stage: {ident}")
-        if entry.get("repo") and not REPO.fullmatch(entry["repo"]):
-            raise ValueError(f"Bad GitHub repository: {ident}")
-        if any(not entry.get(field, "").strip() for field in ("name", "license", "source")):
-            raise ValueError(f"Missing metadata: {ident}")
-        source = urlsplit(entry["source"])
-        if source.scheme not in ("http", "https") or not source.hostname:
-            raise ValueError(f"Invalid source: {ident}")
+        valid_states = {stage, "archived", "dead"} | ({"stale"} if stage != "archived" else set())
+        if entry["status"] not in valid_states:
+            raise ValueError(f"Inconsistent stage and status: {ident}")
+        if entry.get("link_state") not in ("ok", "dead", "unchecked"):
+            raise ValueError(f"Invalid link state: {ident}")
+        if entry["link_state"] == "dead" and entry["status"] != "dead":
+            raise ValueError(f"Dead link with non-dead status: {ident}")
+        kind = entry.get("kind", "project")
+        if kind not in ("project", "resource"):
+            raise ValueError(f"Invalid kind: {ident}")
+        if kind == "resource" and entry["status"] == "stale":
+            raise ValueError(f"Resource cannot be marked stale by repository activity: {ident}")
+        repo = entry.get("repo")
+        if repo is not None:
+            if not isinstance(repo, str) or not REPO.fullmatch(repo):
+                raise ValueError(f"Bad GitHub repository: {ident}")
+            if kind == "project" and repo.casefold() in seen_repos:
+                raise ValueError(f"Duplicate project repo: {repo}")
+            if kind == "project":
+                seen_repos.add(repo.casefold())
+        if "github" in entry:
+            metadata = entry["github"]
+            if not repo or not isinstance(metadata, dict) or not isinstance(metadata.get("archived"), bool):
+                raise ValueError(f"Invalid GitHub metadata: {ident}")
+            try:
+                pushed = datetime.fromisoformat(metadata["pushed_at"].replace("Z", "+00:00"))
+                if pushed.tzinfo is None:
+                    raise ValueError("missing timezone")
+            except (KeyError, AttributeError, TypeError, ValueError) as exc:
+                raise ValueError(f"Invalid push timestamp: {ident}") from exc
+        for field in ("name", "license"):
+            require_text(entry.get(field), f"{ident}.{field}")
+        url_key(entry.get("source"))
+        if "license_source" in entry:
+            url_key(entry["license_source"])
+        if "reviewed_on" in entry:
+            try:
+                value = date.fromisoformat(entry["reviewed_on"])
+                if value.isoformat() != entry["reviewed_on"]:
+                    raise ValueError("not ISO date")
+            except (ValueError, TypeError) as exc:
+                raise ValueError(f"Invalid review date: {ident}") from exc
+        if "license_scope" in entry:
+            require_text(entry["license_scope"], f"{ident}.license_scope")
         for field in ("description", "sync"):
+            values = entry.get(field)
+            if not isinstance(values, dict):
+                raise ValueError(f"Missing {field}: {ident}")
             for lang in LANGS:
-                if not entry[field].get(lang, "").strip():
-                    raise ValueError(f"Missing {field}.{lang}: {ident}")
+                require_text(values.get(lang), f"{ident}.{field}.{lang}")
         seen_ids.add(ident)
         seen_urls.add(key)
+    if any(n == 0 for n in counts.values()):
+        raise ValueError("Empty categories: " + ", ".join(k for k, n in counts.items() if not n))
     return data
 
 

@@ -17,6 +17,12 @@ source-available tools are welcome if their restrictions are explicit.
 - `status` may change after checks: `stale` means over 365 days without a GitHub push; `dead` means HTTP 404/410. Neither is grounds for silent removal.
 - Run `python scripts/render.py` and `python -m unittest discover -s tests`. Include both README files in your PR.
 
+New entries should include `reviewed_on` (ISO date of a genuine source review),
+`license_source` (upstream license or package metadata), and `license_scope` when
+the license only applies to a component. Use `kind: "resource"` for papers, talks or
+documentation that should not be classified by repository push activity.
+Existing entries may omit these fields until reviewed.
+
 Non-code resources use `n/a` for CRDT where appropriate. Never call something open source
 merely because its source is on GitHub. See the [code of conduct](CODE_OF_CONDUCT.md).
 
@@ -34,6 +40,12 @@ merely because its source is on GitHub. See the [code of conduct](CODE_OF_CONDUC
 4. Укажите `stage`: `active` — поддерживаемый проект; `beta` — явно экспериментальный; `archived` — официально прекращённый.
 5. Скрипт проверяет `status`: `stale` после 365 дней без push, `dead` при HTTP 404/410. Это не повод автоматически удалять запись.
 6. Выполните `python scripts/render.py`, затем `python -m unittest discover -s tests` и приложите обе версии README.
+
+В новых записях указывайте `reviewed_on` (дата реальной проверки в формате ISO),
+`license_source` (первоисточник лицензии) и `license_scope`, если лицензия относится
+к отдельному компоненту. Для статей, докладов и документации используйте
+`kind: "resource"`: активность репозитория не определяет актуальность материала.
+Старые записи дополняются этими полями по мере проверки.
 
 Для статей и материалов CRDT может быть `n/a`. Доступный исходный код не равнозначен открытой лицензии.
 Общение регулирует [кодекс поведения](CODE_OF_CONDUCT.md).

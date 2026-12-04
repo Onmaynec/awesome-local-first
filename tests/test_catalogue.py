@@ -9,7 +9,7 @@ from unittest.mock import Mock, MagicMock
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from render import DATA, ROOT, render, validate
+from render import DATA, ROOT, render, validate, url_key
 from check_links import classify_link, update_entry
 
 
@@ -28,6 +28,60 @@ class CatalogueTests(unittest.TestCase):
         self.data["entries"].append(copy.deepcopy(self.data["entries"][0]))
         with self.assertRaises(ValueError):
             validate(self.data)
+
+
+    def test_github_url_aliases(self):
+        self.assertEqual(
+            url_key("https://www.github.com/YJS/YJS.git/?utm_source=test"),
+            url_key("http://github.com/yjs/yjs"),
+        )
+        self.assertNotEqual(url_key("https://example.com/Doc"), url_key("https://example.com/doc"))
+
+    def test_duplicate_repo_with_different_url(self):
+        entry = copy.deepcopy(self.data["entries"][0])
+        entry.update(id="alias-example", url="https://example.com/other", repo=entry["repo"].upper())
+        self.data["entries"].append(entry)
+        with self.assertRaisesRegex(ValueError, "Duplicate project repo"):
+            validate(self.data)
+
+    def test_invalid_metadata(self):
+        for field, value in (
+            ("description", {"en": "only English"}),
+            ("url", "https://user:pass@example.com/"),
+            ("status", "beta"),
+            ("reviewed_on", "2026-02-31"),
+            ("license_source", "ftp://example.com/"),
+            ("github", {"archived": False, "pushed_at": "2026-12-01"}),
+            ("link_state", "dead"),
+        ):
+            with self.subTest(field=field):
+                data = copy.deepcopy(self.data)
+                data["entries"][0][field] = value
+                with self.assertRaises(ValueError):
+                    validate(data)
+
+    def test_empty_category_rejected(self):
+        self.data["categories"].append({"id": "empty", "en": "Empty", "ru": "Пусто"})
+        with self.assertRaisesRegex(ValueError, "Empty categories"):
+            validate(self.data)
+
+    def test_resource_can_share_source_repository(self):
+        entry = copy.deepcopy(self.data["entries"][0])
+        entry.update(id="paper-example", url="https://example.com/paper", kind="resource", crdt="n/a",
+                     reviewed_on="2026-12-04")
+        self.data["entries"].append(entry)
+        validate(self.data)
+        entry["status"] = "stale"
+        with self.assertRaisesRegex(ValueError, "Resource cannot be marked stale"):
+            validate(self.data)
+
+    def test_rendered_anchors_are_unique(self):
+        for lang in ("en", "ru"):
+            doc = render(self.data, lang)
+            for category in self.data["categories"]:
+                slug = category["id"]
+                self.assertEqual(doc.count(f'<a id="{slug}"></a>'), 1)
+                self.assertEqual(doc.count(f"](#{slug})"), 1)
 
 
 class LinkTests(unittest.TestCase):
@@ -83,6 +137,14 @@ class LinkTests(unittest.TestCase):
         session.get.return_value.json.return_value = {"pushed_at": "2026-11-01T00:00:00Z", "archived": False}
         new, _ = update_entry(e, self.now, session)
         self.assertEqual(new["status"], "active")
+
+    def test_resource_is_not_stale_due_to_repository(self):
+        e = {**self.entry(), "kind": "resource", "repo": "example/demo",
+             "github": {"pushed_at": "2020-01-01T00:00:00+00:00", "archived": True}}
+        session = self.session(200)
+        new, _ = update_entry(e, self.now, session)
+        self.assertEqual(new["status"], "active")
+        session.get.assert_not_called()
 
     def test_failed_api_preserves_archived_metadata(self):
         e = {**self.entry(previous="archived"), "repo": "example/demo",

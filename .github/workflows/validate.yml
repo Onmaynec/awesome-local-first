@@ -2,7 +2,7 @@ name: Catalogue validation
 
 on:
   push:
-    branches: [main]
+    branches: [main, 'develop/**']
   pull_request:
 
 permissions:
@@ -31,3 +31,13 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - run: python scripts/render.py --check
       - run: python -m unittest discover -s tests -v
+
+      - name: Preview link health without writing to the branch
+        if: startsWith(github.ref, 'refs/heads/develop/')
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          cp data/entries.json "$RUNNER_TEMP/entries.json"
+          python scripts/check_links.py --data "$RUNNER_TEMP/entries.json" --report "$RUNNER_TEMP/link-report.md"
+          cat "$RUNNER_TEMP/link-report.md" | tee -a "$GITHUB_STEP_SUMMARY"
+          git diff --exit-code

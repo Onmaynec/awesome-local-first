@@ -56,7 +56,8 @@ def update_entry(entry, now, session=requests):
         notes.append(f"URL {link}: {detail}")
     # Reuse the last known metadata when GitHub is rate limited or unavailable.
     meta = entry.get("github")
-    if repo := entry.get("repo"):
+    is_project = entry.get("kind", "project") == "project"
+    if is_project and (repo := entry.get("repo")):
         fresh, error = github_metadata(repo, session)
         if fresh is not None:
             meta = fresh
@@ -67,9 +68,9 @@ def update_entry(entry, now, session=requests):
     entry["link_state"] = old_link if link == "unknown" else link
     if entry["link_state"] == "dead":
         status = "dead"
-    elif entry["stage"] == "archived" or (meta and meta["archived"]):
+    elif entry["stage"] == "archived" or (is_project and meta and meta["archived"]):
         status = "archived"
-    elif meta and now - datetime.fromisoformat(meta["pushed_at"]) > timedelta(days=365):
+    elif is_project and meta and now - datetime.fromisoformat(meta["pushed_at"]) > timedelta(days=365):
         status = "stale"
     elif link == "unknown" and previous == "dead":
         status = "dead"
