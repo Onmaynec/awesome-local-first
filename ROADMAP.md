@@ -6,6 +6,8 @@ Don't include filler to reach a count; review each category before it is publish
 До 250–350 уникальных записей в 25–30 разделах. Наполнение постепенно: сначала базовые технологии,
 потом прикладные инструменты и материалы. Никаких записей-заглушек.
 
+[Current expansion plan / План большого обновления](docs/expansion-plan.md) — proposed scope and acceptance gates for the working branch.
+
 | Batch / Этап | Categories / Разделы |
 | --- | --- |
 | 1 | CRDT libraries; DB-level sync / CRDT-библиотеки, синхронизация БД |
