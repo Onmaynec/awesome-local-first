@@ -530,7 +530,7 @@
       "license": "FSL-1.1-Apache-2.0",
       "stage": "active",
       "status": "active",
-      "source": "https://dxos.org/docs/echo/introduction/",
+      "source": "https://dxos.org/echo/",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-04T07:56:47+00:00"

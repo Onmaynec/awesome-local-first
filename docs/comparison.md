@@ -42,7 +42,7 @@ business rules, protect private data or settle every semantic conflict.
 | --- | --- | --- | --- |
 | [Jazz 2.0](https://jazz.tools/docs/setup/web-client/local-first-client) | Local replica when enabled | Yes, in local-first mode | Background upload; server authorization and reconciliation |
 | [Evolu](https://www.evolu.dev/docs/relay) | SQLite | Yes | CRDT changes via encrypted relays; direct peer sync is planned |
-| [DXOS](https://dxos.org/docs/echo/introduction/) | ECHO graph store | Yes | P2P CRDT replication |
+| [DXOS](https://dxos.org/echo/) | ECHO graph store | Yes | P2P CRDT replication |
 | [Verdant](https://verdant.dev/docs/intro) | IndexedDB documents | Yes | Optional server; HTTP and WebSocket, CRDT metadata |
 | [LiveStore](https://github.com/livestorejs/livestore) | Reactive SQLite projection | Yes | Event log, sync provider and custom merge policy |
 | [Instant](https://github.com/instantdb/instant) | Client cache | Optimistic mutations; verify durability across restarts | Server sync and rollback |

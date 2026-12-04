@@ -41,7 +41,7 @@ CRDT обеспечивает сходимость структуры данны
 | --- | --- | --- | --- |
 | [Jazz 2.0](https://jazz.tools/docs/setup/web-client/local-first-client) | Локальная реплика при включении | Да, в режиме local-first | Фоновая отправка; авторизация и согласование на сервере |
 | [Evolu](https://www.evolu.dev/docs/relay) | SQLite | Да | CRDT-изменения через шифрованные ретрансляторы; прямой P2P в планах |
-| [DXOS](https://dxos.org/docs/echo/introduction/) | Графовое хранилище ECHO | Да | P2P-репликация CRDT |
+| [DXOS](https://dxos.org/echo/) | Графовое хранилище ECHO | Да | P2P-репликация CRDT |
 | [Verdant](https://verdant.dev/docs/intro) | Документы IndexedDB | Да | Опциональный сервер, HTTP и WebSocket, метаданные CRDT |
 | [LiveStore](https://github.com/livestorejs/livestore) | Реактивная проекция SQLite | Да | Журнал событий, провайдер синхронизации, настраиваемое слияние |
 | [Instant](https://github.com/instantdb/instant) | Кэш клиента | Оптимистичные изменения; проверяйте сохранность после перезапуска | Серверная синхронизация и откат |
