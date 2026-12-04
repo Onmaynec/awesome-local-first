@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**115 entries · 12 categories.**
+**126 entries · 13 categories.**
 
 ## Contents
 
@@ -26,6 +26,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Collaborative UI](#collaborative-ui) (11)
 - [Mobile](#mobile) (11)
 - [Desktop](#desktop) (11)
+- [Service workers & PWA](#service-workers-pwa) (11)
 - [Engine comparison](docs/comparison.md)
 - [Contributing](CONTRIBUTING.md)
 - [Roadmap](ROADMAP.md)
@@ -238,6 +239,24 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [SQLite JDBC](https://github.com/xerial/sqlite-jdbc) | Java SQLite driver packaging native libraries for major desktop OSes. | no | None built in | Apache-2.0; BSD-2-Clause | active |
 | [SQLite-net](https://github.com/praeclarum/sqlite-net) | Small .NET SQLite wrapper and reflection-based ORM for mobile and desktop. | no | None built in | MIT | active |
 | [Tauri SQL plugin](https://github.com/tauri-apps/plugins-workspace/tree/v2/plugins/sql) | SQLx-based database bridge for Tauri; enable SQLite for local storage. | no | None built in | Apache-2.0 OR MIT | active |
+
+<a id="service-workers-pwa"></a>
+
+## Service workers & PWA
+
+| Name | Description | CRDT | Sync | License | Status |
+| --- | --- | --- | --- | --- | --- |
+| [Angular Service Worker](https://github.com/angular/angular) | Basic Angular asset and data caching; upstream accepts only security fixes for this component. | no | None built in | MIT | active |
+| [Nuxt PWA](https://github.com/vite-pwa/nuxt) | Nuxt-specific PWA module built on the Vite PWA ecosystem. | no | None built in | MIT | active |
+| [pwa-asset-generator](https://github.com/elegantapp/pwa-asset-generator) | Generates install icons and splash assets; does not provide offline storage. | no | None built in | MIT | active |
+| [PWABuilder](https://github.com/pwa-builder/PWABuilder) | Tools for validating and packaging installable PWAs across platforms. | no | None built in | MIT | active |
+| [Quasar PWA mode](https://github.com/quasarframework/quasar) | PWA build target in Quasar CLI with configurable service worker support. | no | None built in | MIT | active |
+| [Service Workers](https://w3c.github.io/ServiceWorker/) | Web platform specification for worker lifecycle, fetch events and cache access. | n/a | Platform API | W3C Software and Document License | active |
+| [Serwist](https://github.com/serwist/serwist) | Workbox-derived service worker toolkit with framework integrations. | no | None built in | MIT | active |
+| [SvelteKit service workers](https://github.com/sveltejs/kit) | Build-integrated worker entry point with access to generated asset lists. | no | None built in | MIT | active |
+| [Vite PWA](https://github.com/vite-pwa/vite-plugin-pwa) | Vite plugin for manifest generation, precaching and service worker registration. | no | None built in | MIT | active |
+| [Web App Manifest](https://www.w3.org/TR/appmanifest/) | Specification for web app installation metadata, scope and presentation. | n/a | No replication | W3C Software and Document License | active |
+| [Workbox](https://github.com/GoogleChrome/workbox) | Service worker libraries for precaching, routing, runtime caching and failed-request replay. | no | Optional request replay | MIT | active |
 
 ## Contributing
 

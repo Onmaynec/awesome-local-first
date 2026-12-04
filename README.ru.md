@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**115 записей · 12 категорий.**
+**126 записей · 13 категорий.**
 
 ## Содержание
 
@@ -26,6 +26,7 @@
 - [Компоненты совместной работы](#collaborative-ui) (11)
 - [Мобильная разработка](#mobile) (11)
 - [Настольная разработка](#desktop) (11)
+- [Service Workers и PWA](#service-workers-pwa) (11)
 - [Сравнение движков](docs/comparison.ru.md)
 - [Как дополнить каталог](CONTRIBUTING.md#ru)
 - [План развития](ROADMAP.md)
@@ -238,6 +239,24 @@
 | [SQLite JDBC](https://github.com/xerial/sqlite-jdbc) | Java-драйвер SQLite с нативными библиотеками для основных настольных ОС. | no | Нет встроенной | Apache-2.0; BSD-2-Clause | active |
 | [SQLite-net](https://github.com/praeclarum/sqlite-net) | Компактная .NET-обёртка SQLite и ORM для мобильных и настольных приложений. | no | Нет встроенной | MIT | active |
 | [Tauri SQL plugin](https://github.com/tauri-apps/plugins-workspace/tree/v2/plugins/sql) | Мост к БД через SQLx для Tauri; SQLite используется для локального хранения. | no | Нет встроенной | Apache-2.0 OR MIT | active |
+
+<a id="service-workers-pwa"></a>
+
+## Service Workers и PWA
+
+| Название | Описание | CRDT | Sync | Лицензия | Статус |
+| --- | --- | --- | --- | --- | --- |
+| [Angular Service Worker](https://github.com/angular/angular) | Базовое кеширование Angular; для компонента принимаются только исправления безопасности. | no | Нет встроенной | MIT | active |
+| [Nuxt PWA](https://github.com/vite-pwa/nuxt) | PWA-модуль для Nuxt на основе экосистемы Vite PWA. | no | Нет встроенной | MIT | active |
+| [pwa-asset-generator](https://github.com/elegantapp/pwa-asset-generator) | Генерирует иконки и заставки; офлайн-хранилище не предоставляет. | no | Нет встроенной | MIT | active |
+| [PWABuilder](https://github.com/pwa-builder/PWABuilder) | Инструменты проверки и упаковки устанавливаемых PWA для разных платформ. | no | Нет встроенной | MIT | active |
+| [Quasar PWA mode](https://github.com/quasarframework/quasar) | PWA-режим сборки Quasar CLI с настраиваемым service worker. | no | Нет встроенной | MIT | active |
+| [Service Workers](https://w3c.github.io/ServiceWorker/) | Спецификация веб-платформы: жизненный цикл worker, fetch-события и доступ к кешу. | n/a | API платформы | W3C Software and Document License | active |
+| [Serwist](https://github.com/serwist/serwist) | Инструментарий service worker на основе Workbox с интеграциями для фреймворков. | no | Нет встроенной | MIT | active |
+| [SvelteKit service workers](https://github.com/sveltejs/kit) | Встроенная в сборку точка входа service worker со списками ресурсов. | no | Нет встроенной | MIT | active |
+| [Vite PWA](https://github.com/vite-pwa/vite-plugin-pwa) | Плагин Vite для манифеста, предкеширования и регистрации service worker. | no | Нет встроенной | MIT | active |
+| [Web App Manifest](https://www.w3.org/TR/appmanifest/) | Спецификация метаданных установки веб-приложений, области действия и отображения. | n/a | Нет репликации | W3C Software and Document License | active |
+| [Workbox](https://github.com/GoogleChrome/workbox) | Библиотеки service worker для предкеширования, маршрутизации, кеша и повторной отправки запросов. | no | Повтор запросов (опционально) | MIT | active |
 
 ## Участие
 

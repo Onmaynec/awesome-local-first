@@ -59,6 +59,11 @@
       "id": "desktop",
       "en": "Desktop",
       "ru": "Настольная разработка"
+    },
+    {
+      "id": "service-workers-pwa",
+      "en": "Service workers & PWA",
+      "ru": "Service Workers и PWA"
     }
   ],
   "entries": [
@@ -3111,6 +3116,312 @@
       "github": {
         "archived": false,
         "pushed_at": "2026-11-17T13:47:45+00:00"
+      }
+    },
+    {
+      "id": "workbox",
+      "name": "Workbox",
+      "category": "service-workers-pwa",
+      "url": "https://github.com/GoogleChrome/workbox",
+      "description": {
+        "en": "Service worker libraries for precaching, routing, runtime caching and failed-request replay.",
+        "ru": "Библиотеки service worker для предкеширования, маршрутизации, кеша и повторной отправки запросов."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Optional request replay",
+        "ru": "Повтор запросов (опционально)"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://developer.chrome.com/docs/workbox/modules/workbox-background-sync",
+      "kind": "project",
+      "license_source": "https://github.com/GoogleChrome/workbox/blob/v7/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "GoogleChrome/workbox",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T06:04:06+00:00"
+      }
+    },
+    {
+      "id": "serwist",
+      "name": "Serwist",
+      "category": "service-workers-pwa",
+      "url": "https://github.com/serwist/serwist",
+      "description": {
+        "en": "Workbox-derived service worker toolkit with framework integrations.",
+        "ru": "Инструментарий service worker на основе Workbox с интеграциями для фреймворков."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/serwist/serwist/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/serwist/serwist/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "serwist/serwist",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-24T23:59:13+00:00"
+      }
+    },
+    {
+      "id": "vite-plugin-pwa",
+      "name": "Vite PWA",
+      "category": "service-workers-pwa",
+      "url": "https://github.com/vite-pwa/vite-plugin-pwa",
+      "description": {
+        "en": "Vite plugin for manifest generation, precaching and service worker registration.",
+        "ru": "Плагин Vite для манифеста, предкеширования и регистрации service worker."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://vite-pwa-org.netlify.app/guide/",
+      "kind": "project",
+      "license_source": "https://github.com/vite-pwa/vite-plugin-pwa/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "vite-pwa/vite-plugin-pwa",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-01T09:21:19+00:00"
+      }
+    },
+    {
+      "id": "pwabuilder",
+      "name": "PWABuilder",
+      "category": "service-workers-pwa",
+      "url": "https://github.com/pwa-builder/PWABuilder",
+      "description": {
+        "en": "Tools for validating and packaging installable PWAs across platforms.",
+        "ru": "Инструменты проверки и упаковки устанавливаемых PWA для разных платформ."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/pwa-builder/PWABuilder/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/pwa-builder/PWABuilder/blob/main/LICENSE.txt",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "pwa-builder/PWABuilder",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T14:29:11+00:00"
+      },
+      "license_scope": "Repository tools; store/platform requirements are separate"
+    },
+    {
+      "id": "angular-sw",
+      "name": "Angular Service Worker",
+      "category": "service-workers-pwa",
+      "url": "https://github.com/angular/angular",
+      "description": {
+        "en": "Basic Angular asset and data caching; upstream accepts only security fixes for this component.",
+        "ru": "Базовое кеширование Angular; для компонента принимаются только исправления безопасности."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://angular.dev/ecosystem/service-workers",
+      "kind": "project",
+      "license_source": "https://github.com/angular/angular/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "angular/angular",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T01:40:18+00:00"
+      },
+      "license_scope": "The @angular/service-worker component, not the entire framework"
+    },
+    {
+      "id": "sveltekit-sw",
+      "name": "SvelteKit service workers",
+      "category": "service-workers-pwa",
+      "url": "https://github.com/sveltejs/kit",
+      "description": {
+        "en": "Build-integrated worker entry point with access to generated asset lists.",
+        "ru": "Встроенная в сборку точка входа service worker со списками ресурсов."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://svelte.dev/docs/kit/service-workers",
+      "kind": "project",
+      "license_source": "https://github.com/sveltejs/kit/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "sveltejs/kit",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T13:05:58+00:00"
+      },
+      "license_scope": "SvelteKit service worker support"
+    },
+    {
+      "id": "nuxt-pwa",
+      "name": "Nuxt PWA",
+      "category": "service-workers-pwa",
+      "url": "https://github.com/vite-pwa/nuxt",
+      "description": {
+        "en": "Nuxt-specific PWA module built on the Vite PWA ecosystem.",
+        "ru": "PWA-модуль для Nuxt на основе экосистемы Vite PWA."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://unplugin-pwa.netlify.app/frameworks/nuxt",
+      "kind": "project",
+      "license_source": "https://github.com/vite-pwa/nuxt/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "vite-pwa/nuxt",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T13:55:20+00:00"
+      }
+    },
+    {
+      "id": "quasar-pwa",
+      "name": "Quasar PWA mode",
+      "category": "service-workers-pwa",
+      "url": "https://github.com/quasarframework/quasar",
+      "description": {
+        "en": "PWA build target in Quasar CLI with configurable service worker support.",
+        "ru": "PWA-режим сборки Quasar CLI с настраиваемым service worker."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://quasar.dev/quasar-cli-vite/developing-pwa/introduction/",
+      "kind": "project",
+      "license_source": "https://github.com/quasarframework/quasar/blob/dev/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "quasarframework/quasar",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T12:45:57+00:00"
+      },
+      "license_scope": "Quasar CLI PWA mode"
+    },
+    {
+      "id": "service-workers-spec",
+      "name": "Service Workers",
+      "category": "service-workers-pwa",
+      "url": "https://w3c.github.io/ServiceWorker/",
+      "description": {
+        "en": "Web platform specification for worker lifecycle, fetch events and cache access.",
+        "ru": "Спецификация веб-платформы: жизненный цикл worker, fetch-события и доступ к кешу."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Platform API",
+        "ru": "API платформы"
+      },
+      "license": "W3C Software and Document License",
+      "stage": "active",
+      "status": "active",
+      "source": "https://w3c.github.io/ServiceWorker/",
+      "kind": "resource",
+      "license_source": "https://github.com/w3c/ServiceWorker/blob/main/LICENSE.md",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "w3c/ServiceWorker",
+      "license_scope": "Specification, not a software library"
+    },
+    {
+      "id": "web-app-manifest",
+      "name": "Web App Manifest",
+      "category": "service-workers-pwa",
+      "url": "https://www.w3.org/TR/appmanifest/",
+      "description": {
+        "en": "Specification for web app installation metadata, scope and presentation.",
+        "ru": "Спецификация метаданных установки веб-приложений, области действия и отображения."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "No replication",
+        "ru": "Нет репликации"
+      },
+      "license": "W3C Software and Document License",
+      "stage": "active",
+      "status": "active",
+      "source": "https://www.w3.org/TR/appmanifest/",
+      "kind": "resource",
+      "license_source": "https://github.com/w3c/manifest/blob/main/LICENSE.md",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "w3c/manifest",
+      "license_scope": "Specification, not a software library"
+    },
+    {
+      "id": "pwa-asset-generator",
+      "name": "pwa-asset-generator",
+      "category": "service-workers-pwa",
+      "url": "https://github.com/elegantapp/pwa-asset-generator",
+      "description": {
+        "en": "Generates install icons and splash assets; does not provide offline storage.",
+        "ru": "Генерирует иконки и заставки; офлайн-хранилище не предоставляет."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None built in",
+        "ru": "Нет встроенной"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/elegantapp/pwa-asset-generator/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/elegantapp/pwa-asset-generator/blob/master/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "elegantapp/pwa-asset-generator",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-10-12T18:40:39+00:00"
       }
     }
   ]
