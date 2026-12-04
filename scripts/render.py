@@ -186,8 +186,8 @@ def render(data, lang):
         ("**Sync:** модель синхронизации, а не гарантия полноценной офлайн-работы. Лицензия относится к указанному репозиторию или компоненту; сервисы могут иметь другие условия."
          if ru else "**Sync:** the replication model, not a guarantee of full offline operation. Licenses refer to the linked component; hosted products may have separate terms."),
         "",
-        ("**Status:** active — недавняя активность, beta — экспериментальная стадия, stale — не было push более 365 дней, archived — архивирован, dead — ссылка возвращает 404/410. Это ориентиры, не оценка качества."
-         if ru else "**Status:** active — recent activity; beta — experimental; stale — no push for over 365 days; archived — retired; dead — link returned 404/410. These are signals, not quality ratings."),
+        ("**Status:** active — недавняя активность или актуальный материал, beta — экспериментальная стадия или черновик, stale — у проекта не было push более 365 дней, archived — архивирован, dead — ссылка возвращает 404/410. Это ориентиры, не оценка качества."
+         if ru else "**Status:** active — recent activity or current reference; beta — experimental or draft; stale — project has no push for over 365 days; archived — retired; dead — link returned 404/410. These are signals, not quality ratings."),
         "",
         ("Источники метаданных доступны в [JSON](data/entries.json). Неизвестные данные обозначаются как unknown."
          if ru else "See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values stay unknown."),

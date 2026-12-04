@@ -84,18 +84,21 @@
       },
       "crdt": "yes",
       "sync": {
-        "en": "Transport separate",
-        "ru": "Транспорт отдельно"
+        "en": "Sync protocol; transport separate",
+        "ru": "Протокол синхронизации; транспорт отдельно"
       },
       "license": "MIT",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/automerge/automerge",
+      "source": "https://github.com/automerge/automerge/blob/main/README.md",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-04T03:59:59+00:00"
+        "pushed_at": "2026-12-04T11:56:02+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "kind": "project",
+      "reviewed_on": "2026-12-04",
+      "license_source": "https://github.com/automerge/automerge/blob/main/LICENSE"
     },
     {
       "id": "yjs",
@@ -115,12 +118,15 @@
       "license": "MIT",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/yjs/yjs/blob/main/LICENSE",
+      "source": "https://github.com/yjs/yjs/blob/main/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-23T14:20:00+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "kind": "project",
+      "reviewed_on": "2026-12-04",
+      "license_source": "https://github.com/yjs/yjs/blob/main/LICENSE"
     },
     {
       "id": "loro",
@@ -140,12 +146,15 @@
       "license": "MIT",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/loro-dev/loro",
+      "source": "https://github.com/loro-dev/loro/blob/main/README.md",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-04T10:24:29+00:00"
+        "pushed_at": "2026-12-04T13:33:37+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "kind": "project",
+      "reviewed_on": "2026-12-04",
+      "license_source": "https://github.com/loro-dev/loro/blob/main/LICENSE"
     },
     {
       "id": "json-joy",
@@ -162,15 +171,19 @@
         "en": "Transport separate",
         "ru": "Транспорт отдельно"
       },
-      "license": "Apache-2.0 (package)",
+      "license": "AGPL-3.0-only (json-joy package)",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/streamich/json-joy/blob/master/package.json",
+      "source": "https://github.com/streamich/json-joy/blob/master/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2026-09-08T09:08:43+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "kind": "project",
+      "reviewed_on": "2026-12-04",
+      "license_source": "https://github.com/streamich/json-joy/blob/master/packages/json-joy/package.json",
+      "license_scope": "json-joy package; other monorepo packages have individual terms, check packages/json-joy/LICENSE"
     },
     {
       "id": "diamond-types",
@@ -190,12 +203,16 @@
       "license": "ISC",
       "stage": "beta",
       "status": "beta",
-      "source": "https://github.com/josephg/diamond-types/blob/master/Cargo.toml",
+      "source": "https://github.com/josephg/diamond-types/blob/master/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2026-09-02T06:04:59+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "kind": "project",
+      "reviewed_on": "2026-12-04",
+      "license_source": "https://github.com/josephg/diamond-types/blob/master/Cargo.toml",
+      "license_scope": "ISC as declared in the diamond-types crate manifest"
     },
     {
       "id": "yrs",
@@ -215,12 +232,15 @@
       "license": "MIT",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/y-crdt/y-crdt/blob/main/LICENSE",
+      "source": "https://github.com/y-crdt/y-crdt/blob/main/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-20T11:15:30+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "kind": "project",
+      "reviewed_on": "2026-12-04",
+      "license_source": "https://github.com/y-crdt/y-crdt/blob/main/LICENSE"
     },
     {
       "id": "rust-crdt",
@@ -240,12 +260,15 @@
       "license": "Apache-2.0",
       "stage": "active",
       "status": "stale",
-      "source": "https://github.com/rust-crdt/rust-crdt",
+      "source": "https://github.com/rust-crdt/rust-crdt/blob/master/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2024-06-16T00:56:53+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "kind": "project",
+      "reviewed_on": "2026-12-04",
+      "license_source": "https://github.com/rust-crdt/rust-crdt/blob/master/LICENSE"
     },
     {
       "id": "collabs",
@@ -265,12 +288,15 @@
       "license": "Apache-2.0",
       "stage": "active",
       "status": "stale",
-      "source": "https://github.com/composablesys/collabs",
+      "source": "https://github.com/composablesys/collabs/blob/master/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2025-03-25T14:49:38+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "kind": "project",
+      "reviewed_on": "2026-12-04",
+      "license_source": "https://github.com/composablesys/collabs/blob/master/LICENSE"
     },
     {
       "id": "electric",

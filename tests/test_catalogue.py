@@ -10,7 +10,7 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from render import DATA, ROOT, render, validate, url_key
-from check_links import check_sources, classify_link, redirect_note, update_entry
+from check_links import check_sources, classify_link, redirect_collisions, redirect_note, update_entry
 
 
 class CatalogueTests(unittest.TestCase):
@@ -75,6 +75,11 @@ class CatalogueTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Resource cannot be marked stale"):
             validate(self.data)
 
+    def test_offline_guides_linked_in_both_languages(self):
+        for lang, path in (("en", "docs/offline-patterns.md"), ("ru", "docs/offline-patterns.ru.md")):
+            self.assertTrue((ROOT / path).is_file())
+            self.assertIn(f"]({path})", render(self.data, lang))
+
     def test_rendered_anchors_are_unique(self):
         for lang in ("en", "ru"):
             doc = render(self.data, lang)
@@ -134,6 +139,24 @@ class LinkTests(unittest.TestCase):
         self.assertIn("redirect → https://example.com/new", notes)
         self.assertIsNone(redirect_note("https://example.com/a#example", "https://example.com/a"))
         self.assertIsNotNone(redirect_note("https://example.com/a", "http://example.com/a"))
+
+    def test_redirect_collisions_are_review_findings(self):
+        old = {"name": "Old", "url": "https://example.com/old", "status": "active"}
+        new = {"name": "New", "url": "https://example.com/new", "status": "active"}
+        entries = [(old, "https://example.com/new"), (new, "https://example.com/new/")]
+        baseline = copy.deepcopy(entries)
+        rows = redirect_collisions(entries)
+        self.assertEqual(len(rows), 1)
+        self.assertIn("Old", rows[0])
+        self.assertIn("New", rows[0])
+        self.assertEqual(entries, baseline)
+        self.assertEqual(redirect_collisions([(old, None), (new, new["url"])]), [])
+
+    def test_redirect_collisions_preserve_distinct_fragments(self):
+        a = {"name": "Guide A", "url": "https://example.com/docs#a"}
+        b = {"name": "Guide B", "url": "https://example.com/docs#b"}
+        self.assertEqual(redirect_collisions([(a, "https://example.com/docs"),
+                                              (b, "https://example.com/docs")]), [])
 
     def test_source_links_deduplicated_and_reported_separately(self):
         entries = [

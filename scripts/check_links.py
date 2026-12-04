@@ -98,7 +98,7 @@ def github_metadata(repo, session=requests):
         return None, f"GitHub API {type(exc).__name__}"
 
 
-def update_entry(entry, now, session=requests):
+def inspect_entry(entry, now, session=requests):
     entry = dict(entry)
     previous = entry["status"]
     link, detail, final = probe_link(entry["url"], session)
@@ -134,7 +134,36 @@ def update_entry(entry, now, session=requests):
         notes.append(f"{previous} → {status}")
     if status in ("stale", "archived") and status != previous:
         notes.append(f"Review {status} classification")
-    return entry, notes
+    return entry, notes, final if link == "ok" else None
+
+
+def update_entry(entry, now, session=requests):
+    updated, notes, _ = inspect_entry(entry, now, session)
+    return updated, notes
+
+
+def redirect_collisions(resolved):
+    """Report distinct catalogue links resolving to the same successful URL."""
+    destinations = {}
+    for entry, final in resolved:
+        if not isinstance(final, str) or not final:
+            continue
+        try:
+            # Fragments distinguish resources on one document. HTTP may omit
+            # them, so retain the requested fragment unless a redirect supplied one.
+            if not urldefrag(final).fragment and urldefrag(entry["url"]).fragment:
+                final = f"{urldefrag(final).url}#{urldefrag(entry['url']).fragment}"
+            key = url_key(final)
+        except ValueError:
+            continue
+        destinations.setdefault(key, []).append((entry, final))
+    rows = []
+    for group in destinations.values():
+        if len(group) < 2:
+            continue
+        entries = ", ".join(f"{e['name']} ({e['url']})" for e, _ in group)
+        rows.append(f"- Possible duplicate destination {group[0][1]}: {entries}")
+    return rows
 
 
 def atomic_write(path, text):
@@ -154,11 +183,14 @@ def main():
     now = datetime.now(timezone.utc)
     entries = []
     rows = []
+    resolved = []
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
-        for entry, notes in pool.map(lambda e: update_entry(e, now), data["entries"]):
+        for entry, notes, final in pool.map(lambda e: inspect_entry(e, now), data["entries"]):
             entries.append(entry)
+            resolved.append((entry, final))
             if notes:
                 rows.append(f"- {entry['name']} ({entry['url']}): " + "; ".join(notes))
+    rows.extend(redirect_collisions(resolved))
     source_count, source_rows = check_sources(entries, args.workers) if args.check_sources else (0, [])
     data["entries"] = entries
     validate(data)

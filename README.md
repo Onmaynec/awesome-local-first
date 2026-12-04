@@ -39,7 +39,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 
 **Sync:** the replication model, not a guarantee of full offline operation. Licenses refer to the linked component; hosted products may have separate terms.
 
-**Status:** active — recent activity; beta — experimental; stale — no push for over 365 days; archived — retired; dead — link returned 404/410. These are signals, not quality ratings.
+**Status:** active — recent activity or current reference; beta — experimental or draft; stale — project has no push for over 365 days; archived — retired; dead — link returned 404/410. These are signals, not quality ratings.
 
 See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values stay unknown.
 
@@ -49,10 +49,10 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 
 | Name | Description | CRDT | Sync | License | Status |
 | --- | --- | --- | --- | --- | --- |
-| [Automerge](https://github.com/automerge/automerge) | JSON-like collaborative documents with automatic merging. | yes | Transport separate | MIT | active |
+| [Automerge](https://github.com/automerge/automerge) | JSON-like collaborative documents with automatic merging. | yes | Sync protocol; transport separate | MIT | active |
 | [Collabs](https://github.com/composablesys/collabs) | Composable collaborative data structures for TypeScript. | yes | Custom network | Apache-2.0 | stale |
 | [Diamond Types](https://github.com/josephg/diamond-types) | Experimental Rust CRDT for collaborative text. | yes | Transport separate | ISC | beta |
-| [json-joy](https://github.com/streamich/json-joy) | JSON CRDT implementation and editing utilities. | yes | Transport separate | Apache-2.0 (package) | active |
+| [json-joy](https://github.com/streamich/json-joy) | JSON CRDT implementation and editing utilities. | yes | Transport separate | AGPL-3.0-only (json-joy package) | active |
 | [Loro](https://github.com/loro-dev/loro) | CRDTs for collaborative JSON, text and version history. | yes | Transport separate | MIT | active |
 | [Rust CRDT](https://github.com/rust-crdt/rust-crdt) | Serializable Rust CRDT primitives (sets, registers, counters). | yes | Transport separate | Apache-2.0 | stale |
 | [Yjs](https://github.com/yjs/yjs) | Shared types for text, arrays and maps; lots of editor bindings. | yes | Providers / P2P | MIT | active |

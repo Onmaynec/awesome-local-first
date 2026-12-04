@@ -39,7 +39,7 @@
 
 **Sync:** модель синхронизации, а не гарантия полноценной офлайн-работы. Лицензия относится к указанному репозиторию или компоненту; сервисы могут иметь другие условия.
 
-**Status:** active — недавняя активность, beta — экспериментальная стадия, stale — не было push более 365 дней, archived — архивирован, dead — ссылка возвращает 404/410. Это ориентиры, не оценка качества.
+**Status:** active — недавняя активность или актуальный материал, beta — экспериментальная стадия или черновик, stale — у проекта не было push более 365 дней, archived — архивирован, dead — ссылка возвращает 404/410. Это ориентиры, не оценка качества.
 
 Источники метаданных доступны в [JSON](data/entries.json). Неизвестные данные обозначаются как unknown.
 
@@ -49,10 +49,10 @@
 
 | Название | Описание | CRDT | Sync | Лицензия | Статус |
 | --- | --- | --- | --- | --- | --- |
-| [Automerge](https://github.com/automerge/automerge) | Совместно редактируемые JSON-подобные документы с автоматическим слиянием. | yes | Транспорт отдельно | MIT | active |
+| [Automerge](https://github.com/automerge/automerge) | Совместно редактируемые JSON-подобные документы с автоматическим слиянием. | yes | Протокол синхронизации; транспорт отдельно | MIT | active |
 | [Collabs](https://github.com/composablesys/collabs) | Композиция совместно редактируемых структур данных в TypeScript. | yes | Своя сеть | Apache-2.0 | stale |
 | [Diamond Types](https://github.com/josephg/diamond-types) | Экспериментальная Rust-библиотека для совместного редактирования текста. | yes | Транспорт отдельно | ISC | beta |
-| [json-joy](https://github.com/streamich/json-joy) | Реализация JSON CRDT и инструменты редактирования. | yes | Транспорт отдельно | Apache-2.0 (package) | active |
+| [json-joy](https://github.com/streamich/json-joy) | Реализация JSON CRDT и инструменты редактирования. | yes | Транспорт отдельно | AGPL-3.0-only (json-joy package) | active |
 | [Loro](https://github.com/loro-dev/loro) | CRDT для совместной работы с JSON, текстом и историей версий. | yes | Транспорт отдельно | MIT | active |
 | [Rust CRDT](https://github.com/rust-crdt/rust-crdt) | Сериализуемые CRDT-примитивы Rust: множества, регистры, счётчики. | yes | Транспорт отдельно | Apache-2.0 | stale |
 | [Yjs](https://github.com/yjs/yjs) | Общие типы для текста, массивов и словарей; много интеграций с редакторами. | yes | Провайдеры / P2P | MIT | active |

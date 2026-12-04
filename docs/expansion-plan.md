@@ -157,12 +157,12 @@ adjust the totals if that improves quality.
   without changing project status, retry transient HTTP errors once, and use
   setup-python v6. Reviewed all nine existing local database entries, including
   the new Apache PouchDB docs address and component-specific license scopes.
-  The remaining 62 original entries and redirect collisions still need review.
+  62 original entries and redirect collisions were left for subsequent batches.
 - Сопровождение на этапе 6: отдельные проверки источников и лицензий, отчёт
   о редиректах, одна повторная попытка при временной ошибке, setup-python v6.
   Перепроверены все девять исходных записей о локальных БД, включая новый
-  адрес документации Apache PouchDB и область действия лицензий. Остаются
-  62 исходные записи и поиск совпадающих адресов после редиректов.
+  адрес документации Apache PouchDB и область действия лицензий. На следующие
+  этапы оставлены 62 исходные записи и совпадения адресов после редиректов.
 
 - Batch 7: 137 entries, 14 categories. Service workers/PWA and background sync
   include 22 libraries, integrations and platform references. Added practical
@@ -170,6 +170,12 @@ adjust the totals if that improves quality.
 - Этап 7: 137 записей, 14 категорий. Service Workers/PWA и фоновая синхронизация:
   22 библиотеки, интеграции и спецификации. Добавлены шаблоны offline-first:
   outbox, повторы, обновления, конфликты и восстановление.
+- Batch 7 maintenance: report redirect collisions without automatically merging
+  entries. Audited all eight CRDT library records and corrected the json-joy
+  package license to AGPL-3.0-only. 54 original entries remain to review.
+- Сопровождение на этапе 7: отчёт о совпадающих конечных адресах без
+  автоматического объединения. Перепроверены 8 CRDT-библиотек; лицензия
+  пакета json-joy исправлена на AGPL-3.0-only. Осталось проверить 54 исходные записи.
 
 ## Completion gates / Критерии готовности
 
