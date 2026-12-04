@@ -44,6 +44,11 @@
       "id": "rich-text-editors",
       "en": "Rich-text editors",
       "ru": "Редакторы форматированного текста"
+    },
+    {
+      "id": "collaborative-ui",
+      "en": "Collaborative UI",
+      "ru": "Компоненты совместной работы"
     }
   ],
   "entries": [
@@ -2129,6 +2134,316 @@
         "archived": false,
         "pushed_at": "2026-12-02T10:25:45+00:00"
       }
+    },
+    {
+      "id": "y-prosemirror",
+      "name": "y-prosemirror",
+      "category": "collaborative-ui",
+      "url": "https://github.com/yjs/y-prosemirror",
+      "description": {
+        "en": "Maps ProseMirror documents to Yjs with collaboration-aware cursors and undo.",
+        "ru": "Связывает документы ProseMirror с Yjs, курсорами и отменой действий."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Yjs provider separate",
+        "ru": "Провайдер Yjs отдельно"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/yjs/y-prosemirror",
+      "kind": "project",
+      "license_source": "https://github.com/yjs/y-prosemirror/blob/master/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "yjs/y-prosemirror",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-04T14:04:37+00:00"
+      }
+    },
+    {
+      "id": "y-quill",
+      "name": "y-quill",
+      "category": "collaborative-ui",
+      "url": "https://github.com/yjs/y-quill",
+      "description": {
+        "en": "Quill binding for shared Y.Text and optional awareness.",
+        "ru": "Адаптер Quill к общему Y.Text и опциональному присутствию."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Yjs provider separate",
+        "ru": "Провайдер Yjs отдельно"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/yjs/y-quill",
+      "kind": "project",
+      "license_source": "https://github.com/yjs/y-quill/blob/master/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "yjs/y-quill",
+      "github": {
+        "archived": false,
+        "pushed_at": "2025-12-08T15:05:59+00:00"
+      }
+    },
+    {
+      "id": "y-monaco",
+      "name": "y-monaco",
+      "category": "collaborative-ui",
+      "url": "https://github.com/yjs/y-monaco",
+      "description": {
+        "en": "Monaco code editor binding for shared text and remote selections.",
+        "ru": "Адаптер редактора Monaco для общего текста и удалённых выделений."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Yjs provider separate",
+        "ru": "Провайдер Yjs отдельно"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "stale",
+      "source": "https://github.com/yjs/y-monaco",
+      "kind": "project",
+      "license_source": "https://github.com/yjs/y-monaco/blob/master/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "yjs/y-monaco",
+      "github": {
+        "archived": false,
+        "pushed_at": "2024-07-31T13:00:27+00:00"
+      }
+    },
+    {
+      "id": "y-codemirror6",
+      "name": "y-codemirror.next",
+      "category": "collaborative-ui",
+      "url": "https://github.com/yjs/y-codemirror.next",
+      "description": {
+        "en": "CodeMirror 6 binding with selections, awareness and shared undo support.",
+        "ru": "Адаптер CodeMirror 6 с выделениями, присутствием и поддержкой отмены."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Yjs provider separate",
+        "ru": "Провайдер Yjs отдельно"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/yjs/y-codemirror.next",
+      "kind": "project",
+      "license_source": "https://github.com/yjs/y-codemirror.next/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "yjs/y-codemirror.next",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-10-15T19:02:03+00:00"
+      }
+    },
+    {
+      "id": "slate-yjs",
+      "name": "slate-yjs",
+      "category": "collaborative-ui",
+      "url": "https://github.com/slate-yjs/slate-yjs",
+      "description": {
+        "en": "Slate/Yjs binding and React utilities for collaborative editors.",
+        "ru": "Адаптер Slate/Yjs и React-утилиты совместного редактирования."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Yjs provider separate",
+        "ru": "Провайдер Yjs отдельно"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/slate-yjs/slate-yjs",
+      "kind": "project",
+      "license_source": "https://github.com/slate-yjs/slate-yjs/blob/main/LICENSE.md",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "slate-yjs/slate-yjs",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-02T14:46:41+00:00"
+      }
+    },
+    {
+      "id": "loro-prosemirror",
+      "name": "loro-prosemirror",
+      "category": "collaborative-ui",
+      "url": "https://github.com/loro-dev/loro-prosemirror",
+      "description": {
+        "en": "ProseMirror binding for Loro documents and ephemeral cursor state.",
+        "ru": "Адаптер ProseMirror для документов Loro и временного состояния курсоров."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Loro sync separate",
+        "ru": "Синхронизация Loro отдельно"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/loro-dev/loro-prosemirror",
+      "kind": "project",
+      "license_source": "https://github.com/loro-dev/loro-prosemirror/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "loro-dev/loro-prosemirror",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-08-22T11:57:45+00:00"
+      }
+    },
+    {
+      "id": "loro-codemirror",
+      "name": "loro-codemirror",
+      "category": "collaborative-ui",
+      "url": "https://github.com/loro-dev/loro-codemirror",
+      "description": {
+        "en": "CodeMirror 6 integration with Loro state, awareness and undo.",
+        "ru": "Интеграция CodeMirror 6 с Loro, присутствием и отменой действий."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Loro sync separate",
+        "ru": "Синхронизация Loro отдельно"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/loro-dev/loro-codemirror",
+      "kind": "project",
+      "license_source": "https://github.com/loro-dev/loro-codemirror/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "loro-dev/loro-codemirror",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-09-13T02:47:21+00:00"
+      }
+    },
+    {
+      "id": "automerge-prosemirror",
+      "name": "Automerge ProseMirror",
+      "category": "collaborative-ui",
+      "url": "https://github.com/automerge/automerge-prosemirror",
+      "description": {
+        "en": "Beta binding for Automerge rich-text documents and ProseMirror schemas.",
+        "ru": "Beta-адаптер форматированных документов Automerge к схемам ProseMirror."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Automerge transport separate",
+        "ru": "Транспорт Automerge отдельно"
+      },
+      "license": "MIT",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://github.com/automerge/automerge-prosemirror",
+      "kind": "project",
+      "license_source": "https://github.com/automerge/automerge-prosemirror/blob/main/package.json",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "automerge/automerge-prosemirror",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-02-25T09:43:08+00:00"
+      }
+    },
+    {
+      "id": "y-protocols",
+      "name": "y-protocols",
+      "category": "collaborative-ui",
+      "url": "https://github.com/yjs/y-protocols",
+      "description": {
+        "en": "Binary protocols for syncing Yjs state and ephemeral awareness.",
+        "ru": "Двоичные протоколы синхронизации Yjs и временного присутствия."
+      },
+      "crdt": "optional",
+      "sync": {
+        "en": "Transport separate",
+        "ru": "Транспорт отдельно"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/yjs/y-protocols",
+      "kind": "project",
+      "license_source": "https://github.com/yjs/y-protocols/blob/master/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "yjs/y-protocols",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-05-05T21:43:43+00:00"
+      }
+    },
+    {
+      "id": "tldraw",
+      "name": "tldraw SDK",
+      "category": "collaborative-ui",
+      "url": "https://github.com/tldraw/tldraw",
+      "description": {
+        "en": "Canvas SDK with local IndexedDB persistence and separate multiplayer sync.",
+        "ru": "SDK холста с локальным IndexedDB и отдельным многопользовательским sync."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "Local / self-hosted sync",
+        "ru": "Локально / свой сервер"
+      },
+      "license": "tldraw license",
+      "stage": "active",
+      "status": "active",
+      "source": "https://tldraw.dev/docs/persistence",
+      "kind": "project",
+      "license_source": "https://github.com/tldraw/tldraw/blob/main/LICENSE.md",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "tldraw/tldraw",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T14:14:29+00:00"
+      },
+      "license_scope": "SDK production license required; starter kits may differ"
+    },
+    {
+      "id": "liveblocks",
+      "name": "Liveblocks",
+      "category": "collaborative-ui",
+      "url": "https://github.com/liveblocks/liveblocks",
+      "description": {
+        "en": "Collaboration UI, presence and Yjs integration backed by hosted infrastructure.",
+        "ru": "Компоненты совместной работы, присутствие и интеграция Yjs с облачным бэкендом."
+      },
+      "crdt": "optional",
+      "sync": {
+        "en": "Hosted service",
+        "ru": "Облачный сервис"
+      },
+      "license": "Apache-2.0; AGPL-3.0-or-later",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/liveblocks/liveblocks",
+      "kind": "project",
+      "license_source": "https://github.com/liveblocks/liveblocks/blob/main/LICENSE",
+      "reviewed_on": "2026-12-04",
+      "link_state": "unchecked",
+      "repo": "liveblocks/liveblocks",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T16:46:51+00:00"
+      },
+      "license_scope": "Most packages Apache-2.0; server package and CLI AGPL-3.0-or-later; hosted service separate"
     }
   ]
 }

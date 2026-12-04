@@ -138,6 +138,33 @@ Use a copy or a synthetic document when debugging. Don't upload private replicas
 credentials or production database snapshots to public inspection tools. A visual
 inspector helps explain a failure; it is not evidence that every replica converges.
 
+## Collaborative editors and interfaces
+
+| Editor | Document model | Collaboration binding | What to provide |
+| --- | --- | --- | --- |
+| [ProseMirror](https://github.com/ProseMirror/prosemirror) | Schema-driven tree | Central step protocol, [Yjs](https://github.com/yjs/y-prosemirror), [Loro](https://github.com/loro-dev/loro-prosemirror) or [Automerge](https://github.com/automerge/automerge-prosemirror) | Transport and persistence; upstream moved off GitHub |
+| [Tiptap](https://github.com/ueberdosis/tiptap) | ProseMirror tree | Optional Yjs collaboration | Provider, local storage, authentication |
+| [Lexical](https://github.com/meta/lexical) | Editor state and node tree | Optional Yjs integration | Provider and durable state |
+| [Slate](https://docs.slatejs.org/) | Nested nodes and operations | [slate-yjs](https://github.com/slate-yjs/slate-yjs) | Persistence, provider; API is beta |
+| [Quill](https://github.com/slab/quill) | Delta | [y-quill](https://github.com/yjs/y-quill) | Network provider and persistence |
+| [BlockNote](https://www.blocknotejs.org/docs/features/collaboration) | Blocks on ProseMirror | Yjs providers | Shared document identity, offline provider; XL license differs |
+| [Plate](https://platejs.org/docs/yjs) | Slate tree | Yjs plugin with configurable providers | Durable provider and network; avoid duplicate initial content |
+| [tldraw](https://tldraw.dev/docs/persistence) | Canvas records and assets | Local tab persistence or separate multiplayer sync | Choose proper storage; production SDK license required |
+
+The editor, CRDT, network and durable storage are different layers. A Yjs binding
+does not persist changes by itself. A plain JSON export is useful for interchange,
+but it may lose causal history; persist the CRDT representation for multi-device
+recovery. Awareness (cursor positions, presence) is short-lived UI state, not the
+document itself; see [y-protocols](https://github.com/yjs/y-protocols).
+
+Test offline edits after a full restart, not just after a transient socket drop.
+Use stable document IDs and agree on the schema before switching editor versions.
+Verify undo on each replica, selection restoration and formatting at insertion
+boundaries. The [Automerge ProseMirror adapter](https://github.com/automerge/automerge-prosemirror)
+is explicitly beta, and [Liveblocks](https://github.com/liveblocks/liveblocks)
+needs its hosted infrastructure for remote collaboration. Don't infer full
+offline-first behavior from a working multiplayer demo.
+
 ## What to test before committing
 
 - Create records with the network disconnected and restart the app.

@@ -133,6 +133,19 @@ adjust the totals if that improves quality.
 - [ ] Подготовить двуязычный changelog, описание версии и черновики анонсов; проверить правила площадок. Никаких внешних публикаций, тегов, релизов или слияний без разрешения владельца.
 - [ ] Перед слиянием проверить свежий main и сохранить его легитимные обновления. Объединение только по прямой команде владельца; после него проверить main, CI, отчёт ссылок и итоговые числа. Возобновить регулярное развитие после интеграции.
 
+## Branch progress / Прогресс рабочей ветки
+
+- Batch 5: 93 entries, 10 categories; 22 new projects with separate license sources
+  and review dates. Existing 71 records are retained and still due for a metadata audit.
+- Added repository-alias checks, metadata validation, resource lifecycle support,
+  generated TOC checks and a read-only link check on development branch pushes.
+  Source-URL health and redirect detection remain follow-up work.
+- Этап 5: 93 записи, 10 категорий; 22 новых проекта с источниками лицензий и датой проверки.
+  Исходные 71 запись сохранены, их метаданные предстоит дополнить.
+- Добавлены проверки алиасов репозиториев и метаданных, классификация ресурсов,
+  проверка оглавления и проверка ссылок без записи в ветку разработки. Проверка
+  первоисточников и сетевых редиректов — следующий технический этап.
+
 ## Completion gates / Критерии готовности
 
 - [ ] 250–350 unique entries / уникальных записей.

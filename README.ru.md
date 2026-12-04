@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**82 записей · 9 категорий.**
+**93 записей · 10 категорий.**
 
 ## Содержание
 
@@ -23,6 +23,7 @@
 - [Приложения](#applications) (10)
 - [Инструменты разработчика](#developer-tools) (8)
 - [Редакторы форматированного текста](#rich-text-editors) (11)
+- [Компоненты совместной работы](#collaborative-ui) (11)
 - [Сравнение движков](docs/comparison.ru.md)
 - [Как дополнить каталог](CONTRIBUTING.md#ru)
 - [План развития](ROADMAP.md)
@@ -181,6 +182,24 @@
 | [Remirror](https://github.com/remirror/remirror) | Набор инструментов ProseMirror для React с отдельным расширением Yjs. | optional | Расширение Yjs | MIT | active |
 | [Slate](https://github.com/ianstormtaylor/slate) | Фреймворк редактирования на React с вложенной моделью для совместной работы. | optional | Внешний адаптер | MIT | beta |
 | [Tiptap](https://github.com/ueberdosis/tiptap) | Headless-редактор на ProseMirror с подключаемой совместной работой через Yjs. | optional | Провайдеры Yjs | MIT | active |
+
+<a id="collaborative-ui"></a>
+
+## Компоненты совместной работы
+
+| Название | Описание | CRDT | Sync | Лицензия | Статус |
+| --- | --- | --- | --- | --- | --- |
+| [Automerge ProseMirror](https://github.com/automerge/automerge-prosemirror) | Beta-адаптер форматированных документов Automerge к схемам ProseMirror. | yes | Транспорт Automerge отдельно | MIT | beta |
+| [Liveblocks](https://github.com/liveblocks/liveblocks) | Компоненты совместной работы, присутствие и интеграция Yjs с облачным бэкендом. | optional | Облачный сервис | Apache-2.0; AGPL-3.0-or-later | active |
+| [loro-codemirror](https://github.com/loro-dev/loro-codemirror) | Интеграция CodeMirror 6 с Loro, присутствием и отменой действий. | yes | Синхронизация Loro отдельно | MIT | active |
+| [loro-prosemirror](https://github.com/loro-dev/loro-prosemirror) | Адаптер ProseMirror для документов Loro и временного состояния курсоров. | yes | Синхронизация Loro отдельно | MIT | active |
+| [slate-yjs](https://github.com/slate-yjs/slate-yjs) | Адаптер Slate/Yjs и React-утилиты совместного редактирования. | yes | Провайдер Yjs отдельно | MIT | active |
+| [tldraw SDK](https://github.com/tldraw/tldraw) | SDK холста с локальным IndexedDB и отдельным многопользовательским sync. | unknown | Локально / свой сервер | tldraw license | active |
+| [y-codemirror.next](https://github.com/yjs/y-codemirror.next) | Адаптер CodeMirror 6 с выделениями, присутствием и поддержкой отмены. | yes | Провайдер Yjs отдельно | MIT | active |
+| [y-monaco](https://github.com/yjs/y-monaco) | Адаптер редактора Monaco для общего текста и удалённых выделений. | yes | Провайдер Yjs отдельно | MIT | stale |
+| [y-prosemirror](https://github.com/yjs/y-prosemirror) | Связывает документы ProseMirror с Yjs, курсорами и отменой действий. | yes | Провайдер Yjs отдельно | MIT | active |
+| [y-protocols](https://github.com/yjs/y-protocols) | Двоичные протоколы синхронизации Yjs и временного присутствия. | optional | Транспорт отдельно | MIT | active |
+| [y-quill](https://github.com/yjs/y-quill) | Адаптер Quill к общему Y.Text и опциональному присутствию. | yes | Провайдер Yjs отдельно | MIT | active |
 
 ## Участие
 

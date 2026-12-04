@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**82 entries · 9 categories.**
+**93 entries · 10 categories.**
 
 ## Contents
 
@@ -23,6 +23,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Applications](#applications) (10)
 - [Developer tools](#developer-tools) (8)
 - [Rich-text editors](#rich-text-editors) (11)
+- [Collaborative UI](#collaborative-ui) (11)
 - [Engine comparison](docs/comparison.md)
 - [Contributing](CONTRIBUTING.md)
 - [Roadmap](ROADMAP.md)
@@ -181,6 +182,24 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [Remirror](https://github.com/remirror/remirror) | ProseMirror toolkit for React; separate Yjs extension. | optional | Yjs extension | MIT | active |
 | [Slate](https://github.com/ianstormtaylor/slate) | React editing framework with a collaboration-ready nested document model. | optional | External binding | MIT | beta |
 | [Tiptap](https://github.com/ueberdosis/tiptap) | Headless ProseMirror-based editor with optional Yjs collaboration. | optional | Yjs providers | MIT | active |
+
+<a id="collaborative-ui"></a>
+
+## Collaborative UI
+
+| Name | Description | CRDT | Sync | License | Status |
+| --- | --- | --- | --- | --- | --- |
+| [Automerge ProseMirror](https://github.com/automerge/automerge-prosemirror) | Beta binding for Automerge rich-text documents and ProseMirror schemas. | yes | Automerge transport separate | MIT | beta |
+| [Liveblocks](https://github.com/liveblocks/liveblocks) | Collaboration UI, presence and Yjs integration backed by hosted infrastructure. | optional | Hosted service | Apache-2.0; AGPL-3.0-or-later | active |
+| [loro-codemirror](https://github.com/loro-dev/loro-codemirror) | CodeMirror 6 integration with Loro state, awareness and undo. | yes | Loro sync separate | MIT | active |
+| [loro-prosemirror](https://github.com/loro-dev/loro-prosemirror) | ProseMirror binding for Loro documents and ephemeral cursor state. | yes | Loro sync separate | MIT | active |
+| [slate-yjs](https://github.com/slate-yjs/slate-yjs) | Slate/Yjs binding and React utilities for collaborative editors. | yes | Yjs provider separate | MIT | active |
+| [tldraw SDK](https://github.com/tldraw/tldraw) | Canvas SDK with local IndexedDB persistence and separate multiplayer sync. | unknown | Local / self-hosted sync | tldraw license | active |
+| [y-codemirror.next](https://github.com/yjs/y-codemirror.next) | CodeMirror 6 binding with selections, awareness and shared undo support. | yes | Yjs provider separate | MIT | active |
+| [y-monaco](https://github.com/yjs/y-monaco) | Monaco code editor binding for shared text and remote selections. | yes | Yjs provider separate | MIT | stale |
+| [y-prosemirror](https://github.com/yjs/y-prosemirror) | Maps ProseMirror documents to Yjs with collaboration-aware cursors and undo. | yes | Yjs provider separate | MIT | active |
+| [y-protocols](https://github.com/yjs/y-protocols) | Binary protocols for syncing Yjs state and ephemeral awareness. | optional | Transport separate | MIT | active |
+| [y-quill](https://github.com/yjs/y-quill) | Quill binding for shared Y.Text and optional awareness. | yes | Yjs provider separate | MIT | active |
 
 ## Contributing
 
