@@ -155,11 +155,14 @@ adjust the totals if that improves quality.
   явно обозначено.
 - Batch 6 maintenance: check distinct source and license URLs, report redirects
   without changing project status, retry transient HTTP errors once, and use
-  setup-python v6. Manual review of older entries and redirect collisions is still pending.
+  setup-python v6. Reviewed all nine existing local database entries, including
+  the new Apache PouchDB docs address and component-specific license scopes.
+  The remaining 62 original entries and redirect collisions still need review.
 - Сопровождение на этапе 6: отдельные проверки источников и лицензий, отчёт
   о редиректах, одна повторная попытка при временной ошибке, setup-python v6.
-  Ручная проверка старых записей и поиск совпадающих адресов после редиректов
-  ещё предстоят.
+  Перепроверены все девять исходных записей о локальных БД, включая новый
+  адрес документации Apache PouchDB и область действия лицензий. Остаются
+  62 исходные записи и поиск совпадающих адресов после редиректов.
 
 ## Completion gates / Критерии готовности
 

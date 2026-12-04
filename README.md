@@ -91,7 +91,7 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 
 | Name | Description | CRDT | Sync | License | Status |
 | --- | --- | --- | --- | --- | --- |
-| [Apache PouchDB](https://github.com/apache/pouchdb) | Browser-friendly document database implementing CouchDB replication. | no | CouchDB replication | Apache-2.0 | active |
+| [Apache PouchDB](https://github.com/apache/pouchdb) | Offline-capable document database with CouchDB replication; incubating at Apache. | no | CouchDB replication | Apache-2.0 | active |
 | [Dexie.js](https://github.com/dexie/Dexie.js) | IndexedDB wrapper with live queries and optional Dexie Cloud synchronization. | no | Optional Dexie Cloud | Apache-2.0 (library) | active |
 | [Fireproof](https://github.com/fireproof-storage/fireproof) | Embedded document ledger with Merkle CRDTs and encrypted content-addressed sync. | yes | Storage gateways | Apache-2.0 | active |
 | [OrbitDB](https://github.com/orbitdb/orbitdb) | Peer-replicated event logs, documents and key-value stores on Merkle-CRDTs. | yes | IPFS / libp2p | MIT | active |

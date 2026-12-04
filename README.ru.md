@@ -91,7 +91,7 @@
 
 | Название | Описание | CRDT | Sync | Лицензия | Статус |
 | --- | --- | --- | --- | --- | --- |
-| [Apache PouchDB](https://github.com/apache/pouchdb) | Документная БД для браузера, совместимая с протоколом репликации CouchDB. | no | Репликация CouchDB | Apache-2.0 | active |
+| [Apache PouchDB](https://github.com/apache/pouchdb) | Документная БД для офлайн-работы с репликацией CouchDB; в инкубаторе Apache. | no | Репликация CouchDB | Apache-2.0 | active |
 | [Dexie.js](https://github.com/dexie/Dexie.js) | Обёртка IndexedDB с реактивными запросами; синхронизация через опциональный Dexie Cloud. | no | Опциональный Dexie Cloud | Apache-2.0 (library) | active |
 | [Fireproof](https://github.com/fireproof-storage/fireproof) | Встраиваемая документная БД с Merkle CRDT и шифрованной контентно-адресуемой синхронизацией. | yes | Шлюзы хранилищ | Apache-2.0 | active |
 | [OrbitDB](https://github.com/orbitdb/orbitdb) | Распределённые журналы, документы и key-value хранилища на Merkle CRDT. | yes | IPFS / libp2p | MIT | active |

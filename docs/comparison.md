@@ -60,7 +60,7 @@ license, not an unrestricted Apache-2.0 license. Check your intended use against
 | --- | --- | --- | --- |
 | [SQLite](https://sqlite.org/) | Relational, local file | Separate application layer | Local transactions; remote merging is up to the app |
 | [PGlite](https://pglite.dev/docs/sync) | Embedded Postgres / WASM, optional persistence | Optional Electric read-path extension (alpha) | Local transactions; writes to upstream need a separate path |
-| [Apache PouchDB](https://pouchdb.com/guides/conflicts.html) | Documents in browser or Node storage | CouchDB-compatible replication | Revision conflicts; app can inspect competing revisions |
+| [Apache PouchDB](https://pouchdb.apache.org/guides/conflicts.html) | Documents in browser or Node storage | CouchDB-compatible replication | Revision conflicts; app can inspect competing revisions |
 | [TinyBase](https://tinybase.org/guides/synchronization/using-a-mergeablestore/) | Reactive tables and values, pluggable persisters | Synchronizer | MergeableStore CRDT; choose a compatible persister |
 | [WatermelonDB](https://watermelondb.dev/docs/Implementation/SyncImpl) | Reactive relational data | Pull then push to your backend | Per-column client-wins by default |
 | [Fireproof](https://use-fireproof.com/docs/architecture/core/) | Document ledger, encrypted content-addressed blocks | Storage gateways | Merkle CRDT |

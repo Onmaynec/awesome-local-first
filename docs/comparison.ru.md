@@ -59,7 +59,7 @@ FSL-1.1-Apache-2.0, а не неограниченную Apache-2.0. Прове�
 | --- | --- | --- | --- |
 | [SQLite](https://sqlite.org/) | Реляционная, локальный файл | Отдельный слой приложения | Локальные транзакции; удалённое слияние реализуется приложением |
 | [PGlite](https://pglite.dev/docs/sync) | Встраиваемый Postgres / WASM, опциональное хранение | Расширение Electric для чтения (alpha) | Локальные транзакции; для серверной записи нужен отдельный путь |
-| [Apache PouchDB](https://pouchdb.com/guides/conflicts.html) | Документы в браузере или Node | Репликация CouchDB | Конфликты ревизий; приложение может изучить конкурирующие версии |
+| [Apache PouchDB](https://pouchdb.apache.org/guides/conflicts.html) | Документы в браузере или Node | Репликация CouchDB | Конфликты ревизий; приложение может изучить конкурирующие версии |
 | [TinyBase](https://tinybase.org/guides/synchronization/using-a-mergeablestore/) | Реактивные таблицы и значения, адаптеры сохранения | Синхронизатор | CRDT MergeableStore; нужен совместимый адаптер |
 | [WatermelonDB](https://watermelondb.dev/docs/Implementation/SyncImpl) | Реактивные реляционные данные | Pull и push через свой сервер | По умолчанию локальные изменения имеют приоритет на уровне столбцов |
 | [Fireproof](https://use-fireproof.com/docs/architecture/core/) | Журнал документов, шифрованные контентно-адресуемые блоки | Шлюзы хранилищ | Merkle CRDT |
