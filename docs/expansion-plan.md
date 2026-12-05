@@ -177,6 +177,22 @@ adjust the totals if that improves quality.
   автоматического объединения. Перепроверены 8 CRDT-библиотек; лицензия
   пакета json-joy исправлена на AGPL-3.0-only. Осталось проверить 54 исходные записи.
 
+- Batch 8: 159 entries, 16 categories. Added 11 file sync tools and 11 object
+  storage/transfer tools, distinguishing file replication, storage adapters,
+  resumable uploads and backup from multi-writer sync. Expanded comparisons and
+  attachment recovery patterns in both languages.
+- Этап 8: 159 записей, 16 категорий. По 11 инструментов файловой синхронизации
+  и объектного хранения/передачи. Сравнения и шаблоны восстановления вложений
+  отделяют репликацию файлов, адаптеры, загрузки и бэкапы от multi-writer sync.
+- Batch 8 maintenance: re-reviewed all 11 storage and persistence records,
+  adding license sources and package/component scope. 43 original entries
+  remain to review. Two previously archived candidate repositories (Maestral
+  and MinIO) were not added as active projects.
+- Сопровождение на этапе 8: перепроверены все 11 записей о хранении и
+  персистентности, добавлены источники лицензий и область действия для
+  пакетов и компонентов. Осталось проверить 43 исходные записи. Maestral и
+  MinIO не добавлены как активные проекты из-за архивации репозиториев.
+
 ## Completion gates / Критерии готовности
 
 - [ ] 250–350 unique entries / уникальных записей.

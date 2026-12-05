@@ -1207,12 +1207,16 @@
       "license": "MIT",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/rhashimoto/wa-sqlite",
+      "source": "https://github.com/rhashimoto/wa-sqlite/blob/master/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-18T20:43:53+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "license_source": "https://github.com/rhashimoto/wa-sqlite/blob/master/LICENSE",
+      "reviewed_on": "2026-12-05",
+      "kind": "project",
+      "license_scope": "JavaScript/WASM wrapper and VFS code; SQLite itself is public domain."
     },
     {
       "id": "sql-js",
@@ -1232,12 +1236,16 @@
       "license": "MIT",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/sql-js/sql.js",
+      "source": "https://github.com/sql-js/sql.js/blob/master/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-30T16:34:25+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "license_source": "https://github.com/sql-js/sql.js/blob/master/LICENSE",
+      "reviewed_on": "2026-12-05",
+      "kind": "project",
+      "license_scope": "MIT for sql.js; see LICENSE for additional notices; SQLite is public domain."
     },
     {
       "id": "absurd-sql",
@@ -1257,12 +1265,15 @@
       "license": "MIT",
       "stage": "active",
       "status": "stale",
-      "source": "https://github.com/jlongster/absurd-sql",
+      "source": "https://github.com/jlongster/absurd-sql/blob/master/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2023-08-06T03:06:36+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "license_source": "https://github.com/jlongster/absurd-sql/blob/master/LICENSE",
+      "reviewed_on": "2026-12-05",
+      "kind": "project"
     },
     {
       "id": "idb",
@@ -1282,12 +1293,15 @@
       "license": "ISC",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/jakearchibald/idb",
+      "source": "https://github.com/jakearchibald/idb/blob/main/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2026-10-06T08:17:37+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "license_source": "https://github.com/jakearchibald/idb/blob/main/LICENSE",
+      "reviewed_on": "2026-12-05",
+      "kind": "project"
     },
     {
       "id": "idb-keyval",
@@ -1307,12 +1321,16 @@
       "license": "Apache-2.0",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/jakearchibald/idb-keyval",
+      "source": "https://github.com/jakearchibald/idb-keyval/blob/main/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2026-07-08T10:34:33+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "license_source": "https://github.com/jakearchibald/idb-keyval/blob/main/package.json",
+      "reviewed_on": "2026-12-05",
+      "kind": "project",
+      "license_scope": "Apache-2.0 declared in package.json."
     },
     {
       "id": "localforage",
@@ -1332,12 +1350,15 @@
       "license": "Apache-2.0",
       "stage": "active",
       "status": "stale",
-      "source": "https://github.com/localForage/localForage",
+      "source": "https://github.com/localForage/localForage/blob/master/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2024-07-30T20:27:14+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "license_source": "https://github.com/localForage/localForage/blob/master/LICENSE",
+      "reviewed_on": "2026-12-05",
+      "kind": "project"
     },
     {
       "id": "lightning-fs",
@@ -1357,12 +1378,15 @@
       "license": "MIT",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/isomorphic-git/lightning-fs",
+      "source": "https://github.com/isomorphic-git/lightning-fs/blob/main/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2026-10-31T10:08:33+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "license_source": "https://github.com/isomorphic-git/lightning-fs/blob/main/LICENSE",
+      "reviewed_on": "2026-12-05",
+      "kind": "project"
     },
     {
       "id": "zenfs",
@@ -1382,12 +1406,16 @@
       "license": "LGPL-3.0-or-later",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/zen-fs/core",
+      "source": "https://github.com/zen-fs/core/blob/main/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-23T01:41:06+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "license_source": "https://github.com/zen-fs/core/blob/main/package.json",
+      "reviewed_on": "2026-12-05",
+      "kind": "project",
+      "license_scope": "Core package manifest specifies LGPL-3.0-or-later; backends have their own licensing."
     },
     {
       "id": "level",
@@ -1407,12 +1435,16 @@
       "license": "MIT",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/Level/level",
+      "source": "https://github.com/Level/level/blob/master/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2026-05-02T00:40:26+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "license_source": "https://github.com/Level/level/blob/master/LICENSE",
+      "reviewed_on": "2026-12-05",
+      "kind": "project",
+      "license_scope": "Convenience package MIT; check selected backend and dependencies separately."
     },
     {
       "id": "mmkv",
@@ -1432,12 +1464,16 @@
       "license": "BSD-3-Clause",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/Tencent/MMKV",
+      "source": "https://github.com/Tencent/MMKV/blob/master/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-03T03:39:50+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "license_source": "https://github.com/Tencent/MMKV/blob/master/LICENSE.TXT",
+      "reviewed_on": "2026-12-05",
+      "kind": "project",
+      "license_scope": "MMKV source and binaries BSD-3-Clause; bundled third-party components have separate terms in LICENSE.TXT."
     },
     {
       "id": "sqlocal",
@@ -1462,7 +1498,11 @@
         "archived": false,
         "pushed_at": "2026-09-12T05:44:43+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "license_source": "https://github.com/DallasHoff/sqlocal/blob/main/LICENSE",
+      "reviewed_on": "2026-12-05",
+      "kind": "project",
+      "license_scope": "SQLocal wrapper MIT; SQLite itself is public domain."
     },
     {
       "id": "actual-budget",
