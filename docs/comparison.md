@@ -227,6 +227,37 @@ warns against relying on its current data-file encryption.
 The [offline architecture patterns](offline-patterns.md) guide connects these layers
 using an outbox, idempotent retry, service worker upgrades and recovery scenarios.
 
+## File sync, blobs and backups
+
+| Tool | What moves | Conflict / recovery boundary |
+| --- | --- | --- |
+| [Syncthing](https://docs.syncthing.net/users/syncing) | Files between peers | Competing versions can produce conflict copies; not a document merge |
+| [Unison](https://github.com/bcpierce00/unison) | Two directory replicas | Detects conflicting changes and lets them be resolved |
+| [rsync](https://github.com/RsyncProject/rsync) / [rclone](https://rclone.org/bisync/) | File transfers or mirrors | rsync and rclone sync are directional; rclone bisync is a separate mode with its own recovery rules |
+| [Nextcloud Desktop](https://github.com/nextcloud/desktop) / [Seafile Desktop](https://github.com/haiwen/seafile-client) | Local files and a server | Server and client coordinate file versions; not record-level replication |
+| [git-annex](https://git-annex.branchable.com/walkthrough/syncing/) / [DataLad](https://github.com/datalad/datalad) | Versioned metadata and file content | A synced Git history does not mean every file is present locally |
+| [Garage](https://github.com/deuxfleurs-org/garage) / [SeaweedFS](https://github.com/seaweedfs/seaweedfs) / [Ceph RGW](https://docs.ceph.com/en/latest/radosgw/) | Objects in a storage infrastructure | Cluster replication is not offline application sync; clients need local durability and conflict policy |
+| [OpenDAL](https://github.com/apache/opendal) / [object_store](https://github.com/apache/arrow-rs-object-store) | Bytes through a common storage API | Adapters don't supply a replicated data model; verify backend capabilities |
+| [tusd](https://github.com/tus/tusd) | Resumable uploads | Resume an interrupted transfer; metadata and deletion are application concerns |
+| [Litestream](https://github.com/benbjohnson/litestream) | SQLite changes to a recovery replica | Backup/restore, not reconciliation of independent SQLite writers |
+
+Use a file synchronizer for ordinary independent documents, a database/CRDT for
+concurrent edits inside a document, and object storage for large immutable blobs.
+A backup is separate from all three: keep restore points outside the normal
+replication/deletion path. Don't put an open SQLite database and its sidecar files
+in a synchronized folder as a multi-device database. Use a coordinated export or
+the [SQLite backup API](https://www.sqlite.org/backup.html).
+
+License details matter here. [Mutagen's license](https://github.com/mutagen-io/mutagen/blob/master/LICENSE)
+describes the SSPL component included in default releases and the option to
+build without it. [Ceph's COPYING](https://github.com/ceph/ceph/blob/main/COPYING)
+lists several component-specific licenses. Client licenses don't describe the
+server or hosted service. Garage and Swift publish GitHub mirrors; check the
+authoritative upstream for release and maintenance information.
+
+See [attachment recovery patterns](offline-patterns.md#attachments-and-large-blobs)
+for staging, resumable transfer, and deletion.
+
 ## What to test before committing
 
 - Create records with the network disconnected and restart the app.

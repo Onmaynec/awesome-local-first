@@ -91,6 +91,39 @@ function is registered. [urql Graphcache](https://urql.dev/docs/api/graphcache/)
 has an offline exchange with a storage adapter. Neither replaces a domain
 conflict policy, server-side deduplication, or a recovery plan.
 
+<a id="attachments-and-large-blobs"></a>
+
+## Attachments and large blobs
+
+Keep attachment metadata in the local database, but store large bytes separately
+in app-owned files or OPFS where supported. A typical write path:
+
+1. Write to a staging file, calculate a content hash and verify its length.
+   Close it and publish to the final name with a same-filesystem atomic rename
+   where available. Use the platform's durability primitives if power-loss
+   recovery is required; rename alone is not a durability guarantee.
+2. Commit the attachment reference, its hash, size and pending upload operation
+   together in the local transaction. Show it as locally saved only after both
+   stores confirm persistence. A restart can sweep orphaned staging files;
+   reconcile published files against DB references before reclaiming anything.
+3. Persist an upload session ID and progress. Resume using the server's reported
+   offset or completed parts (e.g. [tus](https://tus.io/protocols/resumable-upload)).
+   Retrying a completed upload must be safe. A remote content hash needs actual
+   verification rather than assuming every storage ETag is a checksum.
+4. Publish the remote reference only after verifying the object exists and is
+   authorized for its intended readers. On download, stage and verify bytes
+   before marking the attachment available offline.
+5. Sync metadata changes and tombstones through the chosen conflict model.
+   Garbage-collect unreferenced blobs only after the retention window and
+   required replica acknowledgements, with a policy for long-offline devices.
+   Keep a separate backup and test restoration.
+
+A content-addressed name doesn't authorize access; use per-account namespaces
+or appropriate access controls, not public hash URLs. Don't deduplicate across
+tenants if it would expose their content or its existence. On file-based sync,
+test case-only renames, symlinks, competing edits and interrupted replacements.
+Replicate closed snapshots rather than live database files.
+
 ## Test failure windows, not only the happy path
 
 | Scenario | Expected invariant |

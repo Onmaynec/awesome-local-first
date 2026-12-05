@@ -227,6 +227,36 @@ absurd-sql и localForage учитывайте состояние поддерж
 [Шаблоны offline-first](offline-patterns.ru.md) связывают эти слои: очередь
 исходящих операций, идемпотентные повторы, обновления service worker и восстановление.
 
+## Файловая синхронизация, блобы и резервные копии
+
+| Инструмент | Что передаётся | Граница конфликтов и восстановления |
+| --- | --- | --- |
+| [Syncthing](https://docs.syncthing.net/users/syncing) | Файлы между устройствами | Одновременные правки могут дать конфликтные копии, а не слияние документа |
+| [Unison](https://github.com/bcpierce00/unison) | Две реплики каталога | Обнаруживает конфликтующие изменения и позволяет их разрешить |
+| [rsync](https://github.com/RsyncProject/rsync) / [rclone](https://rclone.org/bisync/) | Передача или зеркалирование файлов | rsync и rclone sync однонаправленные; bisync — отдельный режим со своей процедурой восстановления |
+| [Nextcloud Desktop](https://github.com/nextcloud/desktop) / [Seafile Desktop](https://github.com/haiwen/seafile-client) | Локальные файлы и сервер | Клиент и сервер согласуют версии файлов, не отдельные записи базы |
+| [git-annex](https://git-annex.branchable.com/walkthrough/syncing/) / [DataLad](https://github.com/datalad/datalad) | Версии метаданных и содержимое файлов | Синхронизация истории Git не означает, что все файлы скачаны |
+| [Garage](https://github.com/deuxfleurs-org/garage) / [SeaweedFS](https://github.com/seaweedfs/seaweedfs) / [Ceph RGW](https://docs.ceph.com/en/latest/radosgw/) | Объекты в инфраструктуре хранения | Репликация кластера не заменяет офлайн-синхронизацию приложения |
+| [OpenDAL](https://github.com/apache/opendal) / [object_store](https://github.com/apache/arrow-rs-object-store) | Байты через общий API | Адаптеры не задают модель репликации; проверить возможности бэкенда |
+| [tusd](https://github.com/tus/tusd) | Возобновляемые загрузки | Продолжает передачу после сбоя; метаданные и удаления обрабатывает приложение |
+| [Litestream](https://github.com/benbjohnson/litestream) | Изменения SQLite в реплику восстановления | Бэкап и восстановление, а не слияние изменений независимых SQLite-баз |
+
+Для независимых документов подходит файловая синхронизация, для одновременных
+правок внутри документа — БД с моделью конфликтов или CRDT, для крупных
+неизменяемых блобов — объектное хранилище. Резервные копии нужны отдельно, вне
+обычного цикла репликации и удаления. Не используйте синхронизируемую папку
+с открытой SQLite-базой и её служебными файлами как общую БД устройств.
+Используйте согласованный экспорт или [SQLite Backup API](https://www.sqlite.org/backup.html).
+
+В [лицензии Mutagen](https://github.com/mutagen-io/mutagen/blob/master/LICENSE)
+описан SSPL-компонент стандартных сборок и возможность сборки без него.
+[Ceph COPYING](https://github.com/ceph/ceph/blob/main/COPYING) перечисляет лицензии
+отдельных компонентов. Лицензия клиента не определяет лицензию сервера или
+условия хостинга. Garage и Swift публикуют зеркала на GitHub; сведения о
+релизах и сопровождении проверяйте в основных репозиториях.
+
+См. [шаблоны работы с вложениями](offline-patterns.ru.md#attachments-and-large-blobs).
+
 ## Что проверить до выбора
 
 - Создайте записи без сети и перезапустите приложение.

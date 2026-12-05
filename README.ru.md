@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**148 записей · 15 категорий.**
+**159 записей · 16 категорий.**
 
 ## Содержание
 
@@ -29,6 +29,7 @@
 - [Service Workers и PWA](#service-workers-pwa) (11)
 - [Фоновая синхронизация](#background-sync) (11)
 - [Синхронизация файлов](#file-sync) (11)
+- [Объектные хранилища и передача данных](#object-storage) (11)
 - [Сравнение движков](docs/comparison.ru.md)
 - [Шаблоны offline-first](docs/offline-patterns.ru.md)
 - [Как дополнить каталог](CONTRIBUTING.md#ru)
@@ -296,6 +297,24 @@
 | [Seafile Desktop](https://github.com/haiwen/seafile-client) | Настольный клиент синхронизации библиотек Seafile. | no | Сервер/клиент | Apache-2.0 | active |
 | [Syncthing](https://github.com/syncthing/syncthing) | P2P-репликация папок с конфликтными копиями при одновременных правках. | no | P2P-файлы | MPL-2.0 | active |
 | [Unison](https://github.com/bcpierce00/unison) | Двусторонняя синхронизация каталогов с обнаружением конфликтующих правок. | no | Двусторонняя (SSH/локально) | GPL-3.0 | active |
+
+<a id="object-storage"></a>
+
+## Объектные хранилища и передача данных
+
+| Название | Описание | CRDT | Sync | Лицензия | Статус |
+| --- | --- | --- | --- | --- | --- |
+| [Apache OpenDAL](https://github.com/apache/opendal) | Единый API файловых и объектных хранилищ для локальных и удалённых сервисов. | no | Адаптер хранения | Apache-2.0 | active |
+| [Ceph Object Gateway](https://github.com/ceph/ceph) | Шлюз S3 и Swift поверх кластера хранения Ceph. | no | Репликация кластера | LGPL-2.1 / LGPL-3.0 + others | active |
+| [Garage](https://github.com/deuxfleurs-org/garage) | Самостоятельно развёртываемое S3-хранилище для небольших географически распределённых кластеров. | no | Репликация кластера | AGPL-3.0 | active |
+| [Litestream](https://github.com/benbjohnson/litestream) | Инкрементальное резервирование SQLite в локальное или удалённое хранилище; не multi-writer sync. | no | Репликация копии | Apache-2.0 | beta |
+| [OpenStack Swift](https://github.com/openstack/swift) | Распределённое REST-хранилище объектов для вложений и резервных копий. | no | Бэкенд хранения | Apache-2.0 | active |
+| [Rust object_store](https://github.com/apache/arrow-rs-object-store) | Асинхронный Rust-крейт для локальных файлов, памяти и облачных объектных API. | no | Адаптер хранения | Apache-2.0 | active |
+| [RustFS](https://github.com/rustfs/rustfs) | Сервер объектного хранения на Rust с S3-совместимыми операциями. | no | Бэкенд хранения | Apache-2.0 | active |
+| [S3Proxy](https://github.com/gaul/s3proxy) | Преобразует запросы S3 для других бэкендов хранения. | no | Только шлюз | Apache-2.0 | active |
+| [SeaweedFS](https://github.com/seaweedfs/seaweedfs) | Распределённое файловое и объектное хранилище с S3-интерфейсом. | no | Бэкенд хранения | Apache-2.0 | active |
+| [tusd](https://github.com/tus/tusd) | Эталонный сервер tus для HTTP-загрузок с продолжением после обрыва. | no | Возобновляемая загрузка | MIT | active |
+| [Versity S3 Gateway](https://github.com/versity/versitygw) | Шлюз преобразования запросов S3 для существующих хранилищ. | no | Только шлюз | Apache-2.0 | active |
 
 ## Участие
 

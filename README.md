@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**148 entries · 15 categories.**
+**159 entries · 16 categories.**
 
 ## Contents
 
@@ -29,6 +29,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Service workers & PWA](#service-workers-pwa) (11)
 - [Background sync](#background-sync) (11)
 - [File sync](#file-sync) (11)
+- [Object storage & blob transfer](#object-storage) (11)
 - [Engine comparison](docs/comparison.md)
 - [Offline architecture patterns](docs/offline-patterns.md)
 - [Contributing](CONTRIBUTING.md)
@@ -296,6 +297,24 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [Seafile Desktop](https://github.com/haiwen/seafile-client) | Desktop client for syncing Seafile libraries. | no | Server/client files | Apache-2.0 | active |
 | [Syncthing](https://github.com/syncthing/syncthing) | Peer-to-peer folder replication with conflict copies for competing edits. | no | P2P files | MPL-2.0 | active |
 | [Unison](https://github.com/bcpierce00/unison) | Two-way directory sync with explicit detection of conflicting edits. | no | Two-way (SSH/local) | GPL-3.0 | active |
+
+<a id="object-storage"></a>
+
+## Object storage & blob transfer
+
+| Name | Description | CRDT | Sync | License | Status |
+| --- | --- | --- | --- | --- | --- |
+| [Apache OpenDAL](https://github.com/apache/opendal) | Common file and object-storage API across local and remote services. | no | Storage adapter | Apache-2.0 | active |
+| [Ceph Object Gateway](https://github.com/ceph/ceph) | S3 and Swift gateway backed by a Ceph storage cluster. | no | Cluster replication | LGPL-2.1 / LGPL-3.0 + others | active |
+| [Garage](https://github.com/deuxfleurs-org/garage) | Self-hosted S3-compatible storage for geographically spread small clusters. | no | Cluster replication | AGPL-3.0 | active |
+| [Litestream](https://github.com/benbjohnson/litestream) | Incremental SQLite disaster recovery to local or remote storage; not multi-writer sync. | no | Backup replication | Apache-2.0 | beta |
+| [OpenStack Swift](https://github.com/openstack/swift) | Distributed REST object storage; useful for attachment and backup backends. | no | Storage backend | Apache-2.0 | active |
+| [Rust object_store](https://github.com/apache/arrow-rs-object-store) | Async Rust crate for local files, memory and cloud object-store APIs. | no | Storage adapter | Apache-2.0 | active |
+| [RustFS](https://github.com/rustfs/rustfs) | Rust object storage server with S3-compatible operations. | no | Storage backend | Apache-2.0 | active |
+| [S3Proxy](https://github.com/gaul/s3proxy) | Translates S3 requests to other storage backends. | no | Gateway only | Apache-2.0 | active |
+| [SeaweedFS](https://github.com/seaweedfs/seaweedfs) | Distributed file and object storage with an S3 endpoint. | no | Storage backend | Apache-2.0 | active |
+| [tusd](https://github.com/tus/tusd) | Reference tus server for HTTP uploads that resume after interruption. | no | Resumable upload | MIT | active |
+| [Versity S3 Gateway](https://github.com/versity/versitygw) | S3 translation gateway for existing storage backends. | no | Gateway only | Apache-2.0 | active |
 
 ## Contributing
 
