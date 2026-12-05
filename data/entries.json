@@ -989,15 +989,19 @@
         "en": "P2P transport",
         "ru": "P2P-транспорт"
       },
-      "license": "Apache-2.0",
+      "license": "Apache-2.0 OR MIT",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/libp2p/js-libp2p",
+      "source": "https://github.com/libp2p/js-libp2p/blob/main/README.md",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-04T02:51:15+00:00"
+        "pushed_at": "2026-12-05T06:20:34+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "license_source": "https://github.com/libp2p/js-libp2p/blob/main/packages/libp2p/package.json",
+      "reviewed_on": "2026-12-06",
+      "kind": "project",
+      "license_scope": "js-libp2p package manifest specifies Apache-2.0 OR MIT; individual modules/dependencies may differ."
     },
     {
       "id": "hypercore",
@@ -1017,12 +1021,15 @@
       "license": "MIT",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/holepunchto/hypercore",
+      "source": "https://github.com/holepunchto/hypercore/blob/main/README.md",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-04T09:57:12+00:00"
+        "pushed_at": "2026-12-04T16:27:17+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "license_source": "https://github.com/holepunchto/hypercore/blob/main/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "kind": "project"
     },
     {
       "id": "hyperswarm",
@@ -1042,12 +1049,15 @@
       "license": "MIT",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/holepunchto/hyperswarm",
+      "source": "https://github.com/holepunchto/hyperswarm/blob/main/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2026-09-22T16:37:34+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "license_source": "https://github.com/holepunchto/hyperswarm/blob/main/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "kind": "project"
     },
     {
       "id": "iroh",
@@ -1067,12 +1077,16 @@
       "license": "MIT OR Apache-2.0",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/n0-computer/iroh",
+      "source": "https://github.com/n0-computer/iroh/blob/main/README.md",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-04T09:09:42+00:00"
+        "pushed_at": "2026-12-04T18:07:37+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "license_source": "https://github.com/n0-computer/iroh/blob/main/iroh/Cargo.toml",
+      "reviewed_on": "2026-12-06",
+      "kind": "project",
+      "license_scope": "iroh crate license expression: MIT OR Apache-2.0."
     },
     {
       "id": "kubo",
@@ -1089,15 +1103,19 @@
         "en": "P2P / Bitswap",
         "ru": "P2P / Bitswap"
       },
-      "license": "MIT OR Apache-2.0",
+      "license": "MIT; newer MIT OR Apache-2.0",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/ipfs/kubo",
+      "source": "https://github.com/ipfs/kubo/blob/master/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-01T21:50:34+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "license_source": "https://github.com/ipfs/kubo/blob/master/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "kind": "project",
+      "license_scope": "LICENSE describes transition from MIT-only to dual license; some older code remains MIT-only."
     },
     {
       "id": "nostr",
@@ -1117,12 +1135,16 @@
       "license": "Public domain",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/nostr-protocol/nips/blob/master/01.md",
+      "source": "https://github.com/nostr-protocol/nips/blob/master/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-02T15:21:31+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "license_source": "https://github.com/nostr-protocol/nips/blob/master/README.md#license",
+      "reviewed_on": "2026-12-06",
+      "kind": "resource",
+      "license_scope": "NIP specifications are public domain according to README; implementations have their own licenses."
     },
     {
       "id": "webtorrent",
@@ -1142,12 +1164,15 @@
       "license": "MIT",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/webtorrent/webtorrent",
+      "source": "https://github.com/webtorrent/webtorrent/blob/master/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-03T18:37:13+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "license_source": "https://github.com/webtorrent/webtorrent/blob/master/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "kind": "project"
     },
     {
       "id": "peerjs",
@@ -1167,12 +1192,15 @@
       "license": "MIT",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/peers/peerjs",
+      "source": "https://github.com/peers/peerjs/blob/master/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2026-02-27T00:49:47+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "license_source": "https://github.com/peers/peerjs/blob/master/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "kind": "project"
     },
     {
       "id": "y-webrtc",
@@ -1192,12 +1220,15 @@
       "license": "MIT",
       "stage": "active",
       "status": "stale",
-      "source": "https://github.com/yjs/y-webrtc",
+      "source": "https://github.com/yjs/y-webrtc/blob/master/README.md",
       "github": {
         "archived": false,
         "pushed_at": "2024-04-28T12:26:31+00:00"
       },
-      "link_state": "ok"
+      "link_state": "ok",
+      "license_source": "https://github.com/yjs/y-webrtc/blob/master/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "kind": "project"
     },
     {
       "id": "wa-sqlite",

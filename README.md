@@ -117,8 +117,8 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [Hypercore](https://github.com/holepunchto/hypercore) | Replicable, signed append-only logs. | no | Log replication | MIT | active |
 | [Hyperswarm](https://github.com/holepunchto/hyperswarm) | Peer discovery and encrypted connections using a DHT. | n/a | P2P transport | MIT | active |
 | [Iroh](https://github.com/n0-computer/iroh) | QUIC connections addressed by public keys, with NAT traversal. | n/a | Direct / relay | MIT OR Apache-2.0 | active |
-| [js-libp2p](https://github.com/libp2p/js-libp2p) | Composable transports, peer discovery and stream multiplexing. | n/a | P2P transport | Apache-2.0 | active |
-| [Kubo (IPFS)](https://github.com/ipfs/kubo) | Go IPFS node for exchanging content-addressed blocks. | no | P2P / Bitswap | MIT OR Apache-2.0 | active |
+| [js-libp2p](https://github.com/libp2p/js-libp2p) | Composable transports, peer discovery and stream multiplexing. | n/a | P2P transport | Apache-2.0 OR MIT | active |
+| [Kubo (IPFS)](https://github.com/ipfs/kubo) | Go IPFS node for exchanging content-addressed blocks. | no | P2P / Bitswap | MIT; newer MIT OR Apache-2.0 | active |
 | [Nostr NIPs](https://github.com/nostr-protocol/nips) | Specifications for signed events shared via relays. | n/a | Client / relay | Public domain | active |
 | [PeerJS](https://github.com/peers/peerjs) | A simpler WebRTC API for data and media connections. | n/a | WebRTC / signaling | MIT | active |
 | [WebTorrent](https://github.com/webtorrent/webtorrent) | BitTorrent for browsers (WebRTC) and Node.js. | no | P2P file transfer | MIT | active |

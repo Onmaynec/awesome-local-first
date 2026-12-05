@@ -193,6 +193,24 @@ adjust the totals if that improves quality.
   пакетов и компонентов. Осталось проверить 43 исходные записи. Maestral и
   MinIO не добавлены как активные проекты из-за архивации репозиториев.
 
+- Batch 9: 181 entries, 18 categories. Eleven security/encryption tools and
+  eleven identity/authorization tools and specifications. Comparisons distinguish
+  transport security, storage encryption, E2EE, authentication, and permission
+  checks. Added offline grants, revocation, key lifecycle and reconnect scenarios.
+- Этап 9: 181 запись, 18 категорий. По 11 инструментов и спецификаций безопасности
+  и авторизации. Сравнения разделяют защиту транспорта, шифрование хранения,
+  E2EE, аутентификацию и проверку прав. Добавлены офлайн-разрешения, отзыв,
+  жизненный цикл ключей и сценарии восстановления соединения.
+- Batch 9 maintenance: revisited all nine P2P records, corrected js-libp2p's
+  dual license and Kubo's mixed historical license, and classified NIPs as a
+  resource rather than software. Require license evidence for reviewed entries
+  and test bilingual comparison-to-guide section links. 34 original records remain to review.
+- Сопровождение на этапе 9: перепроверены все 9 записей P2P, уточнены двойная
+  лицензия js-libp2p и исторические условия Kubo; NIPs классифицированы как
+  спецификации, а не ПО. Проверяем обязательные источники лицензий для записей
+  с датой проверки и ссылки из сравнений на разделы двуязычных руководств.
+  Осталось проверить 34 исходные записи.
+
 ## Completion gates / Критерии готовности
 
 - [ ] 250–350 unique entries / уникальных записей.

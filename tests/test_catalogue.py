@@ -2,6 +2,7 @@ import copy
 from datetime import datetime, timezone
 import json
 from pathlib import Path
+import re
 import sys
 import unittest
 from unittest.mock import Mock, MagicMock
@@ -79,6 +80,23 @@ class CatalogueTests(unittest.TestCase):
         for lang, path in (("en", "docs/offline-patterns.md"), ("ru", "docs/offline-patterns.ru.md")):
             self.assertTrue((ROOT / path).is_file())
             self.assertIn(f"]({path})", render(self.data, lang))
+
+    def test_review_requires_license_evidence(self):
+        entry = self.data["entries"][0]
+        entry["reviewed_on"] = "2026-12-06"
+        entry.pop("license_source", None)
+        with self.assertRaisesRegex(ValueError, "Reviewed entry missing license source"):
+            validate(self.data)
+
+    def test_comparison_offline_section_links(self):
+        for suffix in ("", ".ru"):
+            comparison = (ROOT / f"docs/comparison{suffix}.md").read_text(encoding="utf-8")
+            guide_name = f"offline-patterns{suffix}.md"
+            guide = (ROOT / "docs" / guide_name).read_text(encoding="utf-8")
+            anchors = re.findall(r"\]\(" + re.escape(guide_name) + r"#([a-z0-9-]+)\)", comparison)
+            self.assertTrue(anchors, guide_name)
+            for anchor in anchors:
+                self.assertEqual(guide.count(f'<a id="{anchor}"></a>'), 1, anchor)
 
     def test_rendered_anchors_are_unique(self):
         for lang in ("en", "ru"):

@@ -118,6 +118,8 @@ def validate(data):
         if "license_source" in entry:
             url_key(entry["license_source"])
         if "reviewed_on" in entry:
+            if "license_source" not in entry:
+                raise ValueError(f"Reviewed entry missing license source: {ident}")
             try:
                 value = date.fromisoformat(entry["reviewed_on"])
                 if value.isoformat() != entry["reviewed_on"]:
