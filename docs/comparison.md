@@ -258,6 +258,40 @@ authoritative upstream for release and maintenance information.
 See [attachment recovery patterns](offline-patterns.md#attachments-and-large-blobs)
 for staging, resumable transfer, and deletion.
 
+## Security and authorization
+
+Ask which adversary a layer protects against. A device with an unlocked
+database, an untrusted relay, an unauthorized peer and a stolen backup are
+different cases.
+
+| Tool | Layer | What it does not solve |
+| --- | --- | --- |
+| [SQLCipher](https://github.com/sqlcipher/sqlcipher) | Encrypted SQLite storage | Key recovery, safe sharing, network authorization |
+| [age](https://github.com/FiloSottile/age) / [Cryptomator](https://github.com/cryptomator/cryptomator) / [gocryptfs](https://github.com/rfjakob/gocryptfs) | File encryption or virtual vault | Concurrent content edits, secure endpoint after unlock |
+| [libsodium](https://doc.libsodium.org/) / [Tink](https://developers.google.com/tink) | Cryptographic building blocks | Your message format, key distribution and trust policy |
+| [rustls](https://github.com/rustls/rustls) | TLS transport | Payload confidentiality from the TLS endpoint or data at rest |
+| [OpenMLS](https://book.openmls.tech/user_manual/create_key_package.html) / [vodozemac](https://github.com/matrix-org/vodozemac) | Group / messaging encryption protocols | Application identity, delivery, durable protocol state and document permissions |
+| [UCAN](https://github.com/ucan-wg/spec) / [Biscuit](https://www.biscuitsec.org/docs/why-biscuit/) | Delegated, verifiable authorization credentials | Timely revocation without fresh state, encryption of the resource |
+| [DID Core](https://www.w3.org/TR/2022/REC-did-core-20220719/) / [did-jwt](https://github.com/decentralized-identity/did-jwt) | Identifier format and signature verification | Trust in an issuer, freshness of resolution data, or permission to write |
+| [SimpleWebAuthn](https://github.com/MasterKale/SimpleWebAuthn) / [Keycloak](https://github.com/keycloak/keycloak) | Authentication and identity service | Offline access policy for previously downloaded content |
+| [OPA](https://www.openpolicyagent.org/docs/wasm) / [Cerbos](https://github.com/cerbos/cerbos) | Policy evaluation | Freshness of policy inputs; not all Rego built-ins run natively in Wasm |
+| [OpenFGA](https://github.com/openfga/openfga) / [SpiceDB](https://github.com/authzed/spicedb) | Relationship authorization services | An always-available client-side authority while disconnected |
+
+Authentication identifies a principal, authorization grants particular actions,
+and encryption controls who can recover plaintext. A signed operation is not
+necessarily authorized, and an authorized operation need not be encrypted.
+A CRDT cannot enforce permissions merely by converging.
+
+Some libraries are protocol references rather than supported integrations:
+[libsignal's upstream README](https://github.com/signalapp/libsignal) expressly
+does not support external usage. UCAN protocol versions are also important;
+don't assume an older ucanto dependency implements the current specification.
+SQLCipher community source and its commercial integrations have different terms,
+as do Cerbos's open-source PDP and hosted features.
+
+See [the security and offline authorization patterns](offline-patterns.md#security-and-offline-authorization)
+for key storage, offline edits and reconnect validation.
+
 ## What to test before committing
 
 - Create records with the network disconnected and restart the app.

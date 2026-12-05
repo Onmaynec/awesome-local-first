@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**170 entries · 17 categories.**
+**181 entries · 18 categories.**
 
 ## Contents
 
@@ -31,6 +31,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [File sync](#file-sync) (11)
 - [Object storage & blob transfer](#object-storage) (11)
 - [Security & encryption](#security-encryption) (11)
+- [Identity & authorization](#identity-authorization) (11)
 - [Engine comparison](docs/comparison.md)
 - [Offline architecture patterns](docs/offline-patterns.md)
 - [Contributing](CONTRIBUTING.md)
@@ -334,6 +335,24 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [SQLCipher](https://github.com/sqlcipher/sqlcipher) | SQLite fork with encrypted database pages and integrity checks. | n/a | Local at rest | BSD-3-Clause | active |
 | [Tink Java](https://github.com/tink-crypto/tink-java) | High-level crypto APIs with keysets, useful for encrypted local data and messages. | n/a | Crypto toolkit | Apache-2.0 | active |
 | [vodozemac](https://github.com/matrix-org/vodozemac) | Rust implementation of Matrix Olm and Megolm cryptographic protocols. | n/a | E2EE building block | Apache-2.0 | active |
+
+<a id="identity-authorization"></a>
+
+## Identity & authorization
+
+| Name | Description | CRDT | Sync | License | Status |
+| --- | --- | --- | --- | --- | --- |
+| [Cerbos](https://github.com/cerbos/cerbos) | Self-hosted policy decision point for resource and principal permissions. | n/a | Policy service | Apache-2.0 | active |
+| [DID Core 1.0](https://www.w3.org/TR/2022/REC-did-core-20220719/) | W3C Recommendation for decentralized identifiers and DID documents; resolution is method-specific. | n/a | Identity specification | W3C Software and Document (2015) | active |
+| [did-jwt](https://github.com/decentralized-identity/did-jwt) | Sign and verify JWTs using DID-resolved public keys; connectivity depends on the DID method. | n/a | DID verification | Apache-2.0 | active |
+| [Eclipse Biscuit](https://github.com/eclipse-biscuit/biscuit) | Authorization token specification with offline attenuation and public-key verification. | n/a | Capability spec | Apache-2.0 | active |
+| [Keycloak](https://github.com/keycloak/keycloak) | Self-hosted identity provider for login and token issuance. | n/a | Identity server | Apache-2.0 | active |
+| [Open Policy Agent](https://github.com/open-policy-agent/opa) | General-purpose Rego policy engine; supported policies can be compiled to Wasm. | n/a | Policy evaluation | Apache-2.0 | active |
+| [OpenFGA](https://github.com/openfga/openfga) | Relationship-based authorization service for server-side access decisions. | n/a | Authorization server | Apache-2.0 | active |
+| [SimpleWebAuthn](https://github.com/MasterKale/SimpleWebAuthn) | Browser and server packages for WebAuthn registration and authentication. | n/a | Client / RP server | MIT | active |
+| [SpiceDB](https://github.com/authzed/spicedb) | Relationship and permission database inspired by Zanzibar. | n/a | Authorization server | Apache-2.0 | active |
+| [UCAN specification](https://github.com/ucan-wg/spec) | Delegable, publicly verifiable capabilities; includes revocation and invocation specifications. | n/a | Capability spec | Community Specification License 1.0 | active |
+| [ucanto](https://github.com/storacha/ucanto) | UCAN-based RPC toolkit for defining capabilities, validating proofs and executing invocations. | n/a | Capability RPC | Apache-2.0 AND MIT | active |
 
 ## Contributing
 

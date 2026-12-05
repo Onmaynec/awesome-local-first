@@ -257,6 +257,39 @@ absurd-sql и localForage учитывайте состояние поддерж
 
 См. [шаблоны работы с вложениями](offline-patterns.ru.md#attachments-and-large-blobs).
 
+## Безопасность и авторизация
+
+Сначала определите, от какой угрозы защищает каждый слой. Разблокированная
+локальная база, недоверенный ретранслятор, посторонний участник и украденная
+резервная копия — разные случаи.
+
+| Инструмент | Слой | Какие задачи остаются |
+| --- | --- | --- |
+| [SQLCipher](https://github.com/sqlcipher/sqlcipher) | Шифрование файлов SQLite | Восстановление ключей, совместный доступ и сетевая авторизация |
+| [age](https://github.com/FiloSottile/age) / [Cryptomator](https://github.com/cryptomator/cryptomator) / [gocryptfs](https://github.com/rfjakob/gocryptfs) | Шифрование файлов или виртуальное хранилище | Одновременные правки содержимого, защита разблокированного устройства |
+| [libsodium](https://doc.libsodium.org/) / [Tink](https://developers.google.com/tink) | Криптографические компоненты | Формат сообщений, распределение ключей и модель доверия |
+| [rustls](https://github.com/rustls/rustls) | TLS-транспорт | Сокрытие данных от конечной точки TLS и шифрование на диске |
+| [OpenMLS](https://book.openmls.tech/user_manual/create_key_package.html) / [vodozemac](https://github.com/matrix-org/vodozemac) | Протоколы шифрования сообщений | Идентификация приложения, доставка, хранение состояния протокола и права на документ |
+| [UCAN](https://github.com/ucan-wg/spec) / [Biscuit](https://www.biscuitsec.org/docs/why-biscuit/) | Делегируемые проверяемые полномочия | Своевременный отзыв без свежего состояния, шифрование ресурса |
+| [DID Core](https://www.w3.org/TR/2022/REC-did-core-20220719/) / [did-jwt](https://github.com/decentralized-identity/did-jwt) | Формат идентификаторов и проверка подписей | Доверие к издателю, свежесть разрешения DID, разрешение на запись |
+| [SimpleWebAuthn](https://github.com/MasterKale/SimpleWebAuthn) / [Keycloak](https://github.com/keycloak/keycloak) | Аутентификация и сервис идентификации | Политика офлайн-доступа к уже скачанным данным |
+| [OPA](https://www.openpolicyagent.org/docs/wasm) / [Cerbos](https://github.com/cerbos/cerbos) | Вычисление политик | Свежесть входных данных; не все встроенные функции Rego доступны в Wasm |
+| [OpenFGA](https://github.com/openfga/openfga) / [SpiceDB](https://github.com/authzed/spicedb) | Сервисы проверки прав на основе отношений | Постоянно доступный независимый источник прав на отключённом клиенте |
+
+Аутентификация устанавливает личность, авторизация выдаёт право на конкретное
+действие, а шифрование определяет, кто может получить открытый текст. Подписанная
+операция не обязательно разрешена. Сходимость CRDT сама по себе не даёт контроля
+доступа.
+
+Некоторые библиотеки — примеры реализации протоколов, а не поддерживаемые
+интеграции: [README libsignal](https://github.com/signalapp/libsignal) прямо
+указывает, что использование вне Signal не поддерживается. У UCAN также важна
+версия протокола: не считайте старую библиотеку ucanto реализацией последней
+спецификации без проверки. Исходники SQLCipher Community и коммерческие
+интеграции имеют разные условия, как и открытый PDP Cerbos и облачные функции.
+
+См. [шаблоны безопасности и офлайн-авторизации](offline-patterns.ru.md#security-and-offline-authorization).
+
 ## Что проверить до выбора
 
 - Создайте записи без сети и перезапустите приложение.

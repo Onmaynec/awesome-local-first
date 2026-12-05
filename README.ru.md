@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**170 записей · 17 категорий.**
+**181 записей · 18 категорий.**
 
 ## Содержание
 
@@ -31,6 +31,7 @@
 - [Синхронизация файлов](#file-sync) (11)
 - [Объектные хранилища и передача данных](#object-storage) (11)
 - [Безопасность и шифрование](#security-encryption) (11)
+- [Идентификация и авторизация](#identity-authorization) (11)
 - [Сравнение движков](docs/comparison.ru.md)
 - [Шаблоны offline-first](docs/offline-patterns.ru.md)
 - [Как дополнить каталог](CONTRIBUTING.md#ru)
@@ -334,6 +335,24 @@
 | [SQLCipher](https://github.com/sqlcipher/sqlcipher) | Форк SQLite с шифрованием страниц базы и проверкой целостности. | n/a | Локально, на диске | BSD-3-Clause | active |
 | [Tink Java](https://github.com/tink-crypto/tink-java) | Высокоуровневые криптографические API и наборы ключей для данных устройства и сообщений. | n/a | Криптоинструментарий | Apache-2.0 | active |
 | [vodozemac](https://github.com/matrix-org/vodozemac) | Rust-реализация криптографических протоколов Matrix Olm и Megolm. | n/a | Компонент E2EE | Apache-2.0 | active |
+
+<a id="identity-authorization"></a>
+
+## Идентификация и авторизация
+
+| Название | Описание | CRDT | Sync | Лицензия | Статус |
+| --- | --- | --- | --- | --- | --- |
+| [Cerbos](https://github.com/cerbos/cerbos) | Самостоятельно развёртываемый движок политик доступа субъектов к ресурсам. | n/a | Сервис политик | Apache-2.0 | active |
+| [DID Core 1.0](https://www.w3.org/TR/2022/REC-did-core-20220719/) | Рекомендация W3C по децентрализованным идентификаторам и DID-документам; разрешение зависит от метода. | n/a | Спецификация идентификации | W3C Software and Document (2015) | active |
+| [did-jwt](https://github.com/decentralized-identity/did-jwt) | Подпись и проверка JWT с публичными ключами из DID; потребность в сети зависит от DID-метода. | n/a | Проверка DID | Apache-2.0 | active |
+| [Eclipse Biscuit](https://github.com/eclipse-biscuit/biscuit) | Спецификация токенов авторизации с офлайн-сужением полномочий и проверкой открытым ключом. | n/a | Спецификация полномочий | Apache-2.0 | active |
+| [Keycloak](https://github.com/keycloak/keycloak) | Самостоятельно развёртываемый провайдер идентификации, входа и выпуска токенов. | n/a | Сервер идентификации | Apache-2.0 | active |
+| [Open Policy Agent](https://github.com/open-policy-agent/opa) | Универсальный движок политик Rego; поддерживаемые политики компилируются в Wasm. | n/a | Выполнение политик | Apache-2.0 | active |
+| [OpenFGA](https://github.com/openfga/openfga) | Сервис авторизации на основе отношений для серверной проверки доступа. | n/a | Сервер авторизации | Apache-2.0 | active |
+| [SimpleWebAuthn](https://github.com/MasterKale/SimpleWebAuthn) | Браузерные и серверные пакеты регистрации и аутентификации WebAuthn. | n/a | Клиент / RP-сервер | MIT | active |
+| [SpiceDB](https://github.com/authzed/spicedb) | База отношений и разрешений по модели Zanzibar. | n/a | Сервер авторизации | Apache-2.0 | active |
+| [UCAN specification](https://github.com/ucan-wg/spec) | Делегируемые публично проверяемые полномочия; спецификации отзыва и вызова. | n/a | Спецификация полномочий | Community Specification License 1.0 | active |
+| [ucanto](https://github.com/storacha/ucanto) | RPC-инструментарий UCAN для описания полномочий, проверки доказательств и вызовов. | n/a | RPC полномочий | Apache-2.0 AND MIT | active |
 
 ## Участие
 

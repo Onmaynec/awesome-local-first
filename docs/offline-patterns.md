@@ -124,6 +124,60 @@ tenants if it would expose their content or its existence. On file-based sync,
 test case-only renames, symlinks, competing edits and interrupted replacements.
 Replicate closed snapshots rather than live database files.
 
+<a id="security-and-offline-authorization"></a>
+
+## Security and offline authorization
+
+Set a threat model before choosing crypto. Write down who can read the local
+database, the transport, remote objects, backup snapshots, and sync metadata.
+TLS protects a connection; end-to-end encryption must also protect content
+from an intermediate service. Encryption at rest helps with stolen storage,
+not with malware running as an unlocked user.
+
+### Key lifecycle
+
+- Use established, maintained crypto libraries and authenticated encryption.
+  Don't build a new protocol by combining raw primitives. Use the library's
+  documented nonce and key rules and bind the account, document and protocol
+  context as authenticated data where supported.
+- Keep keys separate from ciphertext. Prefer platform keystores where available;
+  define a recovery mechanism that doesn't silently replace an inaccessible key
+  and make the existing data unreadable. Protect exports and logs too.
+- Assign devices distinct identities. Plan onboarding and removal, key rotation,
+  secure persistence of protocol state, and recovery after a failed migration.
+  End-to-end encryption can still reveal sizes, timing and routing metadata.
+- If access is removed, rotate appropriate future encryption keys and stop
+  distributing new data to removed devices. Previously retrieved plaintext or
+  old keys cannot be remotely erased with a cryptographic guarantee.
+
+### An offline grant is not a permanent entitlement
+
+Store a locally verifiable grant (or an explicitly scoped cached session) with
+its permissions, issuer, audience, account/resource, expiry and policy version.
+Use a trusted clock/policy where available; account for clock rollback and
+define what happens when grant freshness cannot be established. If a capability
+chain is used, check every delegation and scope reduction, not only signatures.
+UCAN and [Biscuit](https://www.biscuitsec.org/docs/guides/revocation/) are examples;
+revocation state still needs delivery.
+
+For ordinary private drafts, allow editing locally under the app's documented
+offline policy. Mark unsynchronized changes as pending; do not imply that remote
+peers have accepted them. Actions involving server-side privileges or sensitive
+shared resources may need to wait for fresh authorization.
+
+On reconnect, authenticate the device and account, synchronize policy/revocation
+state and validate every queued operation at the receiving trust boundary.
+Check the resource, action, actor, replay identifier and current permissions
+before merge or side effects. Reject unauthorized operations without silently
+discarding the user's unsynced work: preserve a private draft or export only if
+the account policy permits it. Never replay it under another user's session.
+
+A client-local policy decision can guide the UX; it is not sufficient proof to
+a server or another peer. Offline verification is only as fresh as the local
+policy, keys and revocation data. Choose a bounded offline access window or
+require connectivity for high-risk actions; immediate global revocation during
+a network partition is not achievable.
+
 ## Test failure windows, not only the happy path
 
 | Scenario | Expected invariant |
@@ -135,6 +189,9 @@ Replicate closed snapshots rather than live database files.
 | New app version opens old database, then network drops | Migration is resumable or rolls back; data and queue survive |
 | Access revoked while offline | Queued work stops at authorization failure; data remains recoverable under the app's account policy |
 | Storage quota/eviction | Failure is visible; recovery/export path is tested, no false “saved” message |
+| Removed device sends an old but correctly signed queued write | Current receiver authorization rejects it; local draft recovery follows account policy |
+| Rotate keys, then restore an earlier backup or reconnect an old device | Recover only authorized history; do not accept new data encrypted under a revoked key by accident |
+| Clock moves backwards while offline grant expires | No indefinite extension of authorization; require refresh when freshness is unknown |
 
 These are qualitative design patterns, not a production implementation or a
 guarantee from any listed library. Test with the target browser/OS, two real

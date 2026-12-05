@@ -84,6 +84,11 @@
       "id": "security-encryption",
       "en": "Security & encryption",
       "ru": "Безопасность и шифрование"
+    },
+    {
+      "id": "identity-authorization",
+      "en": "Identity & authorization",
+      "ru": "Идентификация и авторизация"
     }
   ],
   "entries": [
@@ -4743,6 +4748,314 @@
         "archived": false,
         "pushed_at": "2026-12-05T20:24:04+00:00"
       }
+    },
+    {
+      "id": "ucan",
+      "name": "UCAN specification",
+      "category": "identity-authorization",
+      "url": "https://github.com/ucan-wg/spec",
+      "repo": "ucan-wg/spec",
+      "description": {
+        "en": "Delegable, publicly verifiable capabilities; includes revocation and invocation specifications.",
+        "ru": "Делегируемые публично проверяемые полномочия; спецификации отзыва и вызова."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Capability spec",
+        "ru": "Спецификация полномочий"
+      },
+      "license": "Community Specification License 1.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/ucan-wg/spec/blob/main/README.md",
+      "kind": "resource",
+      "license_source": "https://github.com/ucan-wg/spec/blob/main/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-10-22T20:21:10+00:00"
+      },
+      "license_scope": "Specification uses Community Specification License 1.0; sample/source code MIT unless otherwise stated."
+    },
+    {
+      "id": "ucanto",
+      "name": "ucanto",
+      "category": "identity-authorization",
+      "url": "https://github.com/storacha/ucanto",
+      "repo": "storacha/ucanto",
+      "description": {
+        "en": "UCAN-based RPC toolkit for defining capabilities, validating proofs and executing invocations.",
+        "ru": "RPC-инструментарий UCAN для описания полномочий, проверки доказательств и вызовов."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Capability RPC",
+        "ru": "RPC полномочий"
+      },
+      "license": "Apache-2.0 AND MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/storacha/ucanto/blob/main/Readme.md",
+      "kind": "project",
+      "license_source": "https://github.com/storacha/ucanto/blob/main/packages/core/package.json",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-03-13T11:53:01+00:00"
+      },
+      "license_scope": "Package @ucanto/core declares Apache-2.0 AND MIT; check the version of UCAN implemented."
+    },
+    {
+      "id": "did-core",
+      "name": "DID Core 1.0",
+      "category": "identity-authorization",
+      "url": "https://www.w3.org/TR/2022/REC-did-core-20220719/",
+      "description": {
+        "en": "W3C Recommendation for decentralized identifiers and DID documents; resolution is method-specific.",
+        "ru": "Рекомендация W3C по децентрализованным идентификаторам и DID-документам; разрешение зависит от метода."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Identity specification",
+        "ru": "Спецификация идентификации"
+      },
+      "license": "W3C Software and Document (2015)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://www.w3.org/TR/2022/REC-did-core-20220719/",
+      "kind": "resource",
+      "license_source": "https://www.w3.org/copyright/software-license-2015/",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "license_scope": "Published 1.0 Recommendation; newer drafts are separate versions."
+    },
+    {
+      "id": "did-jwt",
+      "name": "did-jwt",
+      "category": "identity-authorization",
+      "url": "https://github.com/decentralized-identity/did-jwt",
+      "repo": "decentralized-identity/did-jwt",
+      "description": {
+        "en": "Sign and verify JWTs using DID-resolved public keys; connectivity depends on the DID method.",
+        "ru": "Подпись и проверка JWT с публичными ключами из DID; потребность в сети зависит от DID-метода."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "DID verification",
+        "ru": "Проверка DID"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/decentralized-identity/did-jwt/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/decentralized-identity/did-jwt/blob/master/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-05T06:54:29+00:00"
+      }
+    },
+    {
+      "id": "simplewebauthn",
+      "name": "SimpleWebAuthn",
+      "category": "identity-authorization",
+      "url": "https://github.com/MasterKale/SimpleWebAuthn",
+      "repo": "MasterKale/SimpleWebAuthn",
+      "description": {
+        "en": "Browser and server packages for WebAuthn registration and authentication.",
+        "ru": "Браузерные и серверные пакеты регистрации и аутентификации WebAuthn."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Client / RP server",
+        "ru": "Клиент / RP-сервер"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/MasterKale/SimpleWebAuthn/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/MasterKale/SimpleWebAuthn/blob/master/LICENSE.md",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T16:01:11+00:00"
+      }
+    },
+    {
+      "id": "biscuit",
+      "name": "Eclipse Biscuit",
+      "category": "identity-authorization",
+      "url": "https://github.com/eclipse-biscuit/biscuit",
+      "repo": "eclipse-biscuit/biscuit",
+      "description": {
+        "en": "Authorization token specification with offline attenuation and public-key verification.",
+        "ru": "Спецификация токенов авторизации с офлайн-сужением полномочий и проверкой открытым ключом."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Capability spec",
+        "ru": "Спецификация полномочий"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://www.biscuitsec.org/docs/why-biscuit/",
+      "kind": "resource",
+      "license_source": "https://github.com/eclipse-biscuit/biscuit/blob/main/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-21T19:38:47+00:00"
+      },
+      "license_scope": "Specification repository; revocation information must be supplied by the application."
+    },
+    {
+      "id": "opa",
+      "name": "Open Policy Agent",
+      "category": "identity-authorization",
+      "url": "https://github.com/open-policy-agent/opa",
+      "repo": "open-policy-agent/opa",
+      "description": {
+        "en": "General-purpose Rego policy engine; supported policies can be compiled to Wasm.",
+        "ru": "Универсальный движок политик Rego; поддерживаемые политики компилируются в Wasm."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Policy evaluation",
+        "ru": "Выполнение политик"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://www.openpolicyagent.org/docs/wasm",
+      "kind": "project",
+      "license_source": "https://github.com/open-policy-agent/opa/blob/main/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-05T11:33:25+00:00"
+      }
+    },
+    {
+      "id": "openfga",
+      "name": "OpenFGA",
+      "category": "identity-authorization",
+      "url": "https://github.com/openfga/openfga",
+      "repo": "openfga/openfga",
+      "description": {
+        "en": "Relationship-based authorization service for server-side access decisions.",
+        "ru": "Сервис авторизации на основе отношений для серверной проверки доступа."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Authorization server",
+        "ru": "Сервер авторизации"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/openfga/openfga/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/openfga/openfga/blob/main/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-05T12:45:32+00:00"
+      }
+    },
+    {
+      "id": "spicedb",
+      "name": "SpiceDB",
+      "category": "identity-authorization",
+      "url": "https://github.com/authzed/spicedb",
+      "repo": "authzed/spicedb",
+      "description": {
+        "en": "Relationship and permission database inspired by Zanzibar.",
+        "ru": "База отношений и разрешений по модели Zanzibar."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Authorization server",
+        "ru": "Сервер авторизации"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/authzed/spicedb/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/authzed/spicedb/blob/main/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T22:52:52+00:00"
+      }
+    },
+    {
+      "id": "keycloak",
+      "name": "Keycloak",
+      "category": "identity-authorization",
+      "url": "https://github.com/keycloak/keycloak",
+      "repo": "keycloak/keycloak",
+      "description": {
+        "en": "Self-hosted identity provider for login and token issuance.",
+        "ru": "Самостоятельно развёртываемый провайдер идентификации, входа и выпуска токенов."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Identity server",
+        "ru": "Сервер идентификации"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/keycloak/keycloak/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/keycloak/keycloak/blob/main/LICENSE.txt",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T15:06:36+00:00"
+      }
+    },
+    {
+      "id": "cerbos",
+      "name": "Cerbos",
+      "category": "identity-authorization",
+      "url": "https://github.com/cerbos/cerbos",
+      "repo": "cerbos/cerbos",
+      "description": {
+        "en": "Self-hosted policy decision point for resource and principal permissions.",
+        "ru": "Самостоятельно развёртываемый движок политик доступа субъектов к ресурсам."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Policy service",
+        "ru": "Сервис политик"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/cerbos/cerbos/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/cerbos/cerbos/blob/main/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T12:46:27+00:00"
+      },
+      "license_scope": "Open-source PDP repository; managed Hub and its features have separate terms."
     }
   ]
 }
