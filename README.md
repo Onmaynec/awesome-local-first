@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**137 entries · 14 categories.**
+**148 entries · 15 categories.**
 
 ## Contents
 
@@ -28,6 +28,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Desktop](#desktop) (11)
 - [Service workers & PWA](#service-workers-pwa) (11)
 - [Background sync](#background-sync) (11)
+- [File sync](#file-sync) (11)
 - [Engine comparison](docs/comparison.md)
 - [Offline architecture patterns](docs/offline-patterns.md)
 - [Contributing](CONTRIBUTING.md)
@@ -277,6 +278,24 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [react-native-background-fetch](https://github.com/transistorsoft/react-native-background-fetch) | Background fetch callbacks on iOS and Android; delivery is best-effort. | no | Scheduling only | MIT | active |
 | [TanStack Query](https://github.com/TanStack/query) | Paused mutations can be persisted and resumed with a persister and default mutation function. | no | API mutations / retry | MIT | active |
 | [urql Graphcache](https://github.com/urql-graphql/urql) | Normalized GraphQL cache with optional storage-backed offlineExchange. | no | GraphQL mutations | MIT | active |
+
+<a id="file-sync"></a>
+
+## File sync
+
+| Name | Description | CRDT | Sync | License | Status |
+| --- | --- | --- | --- | --- | --- |
+| [DataLad](https://github.com/datalad/datalad) | Versioned datasets using Git and git-annex; retrieve file content on demand. | no | Git / annex | MIT | active |
+| [git-annex](https://git-annex.branchable.com/) | Git-based file tracking with explicit control over which replicas hold the actual content. | no | Git metadata / content | AGPL-3.0-or-later | active |
+| [Mutagen](https://github.com/mutagen-io/mutagen) | Continuous file sync between local and remote development environments. | no | Configurable file sync | MIT + SSPL-1.0 | active |
+| [Nextcloud Desktop](https://github.com/nextcloud/desktop) | Keeps selected folders on desktop devices in sync with a Nextcloud server. | no | Server/client folders | GPL-2.0-or-later | active |
+| [OneDrive Client for Linux](https://github.com/abraunegg/onedrive) | Unofficial OneDrive client with one- and two-way modes on Linux and BSD. | no | Cloud files | GPL-3.0 | active |
+| [ownCloud Desktop](https://github.com/owncloud/client) | Synchronizes local folders with ownCloud Infinite Scale. | no | Server/client folders | GPL-2.0-or-later | active |
+| [rclone](https://github.com/rclone/rclone) | Copy or mirror files across cloud backends; separate bisync mode. | no | One-way / bisync | MIT | active |
+| [rsync](https://github.com/RsyncProject/rsync) | Delta-based file transfer for mirroring and backups, not automatic two-way merge. | no | One-way | GPL-3.0-or-later | active |
+| [Seafile Desktop](https://github.com/haiwen/seafile-client) | Desktop client for syncing Seafile libraries. | no | Server/client files | Apache-2.0 | active |
+| [Syncthing](https://github.com/syncthing/syncthing) | Peer-to-peer folder replication with conflict copies for competing edits. | no | P2P files | MPL-2.0 | active |
+| [Unison](https://github.com/bcpierce00/unison) | Two-way directory sync with explicit detection of conflicting edits. | no | Two-way (SSH/local) | GPL-3.0 | active |
 
 ## Contributing
 

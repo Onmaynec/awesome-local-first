@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**137 записей · 14 категорий.**
+**148 записей · 15 категорий.**
 
 ## Содержание
 
@@ -28,6 +28,7 @@
 - [Настольная разработка](#desktop) (11)
 - [Service Workers и PWA](#service-workers-pwa) (11)
 - [Фоновая синхронизация](#background-sync) (11)
+- [Синхронизация файлов](#file-sync) (11)
 - [Сравнение движков](docs/comparison.ru.md)
 - [Шаблоны offline-first](docs/offline-patterns.ru.md)
 - [Как дополнить каталог](CONTRIBUTING.md#ru)
@@ -277,6 +278,24 @@
 | [react-native-background-fetch](https://github.com/transistorsoft/react-native-background-fetch) | Фоновые вызовы iOS и Android без гарантий времени доставки. | no | Только планирование | MIT | active |
 | [TanStack Query](https://github.com/TanStack/query) | Отложенные мутации можно сохранить и возобновить с persister и функцией мутации по умолчанию. | no | Мутации API / повтор | MIT | active |
 | [urql Graphcache](https://github.com/urql-graphql/urql) | Нормализованный GraphQL-кеш с offlineExchange и подключаемым хранилищем. | no | Мутации GraphQL | MIT | active |
+
+<a id="file-sync"></a>
+
+## Синхронизация файлов
+
+| Название | Описание | CRDT | Sync | Лицензия | Статус |
+| --- | --- | --- | --- | --- | --- |
+| [DataLad](https://github.com/datalad/datalad) | Версионирование наборов данных через Git и git-annex, получение содержимого по запросу. | no | Git / annex | MIT | active |
+| [git-annex](https://git-annex.branchable.com/) | Учёт файлов через Git с явным управлением репликами, содержащими данные. | no | Метаданные Git / содержимое | AGPL-3.0-or-later | active |
+| [Mutagen](https://github.com/mutagen-io/mutagen) | Непрерывная синхронизация файлов между локальной и удалённой средами разработки. | no | Настраиваемая файловая | MIT + SSPL-1.0 | active |
+| [Nextcloud Desktop](https://github.com/nextcloud/desktop) | Синхронизация выбранных папок на компьютерах с сервером Nextcloud. | no | Сервер/клиент | GPL-2.0-or-later | active |
+| [OneDrive Client for Linux](https://github.com/abraunegg/onedrive) | Неофициальный клиент OneDrive с одно- и двусторонними режимами для Linux и BSD. | no | Облачные файлы | GPL-3.0 | active |
+| [ownCloud Desktop](https://github.com/owncloud/client) | Синхронизация локальных папок с ownCloud Infinite Scale. | no | Сервер/клиент | GPL-2.0-or-later | active |
+| [rclone](https://github.com/rclone/rclone) | Копирование и зеркалирование файлов между облачными хранилищами; отдельный режим bisync. | no | Односторонняя / bisync | MIT | active |
+| [rsync](https://github.com/RsyncProject/rsync) | Передача файлов по дельтам для зеркалирования и резервных копий, без двустороннего слияния. | no | Односторонняя | GPL-3.0-or-later | active |
+| [Seafile Desktop](https://github.com/haiwen/seafile-client) | Настольный клиент синхронизации библиотек Seafile. | no | Сервер/клиент | Apache-2.0 | active |
+| [Syncthing](https://github.com/syncthing/syncthing) | P2P-репликация папок с конфликтными копиями при одновременных правках. | no | P2P-файлы | MPL-2.0 | active |
+| [Unison](https://github.com/bcpierce00/unison) | Двусторонняя синхронизация каталогов с обнаружением конфликтующих правок. | no | Двусторонняя (SSH/локально) | GPL-3.0 | active |
 
 ## Участие
 

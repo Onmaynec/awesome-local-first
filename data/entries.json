@@ -69,6 +69,11 @@
       "id": "background-sync",
       "en": "Background sync",
       "ru": "Фоновая синхронизация"
+    },
+    {
+      "id": "file-sync",
+      "en": "File sync",
+      "ru": "Синхронизация файлов"
     }
   ],
   "entries": [
@@ -3756,6 +3761,316 @@
       "reviewed_on": "2026-12-04",
       "link_state": "unchecked",
       "license_scope": "Platform API documentation; no open documentation license verified"
+    },
+    {
+      "id": "syncthing",
+      "name": "Syncthing",
+      "category": "file-sync",
+      "url": "https://github.com/syncthing/syncthing",
+      "repo": "syncthing/syncthing",
+      "description": {
+        "en": "Peer-to-peer folder replication with conflict copies for competing edits.",
+        "ru": "P2P-репликация папок с конфликтными копиями при одновременных правках."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "P2P files",
+        "ru": "P2P-файлы"
+      },
+      "license": "MPL-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://docs.syncthing.net/users/syncing",
+      "kind": "project",
+      "license_source": "https://github.com/syncthing/syncthing/blob/main/LICENSE",
+      "reviewed_on": "2026-12-05",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-01T16:40:13+00:00"
+      }
+    },
+    {
+      "id": "rclone",
+      "name": "rclone",
+      "category": "file-sync",
+      "url": "https://github.com/rclone/rclone",
+      "repo": "rclone/rclone",
+      "description": {
+        "en": "Copy or mirror files across cloud backends; separate bisync mode.",
+        "ru": "Копирование и зеркалирование файлов между облачными хранилищами; отдельный режим bisync."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "One-way / bisync",
+        "ru": "Односторонняя / bisync"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://rclone.org/bisync/",
+      "kind": "project",
+      "license_source": "https://github.com/rclone/rclone/blob/master/COPYING",
+      "reviewed_on": "2026-12-05",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T11:41:54+00:00"
+      }
+    },
+    {
+      "id": "unison",
+      "name": "Unison",
+      "category": "file-sync",
+      "url": "https://github.com/bcpierce00/unison",
+      "repo": "bcpierce00/unison",
+      "description": {
+        "en": "Two-way directory sync with explicit detection of conflicting edits.",
+        "ru": "Двусторонняя синхронизация каталогов с обнаружением конфликтующих правок."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Two-way (SSH/local)",
+        "ru": "Двусторонняя (SSH/локально)"
+      },
+      "license": "GPL-3.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/bcpierce00/unison/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/bcpierce00/unison/blob/master/LICENSE",
+      "reviewed_on": "2026-12-05",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-09-20T17:36:12+00:00"
+      }
+    },
+    {
+      "id": "rsync",
+      "name": "rsync",
+      "category": "file-sync",
+      "url": "https://github.com/RsyncProject/rsync",
+      "repo": "RsyncProject/rsync",
+      "description": {
+        "en": "Delta-based file transfer for mirroring and backups, not automatic two-way merge.",
+        "ru": "Передача файлов по дельтам для зеркалирования и резервных копий, без двустороннего слияния."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "One-way",
+        "ru": "Односторонняя"
+      },
+      "license": "GPL-3.0-or-later",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/RsyncProject/rsync/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/RsyncProject/rsync/blob/master/COPYING",
+      "reviewed_on": "2026-12-05",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T15:50:42+00:00"
+      },
+      "license_scope": "COPYING includes OpenSSL and xxhash linking exceptions; rsync.h specifies GPL-3.0-or-later."
+    },
+    {
+      "id": "mutagen",
+      "name": "Mutagen",
+      "category": "file-sync",
+      "url": "https://github.com/mutagen-io/mutagen",
+      "repo": "mutagen-io/mutagen",
+      "description": {
+        "en": "Continuous file sync between local and remote development environments.",
+        "ru": "Непрерывная синхронизация файлов между локальной и удалённой средами разработки."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Configurable file sync",
+        "ru": "Настраиваемая файловая"
+      },
+      "license": "MIT + SSPL-1.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/mutagen-io/mutagen/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/mutagen-io/mutagen/blob/master/LICENSE",
+      "reviewed_on": "2026-12-05",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-04-22T12:01:52+00:00"
+      },
+      "license_scope": "Core MIT; sspl directory and default official releases include SSPL code. Non-SSPL builds are possible."
+    },
+    {
+      "id": "nextcloud-desktop",
+      "name": "Nextcloud Desktop",
+      "category": "file-sync",
+      "url": "https://github.com/nextcloud/desktop",
+      "repo": "nextcloud/desktop",
+      "description": {
+        "en": "Keeps selected folders on desktop devices in sync with a Nextcloud server.",
+        "ru": "Синхронизация выбранных папок на компьютерах с сервером Nextcloud."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Server/client folders",
+        "ru": "Сервер/клиент"
+      },
+      "license": "GPL-2.0-or-later",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/nextcloud/desktop/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/nextcloud/desktop/blob/master/COPYING",
+      "reviewed_on": "2026-12-05",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-05T03:08:53+00:00"
+      },
+      "license_scope": "Desktop client; server and extensions are separate components."
+    },
+    {
+      "id": "seafile-desktop",
+      "name": "Seafile Desktop",
+      "category": "file-sync",
+      "url": "https://github.com/haiwen/seafile-client",
+      "repo": "haiwen/seafile-client",
+      "description": {
+        "en": "Desktop client for syncing Seafile libraries.",
+        "ru": "Настольный клиент синхронизации библиотек Seafile."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Server/client files",
+        "ru": "Сервер/клиент"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/haiwen/seafile-client/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/haiwen/seafile-client/blob/master/LICENSE",
+      "reviewed_on": "2026-12-05",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T02:14:37+00:00"
+      },
+      "license_scope": "Qt desktop client repository only; server, seafile library and other components have separate licenses."
+    },
+    {
+      "id": "onedrive-linux",
+      "name": "OneDrive Client for Linux",
+      "category": "file-sync",
+      "url": "https://github.com/abraunegg/onedrive",
+      "repo": "abraunegg/onedrive",
+      "description": {
+        "en": "Unofficial OneDrive client with one- and two-way modes on Linux and BSD.",
+        "ru": "Неофициальный клиент OneDrive с одно- и двусторонними режимами для Linux и BSD."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Cloud files",
+        "ru": "Облачные файлы"
+      },
+      "license": "GPL-3.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/abraunegg/onedrive/blob/master/readme.md",
+      "kind": "project",
+      "license_source": "https://github.com/abraunegg/onedrive/blob/master/LICENSE",
+      "reviewed_on": "2026-12-05",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T19:28:40+00:00"
+      }
+    },
+    {
+      "id": "datalad",
+      "name": "DataLad",
+      "category": "file-sync",
+      "url": "https://github.com/datalad/datalad",
+      "repo": "datalad/datalad",
+      "description": {
+        "en": "Versioned datasets using Git and git-annex; retrieve file content on demand.",
+        "ru": "Версионирование наборов данных через Git и git-annex, получение содержимого по запросу."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Git / annex",
+        "ru": "Git / annex"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/datalad/datalad/blob/maint/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/datalad/datalad/blob/maint/COPYING",
+      "reviewed_on": "2026-12-05",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-30T23:12:47+00:00"
+      },
+      "license_scope": "DataLad code and documentation; extensions and git-annex are licensed separately."
+    },
+    {
+      "id": "owncloud-desktop",
+      "name": "ownCloud Desktop",
+      "category": "file-sync",
+      "url": "https://github.com/owncloud/client",
+      "repo": "owncloud/client",
+      "description": {
+        "en": "Synchronizes local folders with ownCloud Infinite Scale.",
+        "ru": "Синхронизация локальных папок с ownCloud Infinite Scale."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Server/client folders",
+        "ru": "Сервер/клиент"
+      },
+      "license": "GPL-2.0-or-later",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/owncloud/client/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/owncloud/client/blob/master/COPYING",
+      "reviewed_on": "2026-12-05",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-05T04:10:17+00:00"
+      },
+      "license_scope": "Desktop client only; server licensing is separate."
+    },
+    {
+      "id": "git-annex",
+      "name": "git-annex",
+      "category": "file-sync",
+      "url": "https://git-annex.branchable.com/",
+      "description": {
+        "en": "Git-based file tracking with explicit control over which replicas hold the actual content.",
+        "ru": "Учёт файлов через Git с явным управлением репликами, содержащими данные."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Git metadata / content",
+        "ru": "Метаданные Git / содержимое"
+      },
+      "license": "AGPL-3.0-or-later",
+      "stage": "active",
+      "status": "active",
+      "source": "https://git-annex.branchable.com/walkthrough/syncing/",
+      "kind": "project",
+      "license_source": "https://git-annex.branchable.com/license/",
+      "reviewed_on": "2026-12-05",
+      "link_state": "unchecked",
+      "license_scope": "Whole project AGPL-3.0-or-later; individual components may have different licenses."
     }
   ]
 }
