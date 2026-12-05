@@ -1921,7 +1921,7 @@
       },
       "license": "MIT",
       "stage": "active",
-      "status": "active",
+      "status": "stale",
       "source": "https://github.com/jamsocket/y-sweet/tree/main/debugger",
       "github": {
         "archived": false,
