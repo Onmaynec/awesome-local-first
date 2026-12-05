@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**159 записей · 16 категорий.**
+**170 записей · 17 категорий.**
 
 ## Содержание
 
@@ -30,6 +30,7 @@
 - [Фоновая синхронизация](#background-sync) (11)
 - [Синхронизация файлов](#file-sync) (11)
 - [Объектные хранилища и передача данных](#object-storage) (11)
+- [Безопасность и шифрование](#security-encryption) (11)
 - [Сравнение движков](docs/comparison.ru.md)
 - [Шаблоны offline-first](docs/offline-patterns.ru.md)
 - [Как дополнить каталог](CONTRIBUTING.md#ru)
@@ -315,6 +316,24 @@
 | [SeaweedFS](https://github.com/seaweedfs/seaweedfs) | Распределённое файловое и объектное хранилище с S3-интерфейсом. | no | Бэкенд хранения | Apache-2.0 | active |
 | [tusd](https://github.com/tus/tusd) | Эталонный сервер tus для HTTP-загрузок с продолжением после обрыва. | no | Возобновляемая загрузка | MIT | active |
 | [Versity S3 Gateway](https://github.com/versity/versitygw) | Шлюз преобразования запросов S3 для существующих хранилищ. | no | Только шлюз | Apache-2.0 | active |
+
+<a id="security-encryption"></a>
+
+## Безопасность и шифрование
+
+| Название | Описание | CRDT | Sync | Лицензия | Статус |
+| --- | --- | --- | --- | --- | --- |
+| [age](https://github.com/FiloSottile/age) | Утилита и Go-библиотека шифрования файлов, в том числе экспортов и бэкапов. | n/a | Шифрованные файлы | BSD-3-Clause | active |
+| [Cryptomator](https://github.com/cryptomator/cryptomator) | Клиентское зашифрованное хранилище для папок, синхронизируемых внешними сервисами. | n/a | Шифрованное хранилище | GPL-3.0 | active |
+| [gocryptfs](https://github.com/rfjakob/gocryptfs) | Шифрующая файловая система поверх локальных файлов и зашифрованных удалённых копий. | n/a | Шифрованная ФС | MIT | active |
+| [libsignal](https://github.com/signalapp/libsignal) | Реализация протокола Signal; полезный пример, использование вне Signal не поддерживается. | n/a | Пример E2EE | AGPL-3.0 | active |
+| [libsodium](https://github.com/jedisct1/libsodium) | Переносимая криптобиблиотека для аутентифицированного шифрования, подписей и хеширования паролей. | n/a | Криптопримитивы | ISC | active |
+| [noble-ciphers](https://github.com/paulmillr/noble-ciphers) | Реализация AES, ChaCha и других симметричных шифров на JavaScript. | n/a | Криптопримитивы | MIT | active |
+| [OpenMLS](https://github.com/openmls/openmls) | Rust-реализация MLS для асинхронного шифрования групповых сообщений. | n/a | Компонент E2EE | MIT | active |
+| [rustls](https://github.com/rustls/rustls) | TLS на Rust для защиты соединений, а не данных на диске. | n/a | Транспорт TLS | Apache-2.0 OR MIT OR ISC | active |
+| [SQLCipher](https://github.com/sqlcipher/sqlcipher) | Форк SQLite с шифрованием страниц базы и проверкой целостности. | n/a | Локально, на диске | BSD-3-Clause | active |
+| [Tink Java](https://github.com/tink-crypto/tink-java) | Высокоуровневые криптографические API и наборы ключей для данных устройства и сообщений. | n/a | Криптоинструментарий | Apache-2.0 | active |
+| [vodozemac](https://github.com/matrix-org/vodozemac) | Rust-реализация криптографических протоколов Matrix Olm и Megolm. | n/a | Компонент E2EE | Apache-2.0 | active |
 
 ## Участие
 

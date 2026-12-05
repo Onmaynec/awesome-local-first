@@ -79,6 +79,11 @@
       "id": "object-storage",
       "en": "Object storage & blob transfer",
       "ru": "Объектные хранилища и передача данных"
+    },
+    {
+      "id": "security-encryption",
+      "en": "Security & encryption",
+      "ru": "Безопасность и шифрование"
     }
   ],
   "entries": [
@@ -4426,6 +4431,317 @@
       "github": {
         "archived": false,
         "pushed_at": "2026-12-05T00:16:55+00:00"
+      }
+    },
+    {
+      "id": "sqlcipher",
+      "name": "SQLCipher",
+      "category": "security-encryption",
+      "url": "https://github.com/sqlcipher/sqlcipher",
+      "repo": "sqlcipher/sqlcipher",
+      "description": {
+        "en": "SQLite fork with encrypted database pages and integrity checks.",
+        "ru": "Форк SQLite с шифрованием страниц базы и проверкой целостности."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Local at rest",
+        "ru": "Локально, на диске"
+      },
+      "license": "BSD-3-Clause",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/sqlcipher/sqlcipher/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/sqlcipher/sqlcipher/blob/master/LICENSE.md",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-01T15:01:09+00:00"
+      },
+      "license_scope": "Community source; commercial editions and integrations have separate terms."
+    },
+    {
+      "id": "libsodium",
+      "name": "libsodium",
+      "category": "security-encryption",
+      "url": "https://github.com/jedisct1/libsodium",
+      "repo": "jedisct1/libsodium",
+      "description": {
+        "en": "Portable cryptographic library for authenticated encryption, signatures and password hashing.",
+        "ru": "Переносимая криптобиблиотека для аутентифицированного шифрования, подписей и хеширования паролей."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Crypto primitives",
+        "ru": "Криптопримитивы"
+      },
+      "license": "ISC",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/jedisct1/libsodium/blob/master/README.markdown",
+      "kind": "project",
+      "license_source": "https://github.com/jedisct1/libsodium/blob/master/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-26T21:41:37+00:00"
+      }
+    },
+    {
+      "id": "noble-ciphers",
+      "name": "noble-ciphers",
+      "category": "security-encryption",
+      "url": "https://github.com/paulmillr/noble-ciphers",
+      "repo": "paulmillr/noble-ciphers",
+      "description": {
+        "en": "JavaScript implementation of AES, ChaCha and related symmetric ciphers.",
+        "ru": "Реализация AES, ChaCha и других симметричных шифров на JavaScript."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Crypto primitives",
+        "ru": "Криптопримитивы"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/paulmillr/noble-ciphers/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/paulmillr/noble-ciphers/blob/main/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-09-17T15:28:36+00:00"
+      }
+    },
+    {
+      "id": "tink-java",
+      "name": "Tink Java",
+      "category": "security-encryption",
+      "url": "https://github.com/tink-crypto/tink-java",
+      "repo": "tink-crypto/tink-java",
+      "description": {
+        "en": "High-level crypto APIs with keysets, useful for encrypted local data and messages.",
+        "ru": "Высокоуровневые криптографические API и наборы ключей для данных устройства и сообщений."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Crypto toolkit",
+        "ru": "Криптоинструментарий"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/tink-crypto/tink-java/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/tink-crypto/tink-java/blob/main/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T12:51:32+00:00"
+      }
+    },
+    {
+      "id": "age",
+      "name": "age",
+      "category": "security-encryption",
+      "url": "https://github.com/FiloSottile/age",
+      "repo": "FiloSottile/age",
+      "description": {
+        "en": "File encryption tool and Go library; useful for export and backup archives.",
+        "ru": "Утилита и Go-библиотека шифрования файлов, в том числе экспортов и бэкапов."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Encrypted files",
+        "ru": "Шифрованные файлы"
+      },
+      "license": "BSD-3-Clause",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/FiloSottile/age/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/FiloSottile/age/blob/main/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-01T14:22:08+00:00"
+      }
+    },
+    {
+      "id": "openmls",
+      "name": "OpenMLS",
+      "category": "security-encryption",
+      "url": "https://github.com/openmls/openmls",
+      "repo": "openmls/openmls",
+      "description": {
+        "en": "Rust implementation of MLS for asynchronous group message encryption.",
+        "ru": "Rust-реализация MLS для асинхронного шифрования групповых сообщений."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "E2EE building block",
+        "ru": "Компонент E2EE"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://book.openmls.tech/user_manual/create_key_package.html",
+      "kind": "project",
+      "license_source": "https://github.com/openmls/openmls/blob/main/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T07:35:34+00:00"
+      }
+    },
+    {
+      "id": "vodozemac",
+      "name": "vodozemac",
+      "category": "security-encryption",
+      "url": "https://github.com/matrix-org/vodozemac",
+      "repo": "matrix-org/vodozemac",
+      "description": {
+        "en": "Rust implementation of Matrix Olm and Megolm cryptographic protocols.",
+        "ru": "Rust-реализация криптографических протоколов Matrix Olm и Megolm."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "E2EE building block",
+        "ru": "Компонент E2EE"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/matrix-org/vodozemac/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/matrix-org/vodozemac/blob/main/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-02T19:58:37+00:00"
+      }
+    },
+    {
+      "id": "cryptomator",
+      "name": "Cryptomator",
+      "category": "security-encryption",
+      "url": "https://github.com/cryptomator/cryptomator",
+      "repo": "cryptomator/cryptomator",
+      "description": {
+        "en": "Client-side file vault for folders synchronized by external storage services.",
+        "ru": "Клиентское зашифрованное хранилище для папок, синхронизируемых внешними сервисами."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Encrypted vault",
+        "ru": "Шифрованное хранилище"
+      },
+      "license": "GPL-3.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/cryptomator/cryptomator/blob/develop/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/cryptomator/cryptomator/blob/develop/LICENSE.txt",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T12:38:35+00:00"
+      },
+      "license_scope": "Desktop repository; mobile apps and other products are separate."
+    },
+    {
+      "id": "gocryptfs",
+      "name": "gocryptfs",
+      "category": "security-encryption",
+      "url": "https://github.com/rfjakob/gocryptfs",
+      "repo": "rfjakob/gocryptfs",
+      "description": {
+        "en": "Encrypted overlay filesystem for local files and encrypted remote copies.",
+        "ru": "Шифрующая файловая система поверх локальных файлов и зашифрованных удалённых копий."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Encrypted filesystem",
+        "ru": "Шифрованная ФС"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/rfjakob/gocryptfs/blob/master/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/rfjakob/gocryptfs/blob/master/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-03T16:47:19+00:00"
+      }
+    },
+    {
+      "id": "libsignal",
+      "name": "libsignal",
+      "category": "security-encryption",
+      "url": "https://github.com/signalapp/libsignal",
+      "repo": "signalapp/libsignal",
+      "description": {
+        "en": "Signal protocol implementation; useful reference, external use explicitly unsupported.",
+        "ru": "Реализация протокола Signal; полезный пример, использование вне Signal не поддерживается."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "E2EE reference",
+        "ru": "Пример E2EE"
+      },
+      "license": "AGPL-3.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/signalapp/libsignal/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/signalapp/libsignal/blob/main/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T22:14:59+00:00"
+      },
+      "license_scope": "Upstream states external use is unsupported and APIs may change."
+    },
+    {
+      "id": "rustls",
+      "name": "rustls",
+      "category": "security-encryption",
+      "url": "https://github.com/rustls/rustls",
+      "repo": "rustls/rustls",
+      "description": {
+        "en": "TLS implementation in Rust for protecting connections, not data at rest.",
+        "ru": "TLS на Rust для защиты соединений, а не данных на диске."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Transport TLS",
+        "ru": "Транспорт TLS"
+      },
+      "license": "Apache-2.0 OR MIT OR ISC",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/rustls/rustls/blob/main/README.md",
+      "kind": "project",
+      "license_source": "https://github.com/rustls/rustls/blob/main/LICENSE",
+      "reviewed_on": "2026-12-06",
+      "link_state": "unchecked",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-05T20:24:04+00:00"
       }
     }
   ]

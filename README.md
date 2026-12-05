@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**159 entries · 16 categories.**
+**170 entries · 17 categories.**
 
 ## Contents
 
@@ -30,6 +30,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Background sync](#background-sync) (11)
 - [File sync](#file-sync) (11)
 - [Object storage & blob transfer](#object-storage) (11)
+- [Security & encryption](#security-encryption) (11)
 - [Engine comparison](docs/comparison.md)
 - [Offline architecture patterns](docs/offline-patterns.md)
 - [Contributing](CONTRIBUTING.md)
@@ -315,6 +316,24 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [SeaweedFS](https://github.com/seaweedfs/seaweedfs) | Distributed file and object storage with an S3 endpoint. | no | Storage backend | Apache-2.0 | active |
 | [tusd](https://github.com/tus/tusd) | Reference tus server for HTTP uploads that resume after interruption. | no | Resumable upload | MIT | active |
 | [Versity S3 Gateway](https://github.com/versity/versitygw) | S3 translation gateway for existing storage backends. | no | Gateway only | Apache-2.0 | active |
+
+<a id="security-encryption"></a>
+
+## Security & encryption
+
+| Name | Description | CRDT | Sync | License | Status |
+| --- | --- | --- | --- | --- | --- |
+| [age](https://github.com/FiloSottile/age) | File encryption tool and Go library; useful for export and backup archives. | n/a | Encrypted files | BSD-3-Clause | active |
+| [Cryptomator](https://github.com/cryptomator/cryptomator) | Client-side file vault for folders synchronized by external storage services. | n/a | Encrypted vault | GPL-3.0 | active |
+| [gocryptfs](https://github.com/rfjakob/gocryptfs) | Encrypted overlay filesystem for local files and encrypted remote copies. | n/a | Encrypted filesystem | MIT | active |
+| [libsignal](https://github.com/signalapp/libsignal) | Signal protocol implementation; useful reference, external use explicitly unsupported. | n/a | E2EE reference | AGPL-3.0 | active |
+| [libsodium](https://github.com/jedisct1/libsodium) | Portable cryptographic library for authenticated encryption, signatures and password hashing. | n/a | Crypto primitives | ISC | active |
+| [noble-ciphers](https://github.com/paulmillr/noble-ciphers) | JavaScript implementation of AES, ChaCha and related symmetric ciphers. | n/a | Crypto primitives | MIT | active |
+| [OpenMLS](https://github.com/openmls/openmls) | Rust implementation of MLS for asynchronous group message encryption. | n/a | E2EE building block | MIT | active |
+| [rustls](https://github.com/rustls/rustls) | TLS implementation in Rust for protecting connections, not data at rest. | n/a | Transport TLS | Apache-2.0 OR MIT OR ISC | active |
+| [SQLCipher](https://github.com/sqlcipher/sqlcipher) | SQLite fork with encrypted database pages and integrity checks. | n/a | Local at rest | BSD-3-Clause | active |
+| [Tink Java](https://github.com/tink-crypto/tink-java) | High-level crypto APIs with keysets, useful for encrypted local data and messages. | n/a | Crypto toolkit | Apache-2.0 | active |
+| [vodozemac](https://github.com/matrix-org/vodozemac) | Rust implementation of Matrix Olm and Megolm cryptographic protocols. | n/a | E2EE building block | Apache-2.0 | active |
 
 ## Contributing
 
