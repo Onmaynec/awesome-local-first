@@ -12,6 +12,11 @@
 
 **72 записей · 8 категорий.**
 
+## Как предложить проект
+
+1. Откройте [задачи для первого вклада](https://github.com/Onmaynec/awesome-local-first/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) или предложите свой проект: пришлите ссылку и объясните, что работает без сети и зачем нужна синхронизация, если она есть.
+2. Для PR добавьте запись в `data/entries.json` на двух языках, приложите ссылку на первоисточник и обновите оба README командой `python scripts/render.py`. [Пример: добавление Orkas](https://github.com/Onmaynec/awesome-local-first/pull/3).
+
 ## Содержание
 
 - [CRDT-библиотеки](#crdt-libraries) (8)
