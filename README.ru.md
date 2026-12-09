@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**76 записей · 9 категорий.**
+**77 записей · 9 категорий.**
 
 ## Как предложить проект
 
@@ -25,7 +25,7 @@
 - [Локальные базы данных](#local-databases) (10)
 - [P2P и сети](#p2p-networking) (9)
 - [Хранение и сохранность данных](#storage-persistence) (11)
-- [Приложения](#applications) (12)
+- [Приложения](#applications) (13)
 - [Инструменты разработчика](#developer-tools) (9)
 - [Ресурсы](#resources) (1)
 - [Сравнение движков](docs/comparison.ru.md)
@@ -153,6 +153,7 @@
 | [Joplin (clients)](https://github.com/laurent22/joplin) | Офлайн-заметки и задачи, несколько способов синхронизации и E2EE. | unknown | Сервер / облачное хранилище | AGPL-3.0-or-later | active |
 | [Logseq (DB version)](https://github.com/logseq/logseq) | Аутлайнер и граф знаний; версия с БД и новый RTC экспериментальны. | unknown | RTC (alpha) | AGPL-3.0 | beta |
 | [Obsidian](https://github.com/obsidianmd/obsidian-releases) | Локальные хранилища Markdown с опциональной встроенной или внешней синхронизацией. | unknown | Опциональная Sync / файлы | Proprietary | active |
+| [Organic Maps](https://github.com/organicmaps/organicmaps) | Карты для Android и iOS: после загрузки региона поиск, маршруты, GPS-навигация и запись треков работают без сети. | n/a | Загрузка и обновление карт; опциональные копирование и синхронизация через iCloud на iOS | Apache-2.0 (code); separate map data terms | active |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Рабочая среда для координации ИИ-агентов. Файлы проектов, история и результаты по умолчанию хранятся на устройстве. | unknown | Опциональная облачная синхронизация | MIT | active |
 | [SiYuan](https://github.com/siyuan-note/siyuan) | Локальная база знаний с блочными ссылками и снимками данных. | unknown | Опциональная облачная синхронизация | AGPL-3.0 | active |
 | [Trilium Notes](https://github.com/TriliumNext/Trilium) | Иерархические заметки и граф знаний; настольный клиент и свой сервер синхронизации. | unknown | Свой сервер синхронизации | AGPL-3.0 | active |
