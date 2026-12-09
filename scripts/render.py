@@ -88,6 +88,7 @@ def render(data, lang):
         "",
         (f"**{len(entries)} записей · {len(published)} категорий.**" if ru else f"**{len(entries)} entries · {len(published)} categories.**"),
         "",
+        *(["## Как предложить проект","","1. Откройте [задачи для первого вклада](https://github.com/Onmaynec/awesome-local-first/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) или предложите свой проект: пришлите ссылку и объясните, что работает без сети и зачем нужна синхронизация, если она есть.","2. Для PR добавьте запись в `data/entries.json` на двух языках, приложите ссылку на первоисточник и обновите оба README командой `python scripts/render.py`. [Пример: добавление Orkas](https://github.com/Onmaynec/awesome-local-first/pull/3).",""] if ru else ["## How to suggest a project","","1. Pick a [good first issue](https://github.com/Onmaynec/awesome-local-first/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) or suggest a project of your own. Include a link and explain what works offline and what, if anything, sync is needed for.","2. To submit a PR, add a bilingual entry to `data/entries.json`, link to an upstream source, and regenerate both READMEs with `python scripts/render.py`. [Example: adding Orkas](https://github.com/Onmaynec/awesome-local-first/pull/3).",""]),
         "## Содержание" if ru else "## Contents", "",
     ]
     lines.extend(f"- [{c[lang]}](#{c['id']}) ({counts[c['id']]})" for c in published)
