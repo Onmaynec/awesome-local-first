@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**72 entries · 8 categories.**
+**73 entries · 8 categories.**
 
 ## How to suggest a project
 
@@ -22,7 +22,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [CRDT libraries](#crdt-libraries) (8)
 - [Sync engines (DB-level)](#sync-engines) (8)
 - [Full-stack frameworks](#full-stack-frameworks) (8)
-- [Local databases](#local-databases) (9)
+- [Local databases](#local-databases) (10)
 - [P2P & networking](#p2p-networking) (9)
 - [Storage & persistence](#storage-persistence) (11)
 - [Applications](#applications) (11)
@@ -95,6 +95,7 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [Apache PouchDB](https://github.com/apache/pouchdb) | Browser-friendly document database implementing CouchDB replication. | no | CouchDB replication | Apache-2.0 | active |
 | [Dexie.js](https://github.com/dexie/Dexie.js) | IndexedDB wrapper with live queries and optional Dexie Cloud synchronization. | no | Optional Dexie Cloud | Apache-2.0 (library) | active |
 | [Fireproof](https://github.com/fireproof-storage/fireproof) | Embedded document ledger with Merkle CRDTs and encrypted content-addressed sync. | yes | Storage gateways | Apache-2.0 | active |
+| [ForgeDB](https://github.com/Onmaynec/ForgeDB) | Embedded Rust key-value store with transactions, write-ahead logging and crash recovery. | no | No built-in sync | MIT | active |
 | [OrbitDB](https://github.com/orbitdb/orbitdb) | Peer-replicated event logs, documents and key-value stores on Merkle-CRDTs. | yes | IPFS / libp2p | MIT | active |
 | [PGlite](https://github.com/electric-sql/pglite) | PostgreSQL compiled to WebAssembly, with optional durable storage and live queries. | no | Optional Electric read sync | Apache-2.0 (wrapper) | beta |
 | [Realm JS (community)](https://github.com/realm/realm-js/tree/community) | On-device object database for JS/TS; community build excludes deprecated Atlas Device Sync. | no | None in community build | Apache-2.0 | active |
