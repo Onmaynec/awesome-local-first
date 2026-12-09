@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**72 записей · 8 категорий.**
+**73 записей · 8 категорий.**
 
 ## Как предложить проект
 
@@ -22,7 +22,7 @@
 - [CRDT-библиотеки](#crdt-libraries) (8)
 - [Движки синхронизации БД](#sync-engines) (8)
 - [Full-stack фреймворки](#full-stack-frameworks) (8)
-- [Локальные базы данных](#local-databases) (9)
+- [Локальные базы данных](#local-databases) (10)
 - [P2P и сети](#p2p-networking) (9)
 - [Хранение и сохранность данных](#storage-persistence) (11)
 - [Приложения](#applications) (11)
@@ -95,6 +95,7 @@
 | [Apache PouchDB](https://github.com/apache/pouchdb) | Документная БД для браузера, совместимая с протоколом репликации CouchDB. | no | Репликация CouchDB | Apache-2.0 | active |
 | [Dexie.js](https://github.com/dexie/Dexie.js) | Обёртка IndexedDB с реактивными запросами; синхронизация через опциональный Dexie Cloud. | no | Опциональный Dexie Cloud | Apache-2.0 (library) | active |
 | [Fireproof](https://github.com/fireproof-storage/fireproof) | Встраиваемая документная БД с Merkle CRDT и шифрованной контентно-адресуемой синхронизацией. | yes | Шлюзы хранилищ | Apache-2.0 | active |
+| [ForgeDB](https://github.com/Onmaynec/ForgeDB) | Встраиваемое key-value хранилище на Rust с транзакциями, журналом записи и восстановлением после сбоев. | no | Нет встроенной синхронизации | MIT | active |
 | [OrbitDB](https://github.com/orbitdb/orbitdb) | Распределённые журналы, документы и key-value хранилища на Merkle CRDT. | yes | IPFS / libp2p | MIT | active |
 | [PGlite](https://github.com/electric-sql/pglite) | PostgreSQL в WebAssembly с опциональным постоянным хранилищем и реактивными запросами. | no | Опциональная доставка чтений Electric | Apache-2.0 (wrapper) | beta |
 | [Realm JS (community)](https://github.com/realm/realm-js/tree/community) | Локальная объектная БД для JS/TS; community-сборка не включает прекращённый Atlas Device Sync. | no | Нет в community-сборке | Apache-2.0 | active |
