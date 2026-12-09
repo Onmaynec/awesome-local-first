@@ -1946,6 +1946,26 @@
         "pushed_at": "2026-12-04T00:08:50+00:00"
       },
       "link_state": "ok"
+    },
+    {
+      "id": "organic-maps",
+      "name": "Organic Maps",
+      "category": "applications",
+      "url": "https://github.com/organicmaps/organicmaps",
+      "repo": "organicmaps/organicmaps",
+      "description": {
+        "en": "Offline maps for Android and iOS: download regions in advance for search, routing, GPS navigation and track recording without a connection.",
+        "ru": "Карты для Android и iOS: после загрузки региона поиск, маршруты, GPS-навигация и запись треков работают без сети."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Map downloads and updates; optional iCloud backup and sync on iOS",
+        "ru": "Загрузка и обновление карт; опциональные копирование и синхронизация через iCloud на iOS"
+      },
+      "license": "Apache-2.0 (code); separate map data terms",
+      "stage": "active",
+      "status": "active",
+      "source": "https://organicmaps.app/"
     }
   ]
 }
