@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**73 entries · 8 categories.**
+**76 entries · 9 categories.**
 
 ## How to suggest a project
 
@@ -25,8 +25,9 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Local databases](#local-databases) (10)
 - [P2P & networking](#p2p-networking) (9)
 - [Storage & persistence](#storage-persistence) (11)
-- [Applications](#applications) (11)
-- [Developer tools](#developer-tools) (8)
+- [Applications](#applications) (12)
+- [Developer tools](#developer-tools) (9)
+- [Resources](#resources) (1)
 - [Engine comparison](docs/comparison.md)
 - [Contributing](CONTRIBUTING.md)
 - [Roadmap](ROADMAP.md)
@@ -148,6 +149,7 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [Anytype (desktop)](https://github.com/anyproto/anytype-ts) | Encrypted knowledge workspace built on local objects and any-sync. | yes | P2P / sync nodes | ASAL-1.0 | active |
 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Offline-capable desktop workspace with a Yrs-based collaborative data layer. | yes | AppFlowy Cloud / self-hosted | AGPL-3.0 | active |
 | [Excalidraw](https://github.com/excalidraw/excalidraw) | Sketching whiteboard with browser autosave and an offline PWA. | unknown | Optional live collaboration | MIT | active |
+| [FieldPulse](https://github.com/Onmaynec/FieldPulse) | Field-service PWA for recording work, checklists and photos offline after assignments are loaded. | no | IndexedDB queue; server sync with version conflict detection | MIT | beta |
 | [Joplin (clients)](https://github.com/laurent22/joplin) | Offline-first notes and tasks; supports several sync targets and E2EE. | unknown | Optional server / cloud storage | AGPL-3.0-or-later | active |
 | [Logseq (DB version)](https://github.com/logseq/logseq) | Outliner and knowledge graph; database version and new RTC sync are experimental. | unknown | RTC (alpha) | AGPL-3.0 | beta |
 | [Obsidian](https://github.com/obsidianmd/obsidian-releases) | Local Markdown vaults, with optional built-in or external file sync. | unknown | Optional Sync / file sync | Proprietary | active |
@@ -165,10 +167,19 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser) | Desktop GUI for inspecting and editing SQLite files. | n/a | Local inspection | MPL-2.0 OR GPL-3.0-or-later | active |
 | [Loro Inspector](https://github.com/loro-dev/loro-inspector) | Explore Loro snapshots, document history and the change DAG. | n/a | Document inspection | MIT | stale |
 | [OPFS Explorer](https://github.com/hasanbayatme/opfs-explorer) | Browser DevTools panel for browsing, exporting and editing OPFS files. | n/a | Local inspection | MIT | active |
+| [SQLite Index Rehearsal](https://github.com/Onmaynec/Sqlite-index-rehearsal) | Benchmarks candidate SQLite indexes on local copies without modifying the original database. | n/a | No sync; local analysis | MIT | active |
 | [SQLite Viewer](https://github.com/inloop/sqlite-viewer) | Browser-based viewer for SQLite database files. | n/a | Local inspection | Apache-2.0 | stale |
 | [sqlite-utils](https://github.com/simonw/sqlite-utils) | CLI and Python library for inspecting, importing and transforming SQLite data. | n/a | Local inspection | Apache-2.0 | active |
 | [Y-Sweet debugger](https://github.com/jamsocket/y-sweet/tree/main/debugger) | Inspect Yjs document contents and presence from the Y-Sweet project. | n/a | Y-Sweet diagnostics | MIT | stale |
 | [Yjs Inspector](https://github.com/yjs/yjs-inspector) | Load a document, examine Yjs internals and export a snapshot. | n/a | Document inspection | MIT | active |
+
+<a id="resources"></a>
+
+## Resources
+
+| Name | Description | CRDT | Sync | License | Status |
+| --- | --- | --- | --- | --- | --- |
+| [EdgeAtlas](https://github.com/Onmaynec/Edge-Atlas) | Reference corpus of engineering edge cases, with a downloadable searchable catalogue that runs without a server or internet access. | n/a | Downloadable snapshots; no sync | CC0-1.0 (corpus); MIT (code/docs) | active |
 
 ## Contributing
 
