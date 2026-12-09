@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**78 записей · 9 категорий.**
+**81 записей · 9 категорий.**
 
 ## Как предложить проект
 
@@ -23,8 +23,8 @@
 - [Движки синхронизации БД](#sync-engines) (8)
 - [Full-stack фреймворки](#full-stack-frameworks) (8)
 - [Локальные базы данных](#local-databases) (10)
-- [P2P и сети](#p2p-networking) (9)
-- [Хранение и сохранность данных](#storage-persistence) (11)
+- [P2P и сети](#p2p-networking) (11)
+- [Хранение и сохранность данных](#storage-persistence) (12)
 - [Приложения](#applications) (14)
 - [Инструменты разработчика](#developer-tools) (9)
 - [Ресурсы](#resources) (1)
@@ -110,11 +110,13 @@
 
 | Название | Описание | CRDT | Sync | Лицензия | Статус |
 | --- | --- | --- | --- | --- | --- |
+| [Briar](https://code.briarproject.org/briar/briar) | Мессенджер для Android: поблизости передаёт сообщения по Bluetooth или Wi-Fi, через интернет использует Tor. | unknown | Напрямую через Bluetooth, Wi-Fi или Tor | GPL-3.0-only | active |
 | [Hypercore](https://github.com/holepunchto/hypercore) | Реплицируемые подписанные журналы с добавлением в конец. | no | Репликация журнала | MIT | active |
 | [Hyperswarm](https://github.com/holepunchto/hyperswarm) | Поиск узлов и шифрованные соединения через DHT. | n/a | P2P-транспорт | MIT | active |
 | [Iroh](https://github.com/n0-computer/iroh) | QUIC-соединения по публичным ключам с обходом NAT. | n/a | Прямое / ретранслятор | MIT OR Apache-2.0 | active |
 | [js-libp2p](https://github.com/libp2p/js-libp2p) | Комбинируемые транспорты, поиск узлов и мультиплексирование потоков. | n/a | P2P-транспорт | Apache-2.0 | active |
 | [Kubo (IPFS)](https://github.com/ipfs/kubo) | IPFS-узел на Go для обмена контентно-адресуемыми блоками. | no | P2P / Bitswap | MIT OR Apache-2.0 | active |
+| [LocalSend](https://github.com/localsend/localsend) | Передаёт файлы и текст между устройствами в одной локальной сети без интернета и облачного аккаунта. | n/a | Прямая передача по локальной сети; без постоянной синхронизации | Apache-2.0 | active |
 | [Nostr NIPs](https://github.com/nostr-protocol/nips) | Спецификации подписанных событий, передаваемых через ретрансляторы. | n/a | Клиент / ретранслятор | Public domain | active |
 | [PeerJS](https://github.com/peers/peerjs) | Упрощённый API WebRTC для передачи данных и медиа. | n/a | WebRTC / сигнализация | MIT | active |
 | [WebTorrent](https://github.com/webtorrent/webtorrent) | BitTorrent для браузеров (WebRTC) и Node.js. | no | P2P-передача файлов | MIT | active |
@@ -133,6 +135,7 @@
 | [LightningFS](https://github.com/isomorphic-git/lightning-fs) | Файловая система браузера на IndexedDB, полезна с isomorphic-git. | no | Только локально | MIT | active |
 | [localForage](https://github.com/localForage/localForage) | Асинхронное хранилище браузера с запасными API. | no | Только локально | Apache-2.0 | stale |
 | [MMKV](https://github.com/Tencent/MMKV) | Key-value хранилище на mmap для мобильных и других нативных платформ. | no | Только локально | BSD-3-Clause | active |
+| [restic](https://github.com/restic/restic) | Создаёт и восстанавливает зашифрованные резервные копии на локальном диске или в удалённом хранилище. | n/a | Снимки резервных копий; локальное или удалённое хранилище | BSD-2-Clause | active |
 | [sql.js](https://github.com/sql-js/sql.js) | SQLite в памяти через WASM; импорт и экспорт файла базы. | no | Ручной экспорт | MIT | active |
 | [SQLocal](https://github.com/DallasHoff/sqlocal) | SQLite в веб-воркере с сохранением в OPFS. | no | Локально / между вкладками | MIT | active |
 | [wa-sqlite](https://github.com/rhashimoto/wa-sqlite) | SQLite WASM с JavaScript VFS для хранения в браузере. | no | Только локально | MIT | active |
