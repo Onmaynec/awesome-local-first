@@ -39,6 +39,11 @@
       "id": "developer-tools",
       "en": "Developer tools",
       "ru": "Инструменты разработчика"
+    },
+    {
+      "id": "resources",
+      "en": "Resources",
+      "ru": "Ресурсы"
     }
   ],
   "entries": [
@@ -1866,6 +1871,66 @@
         "pushed_at": "2026-12-01T03:13:59+00:00"
       },
       "link_state": "ok"
+    },
+    {
+      "id": "fieldpulse",
+      "name": "FieldPulse",
+      "category": "applications",
+      "url": "https://github.com/Onmaynec/FieldPulse",
+      "repo": "Onmaynec/FieldPulse",
+      "description": {
+        "en": "Field-service PWA for recording work, checklists and photos offline after assignments are loaded.",
+        "ru": "PWA для выездных работ: после загрузки заданий можно без сети заполнять чек-листы и прикладывать фото."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "IndexedDB queue; server sync with version conflict detection",
+        "ru": "Очередь IndexedDB; серверная синхронизация с выявлением конфликтов версий"
+      },
+      "license": "MIT",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://github.com/Onmaynec/FieldPulse/blob/main/README.md"
+    },
+    {
+      "id": "sqlite-index-rehearsal",
+      "name": "SQLite Index Rehearsal",
+      "category": "developer-tools",
+      "url": "https://github.com/Onmaynec/Sqlite-index-rehearsal",
+      "repo": "Onmaynec/Sqlite-index-rehearsal",
+      "description": {
+        "en": "Benchmarks candidate SQLite indexes on local copies without modifying the original database.",
+        "ru": "Сравнивает варианты индексов SQLite на локальных копиях, не меняя исходную базу."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "No sync; local analysis",
+        "ru": "Без синхронизации; локальный анализ"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/Onmaynec/Sqlite-index-rehearsal/blob/main/README.md"
+    },
+    {
+      "id": "edgeatlas",
+      "name": "EdgeAtlas",
+      "category": "resources",
+      "url": "https://github.com/Onmaynec/Edge-Atlas",
+      "repo": "Onmaynec/Edge-Atlas",
+      "description": {
+        "en": "Reference corpus of engineering edge cases, with a downloadable searchable catalogue that runs without a server or internet access.",
+        "ru": "Корпус пограничных случаев для разработчиков. Скачиваемый каталог с поиском работает без сервера и интернета."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Downloadable snapshots; no sync",
+        "ru": "Скачиваемые снимки; без синхронизации"
+      },
+      "license": "CC0-1.0 (corpus); MIT (code/docs)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/Onmaynec/Edge-Atlas/blob/main/docs/ru/CATALOG.md"
     }
   ]
 }
