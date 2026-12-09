@@ -12,6 +12,11 @@ Data should remain useful on the device even without a connection. Sync is not a
 
 **72 entries · 8 categories.**
 
+## How to suggest a project
+
+1. Pick a [good first issue](https://github.com/Onmaynec/awesome-local-first/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) or suggest a project of your own. Include a link and explain what works offline and what, if anything, sync is needed for.
+2. To submit a PR, add a bilingual entry to `data/entries.json`, link to an upstream source, and regenerate both READMEs with `python scripts/render.py`. [Example: adding Orkas](https://github.com/Onmaynec/awesome-local-first/pull/3).
+
 ## Contents
 
 - [CRDT libraries](#crdt-libraries) (8)
