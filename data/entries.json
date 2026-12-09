@@ -1890,7 +1890,12 @@
       "license": "MIT",
       "stage": "beta",
       "status": "beta",
-      "source": "https://github.com/Onmaynec/FieldPulse/blob/main/README.md"
+      "source": "https://github.com/Onmaynec/FieldPulse/blob/main/README.md",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-28T22:35:08+00:00"
+      },
+      "link_state": "ok"
     },
     {
       "id": "sqlite-index-rehearsal",
@@ -1910,7 +1915,12 @@
       "license": "MIT",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/Onmaynec/Sqlite-index-rehearsal/blob/main/README.md"
+      "source": "https://github.com/Onmaynec/Sqlite-index-rehearsal/blob/main/README.md",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-07T07:07:35+00:00"
+      },
+      "link_state": "ok"
     },
     {
       "id": "edgeatlas",
@@ -1930,7 +1940,12 @@
       "license": "CC0-1.0 (corpus); MIT (code/docs)",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/Onmaynec/Edge-Atlas/blob/main/docs/ru/CATALOG.md"
+      "source": "https://github.com/Onmaynec/Edge-Atlas/blob/main/docs/ru/CATALOG.md",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T00:08:50+00:00"
+      },
+      "link_state": "ok"
     }
   ]
 }
