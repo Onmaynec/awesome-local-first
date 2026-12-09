@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**77 entries · 9 categories.**
+**78 entries · 9 categories.**
 
 ## How to suggest a project
 
@@ -25,7 +25,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Local databases](#local-databases) (10)
 - [P2P & networking](#p2p-networking) (9)
 - [Storage & persistence](#storage-persistence) (11)
-- [Applications](#applications) (13)
+- [Applications](#applications) (14)
 - [Developer tools](#developer-tools) (9)
 - [Resources](#resources) (1)
 - [Engine comparison](docs/comparison.md)
@@ -151,6 +151,7 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [Excalidraw](https://github.com/excalidraw/excalidraw) | Sketching whiteboard with browser autosave and an offline PWA. | unknown | Optional live collaboration | MIT | active |
 | [FieldPulse](https://github.com/Onmaynec/FieldPulse) | Field-service PWA for recording work, checklists and photos offline after assignments are loaded. | no | IndexedDB queue; server sync with version conflict detection | MIT | beta |
 | [Joplin (clients)](https://github.com/laurent22/joplin) | Offline-first notes and tasks; supports several sync targets and E2EE. | unknown | Optional server / cloud storage | AGPL-3.0-or-later | active |
+| [Kiwix Reader (Desktop)](https://github.com/kiwix/kiwix-desktop) | Offline reader for Windows and Linux that opens downloaded ZIM snapshots of Wikipedia and other web resources. | n/a | Download or copy ZIM snapshots; no live sync | GPL-3.0 (desktop client); content licenses vary | active |
 | [Logseq (DB version)](https://github.com/logseq/logseq) | Outliner and knowledge graph; database version and new RTC sync are experimental. | unknown | RTC (alpha) | AGPL-3.0 | beta |
 | [Obsidian](https://github.com/obsidianmd/obsidian-releases) | Local Markdown vaults, with optional built-in or external file sync. | unknown | Optional Sync / file sync | Proprietary | active |
 | [Organic Maps](https://github.com/organicmaps/organicmaps) | Offline maps for Android and iOS: download regions in advance for search, routing, GPS navigation and track recording without a connection. | n/a | Map downloads and updates; optional iCloud backup and sync on iOS | Apache-2.0 (code); separate map data terms | active |

@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**77 записей · 9 категорий.**
+**78 записей · 9 категорий.**
 
 ## Как предложить проект
 
@@ -25,7 +25,7 @@
 - [Локальные базы данных](#local-databases) (10)
 - [P2P и сети](#p2p-networking) (9)
 - [Хранение и сохранность данных](#storage-persistence) (11)
-- [Приложения](#applications) (13)
+- [Приложения](#applications) (14)
 - [Инструменты разработчика](#developer-tools) (9)
 - [Ресурсы](#resources) (1)
 - [Сравнение движков](docs/comparison.ru.md)
@@ -151,6 +151,7 @@
 | [Excalidraw](https://github.com/excalidraw/excalidraw) | Доска для набросков с автосохранением в браузере и офлайн-PWA. | unknown | Опциональная совместная работа | MIT | active |
 | [FieldPulse](https://github.com/Onmaynec/FieldPulse) | PWA для выездных работ: после загрузки заданий можно без сети заполнять чек-листы и прикладывать фото. | no | Очередь IndexedDB; серверная синхронизация с выявлением конфликтов версий | MIT | beta |
 | [Joplin (clients)](https://github.com/laurent22/joplin) | Офлайн-заметки и задачи, несколько способов синхронизации и E2EE. | unknown | Сервер / облачное хранилище | AGPL-3.0-or-later | active |
+| [Kiwix Reader (Desktop)](https://github.com/kiwix/kiwix-desktop) | Офлайн-читалка для Windows и Linux: открывает заранее скачанные ZIM-снимки Википедии и других веб-ресурсов. | n/a | Загрузка или копирование ZIM-снимков; без непрерывной синхронизации | GPL-3.0 (desktop client); content licenses vary | active |
 | [Logseq (DB version)](https://github.com/logseq/logseq) | Аутлайнер и граф знаний; версия с БД и новый RTC экспериментальны. | unknown | RTC (alpha) | AGPL-3.0 | beta |
 | [Obsidian](https://github.com/obsidianmd/obsidian-releases) | Локальные хранилища Markdown с опциональной встроенной или внешней синхронизацией. | unknown | Опциональная Sync / файлы | Proprietary | active |
 | [Organic Maps](https://github.com/organicmaps/organicmaps) | Карты для Android и iOS: после загрузки региона поиск, маршруты, GPS-навигация и запись треков работают без сети. | n/a | Загрузка и обновление карт; опциональные копирование и синхронизация через iCloud на iOS | Apache-2.0 (code); separate map data terms | active |
