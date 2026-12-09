@@ -868,6 +868,26 @@
       "link_state": "ok"
     },
     {
+      "id": "forgedb",
+      "name": "ForgeDB",
+      "category": "local-databases",
+      "url": "https://github.com/Onmaynec/ForgeDB",
+      "repo": "Onmaynec/ForgeDB",
+      "description": {
+        "en": "Embedded Rust key-value store with transactions, write-ahead logging and crash recovery.",
+        "ru": "Встраиваемое key-value хранилище на Rust с транзакциями, журналом записи и восстановлением после сбоев."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "No built-in sync",
+        "ru": "Нет встроенной синхронизации"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/Onmaynec/ForgeDB#readme"
+    },
+    {
       "id": "libp2p",
       "name": "js-libp2p",
       "category": "p2p-networking",
