@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**78 entries · 9 categories.**
+**81 entries · 9 categories.**
 
 ## How to suggest a project
 
@@ -23,8 +23,8 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Sync engines (DB-level)](#sync-engines) (8)
 - [Full-stack frameworks](#full-stack-frameworks) (8)
 - [Local databases](#local-databases) (10)
-- [P2P & networking](#p2p-networking) (9)
-- [Storage & persistence](#storage-persistence) (11)
+- [P2P & networking](#p2p-networking) (11)
+- [Storage & persistence](#storage-persistence) (12)
 - [Applications](#applications) (14)
 - [Developer tools](#developer-tools) (9)
 - [Resources](#resources) (1)
@@ -110,11 +110,13 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 
 | Name | Description | CRDT | Sync | License | Status |
 | --- | --- | --- | --- | --- | --- |
+| [Briar](https://code.briarproject.org/briar/briar) | Android messenger that exchanges messages directly over Bluetooth or Wi-Fi nearby and uses Tor when online. | unknown | Peer-to-peer via Bluetooth, Wi-Fi or Tor | GPL-3.0-only | active |
 | [Hypercore](https://github.com/holepunchto/hypercore) | Replicable, signed append-only logs. | no | Log replication | MIT | active |
 | [Hyperswarm](https://github.com/holepunchto/hyperswarm) | Peer discovery and encrypted connections using a DHT. | n/a | P2P transport | MIT | active |
 | [Iroh](https://github.com/n0-computer/iroh) | QUIC connections addressed by public keys, with NAT traversal. | n/a | Direct / relay | MIT OR Apache-2.0 | active |
 | [js-libp2p](https://github.com/libp2p/js-libp2p) | Composable transports, peer discovery and stream multiplexing. | n/a | P2P transport | Apache-2.0 | active |
 | [Kubo (IPFS)](https://github.com/ipfs/kubo) | Go IPFS node for exchanging content-addressed blocks. | no | P2P / Bitswap | MIT OR Apache-2.0 | active |
+| [LocalSend](https://github.com/localsend/localsend) | Transfers files and text between nearby devices on the same local network without internet or a cloud account. | n/a | Direct LAN transfer; no continuous sync | Apache-2.0 | active |
 | [Nostr NIPs](https://github.com/nostr-protocol/nips) | Specifications for signed events shared via relays. | n/a | Client / relay | Public domain | active |
 | [PeerJS](https://github.com/peers/peerjs) | A simpler WebRTC API for data and media connections. | n/a | WebRTC / signaling | MIT | active |
 | [WebTorrent](https://github.com/webtorrent/webtorrent) | BitTorrent for browsers (WebRTC) and Node.js. | no | P2P file transfer | MIT | active |
@@ -133,6 +135,7 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [LightningFS](https://github.com/isomorphic-git/lightning-fs) | Browser filesystem backed by IndexedDB; useful with isomorphic-git. | no | Local only | MIT | active |
 | [localForage](https://github.com/localForage/localForage) | Async browser storage with fallbacks to older APIs. | no | Local only | Apache-2.0 | stale |
 | [MMKV](https://github.com/Tencent/MMKV) | Memory-mapped key-value storage for mobile and other native platforms. | no | Local only | BSD-3-Clause | active |
+| [restic](https://github.com/restic/restic) | Creates and restores encrypted backups using a local disk or an optional remote repository. | n/a | Backup snapshots; local or remote storage | BSD-2-Clause | active |
 | [sql.js](https://github.com/sql-js/sql.js) | In-memory SQLite compiled to WASM; import/export database bytes. | no | Manual export | MIT | active |
 | [SQLocal](https://github.com/DallasHoff/sqlocal) | SQLite in a web worker, persisted to OPFS. | no | Local / cross-tab | MIT | active |
 | [wa-sqlite](https://github.com/rhashimoto/wa-sqlite) | SQLite WASM with JavaScript VFS options for browser persistence. | no | Local only | MIT | active |
