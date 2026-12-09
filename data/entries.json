@@ -1990,7 +1990,12 @@
       "license": "GPL-3.0 (desktop client); content licenses vary",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/kiwix/kiwix-desktop#readme"
+      "source": "https://github.com/kiwix/kiwix-desktop#readme",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-07T12:01:34+00:00"
+      },
+      "link_state": "ok"
     }
   ]
 }
