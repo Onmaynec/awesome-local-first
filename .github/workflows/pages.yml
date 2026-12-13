@@ -47,6 +47,12 @@ jobs:
         run: |
           python site/check_build.py
           node --check site/dist/sw.js
+      - name: Install Chromium for smoke test
+        working-directory: site
+        run: npx playwright install --with-deps chromium
+      - name: Browser smoke test
+        working-directory: site
+        run: npm run test:browser
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:

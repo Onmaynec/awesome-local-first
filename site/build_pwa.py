@@ -34,6 +34,14 @@ def build():
         '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">'
         '<title>Offline / Нет сети</title><body><main><h1>Page unavailable offline / Страница недоступна офлайн</h1>'
         f'<p><a href="{BASE}">Open cached catalogue / Открыть каталог</a></p></main></body></html>', encoding="utf-8")
+    # Publish only indexable public catalogue and detail routes.
+    from xml.etree import ElementTree as ET
+    sitemap = ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
+    public = [BASE, BASE + "insights/"]
+    public.extend(BASE + "projects/" + quote(p.parent.name) + "/" for p in sorted((DIST / "projects").glob("*/index.html")))
+    for path in public:
+        ET.SubElement(ET.SubElement(sitemap, "url"), "loc").text = "https://onmaynec.github.io" + path
+    ET.ElementTree(sitemap).write(DIST / "sitemap.xml", encoding="utf-8", xml_declaration=True)
     routes = {}
     for p in sorted(DIST.rglob("*")):
         if not p.is_file() or p.name in {"sw.js", "precache.json"}:

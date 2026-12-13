@@ -56,3 +56,16 @@ manifest = json.loads((ROOT / "dist/manifest.webmanifest").read_text(encoding="u
 assert manifest["scope"] == manifest["start_url"] == base
 assert inventory["version"] in (ROOT / "dist/sw.js").read_text(encoding="utf-8")
 print("Verified PWA cache inventory and manifest")
+
+from xml.etree import ElementTree as ET
+ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+urls = {el.text for el in ET.parse(ROOT / "dist/sitemap.xml").findall("s:url/s:loc", ns)}
+origin = "https://onmaynec.github.io" + base
+expected = {origin, origin + "insights/"} | {origin + "projects/" + e["id"] + "/" for e in data["entries"]}
+assert urls == expected, "Sitemap does not match public routes"
+assert base + "insights/" in inventory["urls"]
+assert base + "sitemap.xml" in inventory["urls"]
+for url in expected:
+    rel = url.removeprefix(origin)
+    assert (ROOT / "dist" / rel / "index.html").is_file(), url
+print("Verified public sitemap and insights route")

@@ -1,0 +1,24 @@
+---
+import Discovery from '../layouts/Discovery.astro';
+import catalogue from '../../../data/entries.json';
+const {entries,categories}=catalogue;
+const base=import.meta.env.BASE_URL.replace(/\/$/,'');
+const total=entries.length;
+const statusLabels:Record<string,string>={active:'Активные',beta:'Бета',stale:'Без активности',archived:'Архивные',dead:'Недоступные'};
+const crdtLabels:Record<string,string>={yes:'Да',no:'Нет',optional:'Опционально',unknown:'Неизвестно','n/a':'Неприменимо'};
+const groups=(field:'status'|'crdt'|'license',ru:Record<string,string>={})=>[...new Set(entries.map(e=>e[field]))].map(id=>({id,en:id,ru:ru[id]||id,count:entries.filter(e=>e[field]===id).length})).sort((a,b)=>b.count-a.count||a.id.localeCompare(b.id));
+const sections=[
+{en:'Categories',ru:'Категории',field:'category',items:categories.map(c=>({...c,count:entries.filter(e=>e.category===c.id).length})).sort((a,b)=>b.count-a.count)},
+{en:'Maintenance status',ru:'Статус поддержки',field:'status',items:groups('status',statusLabels)},
+{en:'CRDT support',ru:'Поддержка CRDT',field:'crdt',items:groups('crdt',crdtLabels)},
+{en:'Recorded licenses',ru:'Указанные лицензии',field:'license',items:groups('license')},
+];
+---
+<Discovery title="Catalogue insights" description="Explore the distribution of categories, maintenance status, CRDT support and licenses in the local-first catalogue.">
+<p class="kicker" data-en="CATALOGUE INSIGHTS" data-ru="АНАЛИТИКА КАТАЛОГА">CATALOGUE INSIGHTS</p>
+<h1 data-en="Explore the ecosystem." data-ru="Экосистема в цифрах.">Explore the ecosystem.</h1>
+<p class="detail-description" data-en="A transparent snapshot of catalogue metadata. No visitor tracking. Select any group to discover the matching projects." data-ru="Прозрачный снимок метаданных каталога. Без отслеживания посетителей. Выбери группу, чтобы увидеть подходящие проекты.">A transparent snapshot of catalogue metadata. No visitor tracking. Select any group to discover the matching projects.</p>
+<div class="stats"><div><strong>{total}</strong><span data-en="Entries" data-ru="Записей">Entries</span></div><div><strong>{categories.length}</strong><span data-en="Categories" data-ru="Категорий">Categories</span></div><div><strong>{entries.filter(e=>e.status==='active').length}</strong><span data-en="Active entries" data-ru="Активных записей">Active entries</span></div></div>
+<div class="insight-grid">{sections.map(section=><section class="insight-panel"><h2 data-en={section.en} data-ru={section.ru}>{section.en}</h2>{section.items.map(item=><div class="bar-row"><a href={base+'/?'+section.field+'='+encodeURIComponent(item.id)+'#catalogue'} data-en={item.en} data-ru={item.ru}>{item.en}</a><strong>{item.count}</strong><div class="bar-track" aria-hidden="true"><div class="bar-fill" style={'width:'+(total?100*item.count/total:0)+'%'}></div></div></div>)}</section>)}</div>
+<aside class="note"><p data-en="Counts describe catalogue entries, not market share, popularity, software quality or live usage. License values are as recorded and may have component-specific scope." data-ru="Числа отражают записи каталога, а не долю рынка, популярность, качество или реальное использование. Лицензии указаны в том виде, в котором они записаны, и могут относиться к отдельным компонентам.">Counts describe catalogue entries, not market share, popularity, software quality or live usage. License values are as recorded and may have component-specific scope.</p></aside>
+</Discovery>
