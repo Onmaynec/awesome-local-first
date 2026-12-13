@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Discover local-first and offline-first software. Compare tools by synchronization, CRDT, license and maintenance.">
+<meta name="color-scheme" content="dark light">
+<title>Awesome Local-First — Explore the ecosystem</title>
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./app.js"></script>
+</head>
+<body>
+<a class="skip" href="#catalogue" data-t="skip">Skip to catalogue</a>
+<header class="top"><div class="wrap nav">
+<a class="brand" href="./"><span class="logo" aria-hidden="true">◈</span> awesome<span class="muted"> / </span>local-first</a>
+<nav aria-label="Site"><a href="https://github.com/Onmaynec/awesome-local-first" class="quiet">GitHub ↗</a><button id="lang" type="button" aria-label="Switch language">RU</button><button id="theme" type="button" aria-label="Switch theme">◐</button></nav>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div class="eyebrow"><span class="dot"></span> <span data-t="eyebrow">THE LOCAL-FIRST ECOSYSTEM</span></div>
+<h1 data-t="hero">Your data.<br>Your device.</h1>
+<p data-t="intro">Discover tools that put your data first. Explore local-first and offline-first software, from distributed databases to everyday applications.</p>
+<div class="hero-actions"><a class="primary" href="#catalogue" data-t="explore">Explore catalogue ↓</a><a class="quiet" href="https://github.com/Onmaynec/awesome-local-first/blob/main/CONTRIBUTING.md" data-t="contribute">Contribute ↗</a></div>
+<div class="stats"><div><strong id="total">—</strong><span data-t="projects">Projects</span></div><div><strong id="categoriesTotal">—</strong><span data-t="categories">Categories</span></div><div><strong id="activeTotal">—</strong><span data-t="activeProjects">Active projects</span></div></div>
+</section>
+<section id="catalogue" class="catalogue">
+<aside><h2 data-t="categories">Categories</h2><div id="categories" class="categories"></div></aside>
+<div class="results">
+<div class="section-head"><div><span class="eyebrow" data-t="directory">OPEN DIRECTORY</span><h2 data-t="catalogue">Explore projects</h2></div><button id="saved" type="button" aria-pressed="false" data-t="saved">☆ Saved</button></div>
+<div class="filters">
+<label class="search"><span data-t="search">Search</span><input type="search" id="query" placeholder="Search projects…" autocomplete="off"></label>
+<div class="filter-row"><label><span data-t="status">Status</span><select id="status"></select></label><label><span>CRDT</span><select id="crdt"></select></label><label><span data-t="license">License</span><select id="license"></select></label><label><span data-t="sort">Sort</span><select id="sort"></select></label></div>
+</div>
+<div class="result-line"><p id="count" role="status" aria-live="polite">Loading…</p><button id="reset" class="text-button" type="button" data-t="reset">Reset filters</button></div>
+<div id="cards" class="cards"></div><p id="error" role="alert" hidden></p>
+<noscript>This interactive catalogue requires JavaScript. <a href="https://github.com/Onmaynec/awesome-local-first">Browse the GitHub catalogue instead.</a></noscript>
+</div>
+</section>
+</main>
+<footer class="wrap footer"><div><strong>◈ Awesome Local-First</strong><p data-t="footer">Community-curated. No accounts. No tracking.</p></div><div><a href="https://github.com/Onmaynec/awesome-local-first/issues/new/choose" data-t="suggest">Suggest a project ↗</a><a href="./entries.json" download>JSON ↓</a><a href="https://github.com/Onmaynec/awesome-local-first/blob/main/LICENSE">CC0</a><a id="comparison" href="https://github.com/Onmaynec/awesome-local-first/blob/main/docs/comparison.md" data-t="compare">Engine comparison ↗</a></div></footer>
+</body></html>
