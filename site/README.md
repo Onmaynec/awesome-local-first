@@ -1,10 +1,9 @@
-# Web catalogue v0.1.0
+# Web catalogue v0.2.0
 
 Static Astro site. The sole source of catalogue data is ../data/entries.json.
 All entries are rendered to HTML at build time; search and filters work locally
 in the browser. English/Russian and light/dark preferences are stored on device.
-No account, analytics, CDN fonts or backend. Offline caching and comparison UI
-are future milestones.
+No account, analytics, CDN fonts or backend. Favorites and up to four comparison selections are stored locally. Each entry has a static detail page. JSON and CSV export the current filtered results; CSV guards against formula injection. Offline caching remains a future milestone.
 
 ## Development
 
@@ -13,6 +12,7 @@ From the repository root:
     cd site
     npm install
     npm run dev
+    npm test
     npm run build
     python check_build.py
     npm run preview

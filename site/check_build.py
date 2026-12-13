@@ -30,3 +30,8 @@ for src in parser.scripts:
     assert (ROOT / "dist" / src.removeprefix("/awesome-local-first/")).is_file(), f"Missing asset: {src}"
 assert (ROOT / "dist/favicon.svg").is_file()
 print(f"Verified {len(parser.ids)} generated entries and local assets")
+
+for entry in data["entries"]:
+    detail = ROOT / "dist/projects" / entry["id"] / "index.html"
+    assert detail.is_file(), f"Missing project detail: {entry['id']}"
+print(f"Verified {len(data['entries'])} detail pages")

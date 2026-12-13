@@ -1,0 +1,25 @@
+---
+import catalogue from '../../../../data/entries.json';
+import '../../styles/catalogue.css';
+export function getStaticPaths(){return catalogue.entries.map(entry=>({params:{id:entry.id},props:{entry}}));}
+const {entry:e}=Astro.props;
+const c=catalogue.categories.find(c=>c.id===e.category);
+const base=import.meta.env.BASE_URL.replace(/\/$/,'');
+const safe=(value:string)=>{try{const u=new URL(value);return ['http:','https:'].includes(u.protocol)?u.href:undefined}catch{return undefined}};
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>{e.name} — Awesome Local-First</title><meta name="description" content={e.description.en}/><link rel="canonical" href={'https://onmaynec.github.io'+base+'/projects/'+encodeURIComponent(e.id)+'/'}/><link rel="icon" href={base+'/favicon.svg'}/></head>
+<body><header class="top"><div class="shell top-inner"><a class="brand" href={base+'/'}>◇ Awesome <span class="accent">Local-First</span></a><div class="tools"><button id="language" type="button" aria-label="Switch language">RU</button><button id="theme" type="button" aria-label="Switch theme">☼</button></div></div></header>
+<main class="shell detail"><a href={base+'/#catalogue'} data-en="← Back to catalogue" data-ru="← Назад к каталогу">← Back to catalogue</a><p class="kicker" data-en={c?.en} data-ru={c?.ru}>{c?.en}</p><h1>{e.name}</h1><p class="description" data-en={e.description.en} data-ru={e.description.ru}>{e.description.en}</p><div class="actions"><a class="primary" href={safe(e.url)} data-en="Open project ↗" data-ru="Открыть проект ↗">Open project ↗</a><a class="secondary" href={safe(e.source)} data-en="Source / evidence ↗" data-ru="Источник ↗">Source / evidence ↗</a></div>
+<dl><div><dt data-en="License" data-ru="Лицензия">License</dt><dd>{e.license}</dd></div><div><dt>CRDT</dt><dd>{e.crdt}</dd></div><div><dt data-en="Sync" data-ru="Синхронизация">Sync</dt><dd data-en={e.sync.en} data-ru={e.sync.ru}>{e.sync.en}</dd></div><div><dt data-en="Status" data-ru="Статус">Status</dt><dd>{e.status}</dd></div><div><dt data-en="Last GitHub activity" data-ru="Последняя активность GitHub">Last GitHub activity</dt><dd>{e.github?.pushed_at?.slice(0,10)||'—'}</dd></div><div><dt data-en="Link status" data-ru="Состояние ссылки">Link status</dt><dd>{e.link_state||'—'}</dd></div></dl>
+<p class="muted" data-en="Catalogue metadata is a snapshot, not a quality rating or offline guarantee. See the upstream source for current details." data-ru="Метаданные — снимок состояния, а не оценка качества или гарантия офлайн-работы. Актуальные сведения смотри в источнике.">Catalogue metadata is a snapshot, not a quality rating or offline guarantee. See the upstream source for current details.</p></main><footer class="shell footer">Awesome Local-First · v0.2.0 · CC0</footer>
+<script>
+const langButton=document.getElementById('language')!,themeButton=document.getElementById('theme')!;
+const read=(k:string)=>{try{return localStorage.getItem('alf:'+k)}catch{return null}};
+const save=(k:string,v:string)=>{try{localStorage.setItem('alf:'+k,v)}catch{}};
+let lang=read('lang')==='ru'?'ru':'en';
+function language(){document.documentElement.lang=lang;document.querySelectorAll<HTMLElement>('[data-en][data-ru]').forEach(el=>el.textContent=el.dataset[lang]||'');langButton.textContent=lang==='en'?'RU':'EN';langButton.setAttribute('aria-label',lang==='en'?'Switch to Russian':'Переключить на английский');themeButton.setAttribute('aria-label',lang==='en'?'Switch theme':'Переключить тему');}
+function theme(v:string){document.documentElement.dataset.theme=v;themeButton.textContent=v==='dark'?'☼':'☾';}
+theme(read('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));language();
+langButton.addEventListener('click',()=>{lang=lang==='en'?'ru':'en';save('lang',lang);language()});
+themeButton.addEventListener('click',()=>{const v=document.documentElement.dataset.theme==='dark'?'light':'dark';theme(v);save('theme',v)});
+</script></body></html>
