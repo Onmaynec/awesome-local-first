@@ -89,6 +89,7 @@ let favorites=loadIds('favorites',validIds.size);
 let compared=loadIds('compare',4);
 let onlyFavorites=false;
 const sort=byId('sort') as HTMLSelectElement;
+let previousSort='az';
 const translate=(en:string,ru:string)=>lang==='ru'?ru:en;
 const announce=(en:string,ru:string)=>{byId('feedback').textContent=translate(en,ru)};
 function syncButtons(){
@@ -139,9 +140,12 @@ function filter(){
   }
   byId('results').textContent=String(count)+' / '+String(cards.length);
   byId('empty').hidden=count!==0;
-  const ordered=sortEntries(cards.map(c=>entryMap.get(c.dataset.entry!)!),sort.value);
-  const cardMap=new Map(cards.map(c=>[c.dataset.entry,c]));
-  const grid=byId('cards');for(const e of ordered)grid.append(cardMap.get(e.id)!);
+  if(previousSort!==sort.value){
+    const ordered=sortEntries(cards.map(c=>entryMap.get(c.dataset.entry!)!),sort.value);
+    const cardMap=new Map(cards.map(c=>[c.dataset.entry,c]));
+    const grid=byId('cards');for(const e of ordered)grid.append(cardMap.get(e.id)!);
+    previousSort=sort.value;
+  }
   syncButtons();
 }
 function language(){
