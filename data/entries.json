@@ -68,7 +68,7 @@
       "source": "https://github.com/automerge/automerge",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-08T16:08:42+00:00"
+        "pushed_at": "2026-12-14T17:04:31+00:00"
       },
       "link_state": "ok"
     },
@@ -93,7 +93,7 @@
       "source": "https://github.com/yjs/yjs/blob/main/LICENSE",
       "github": {
         "archived": false,
-        "pushed_at": "2026-11-23T14:20:00+00:00"
+        "pushed_at": "2026-12-14T17:17:21+00:00"
       },
       "link_state": "ok"
     },
@@ -118,7 +118,7 @@
       "source": "https://github.com/loro-dev/loro",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-07T14:37:00+00:00"
+        "pushed_at": "2026-12-14T09:27:13+00:00"
       },
       "link_state": "ok"
     },
@@ -193,7 +193,7 @@
       "source": "https://github.com/y-crdt/y-crdt/blob/main/LICENSE",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-06T15:27:35+00:00"
+        "pushed_at": "2026-12-11T10:06:53+00:00"
       },
       "link_state": "ok"
     },
@@ -268,7 +268,7 @@
       "source": "https://electric.ax/docs/sync/",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-07T18:28:32+00:00"
+        "pushed_at": "2026-12-12T16:03:10+00:00"
       },
       "link_state": "ok"
     },
@@ -293,7 +293,7 @@
       "source": "https://github.com/powersync-ja/powersync-service",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-08T15:56:51+00:00"
+        "pushed_at": "2026-12-14T14:29:14+00:00"
       },
       "link_state": "ok"
     },
@@ -368,7 +368,7 @@
       "source": "https://zero.rocicorp.dev/docs/connection",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-08T19:37:30+00:00"
+        "pushed_at": "2026-12-14T22:53:33+00:00"
       },
       "link_state": "ok"
     },
@@ -393,7 +393,7 @@
       "source": "https://github.com/apache/couchdb",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-09T07:51:00+00:00"
+        "pushed_at": "2026-12-14T20:54:34+00:00"
       },
       "link_state": "ok"
     },
@@ -418,7 +418,7 @@
       "source": "https://rxdb.info/replication.html",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-09T07:49:39+00:00"
+        "pushed_at": "2026-12-14T14:28:02+00:00"
       },
       "link_state": "ok"
     },
@@ -443,7 +443,7 @@
       "source": "https://github.com/couchbase/sync_gateway/blob/main/LICENSE",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-08T17:07:31+00:00"
+        "pushed_at": "2026-12-14T20:33:29+00:00"
       },
       "link_state": "ok"
     },
@@ -468,7 +468,7 @@
       "source": "https://jazz.tools/docs/recipes/local-first/how-sync-works",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-09T09:39:47+00:00"
+        "pushed_at": "2026-12-14T23:25:51+00:00"
       },
       "link_state": "ok"
     },
@@ -493,7 +493,7 @@
       "source": "https://www.evolu.dev/docs/api-reference/common/local-first/Protocol",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-03T05:25:17+00:00"
+        "pushed_at": "2026-12-10T05:24:45+00:00"
       },
       "link_state": "ok"
     },
@@ -518,7 +518,7 @@
       "source": "https://dxos.org/docs/echo/introduction/",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-09T08:00:48+00:00"
+        "pushed_at": "2026-12-14T23:40:57+00:00"
       },
       "link_state": "ok"
     },
@@ -643,7 +643,7 @@
       "source": "https://github.com/amark/gun",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-04T19:08:17+00:00"
+        "pushed_at": "2026-12-12T02:59:28+00:00"
       },
       "link_state": "ok"
     },
@@ -668,7 +668,7 @@
       "source": "https://sqlite.org/copyright.html",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-09T07:54:18+00:00"
+        "pushed_at": "2026-12-14T23:06:20+00:00"
       },
       "link_state": "ok"
     },
@@ -693,7 +693,7 @@
       "source": "https://pglite.dev/docs/sync",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-09T09:51:07+00:00"
+        "pushed_at": "2026-12-14T21:24:21+00:00"
       },
       "link_state": "ok"
     },
@@ -718,7 +718,7 @@
       "source": "https://pouchdb.com/guides/conflicts.html",
       "github": {
         "archived": false,
-        "pushed_at": "2026-11-30T10:23:01+00:00"
+        "pushed_at": "2026-12-12T09:39:06+00:00"
       },
       "link_state": "ok"
     },
@@ -818,7 +818,7 @@
       "source": "https://github.com/dexie/Dexie.js",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-08T22:21:27+00:00"
+        "pushed_at": "2026-12-11T10:14:31+00:00"
       },
       "link_state": "ok"
     },
@@ -843,7 +843,7 @@
       "source": "https://github.com/realm/realm-js/tree/community",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-08T12:26:03+00:00"
+        "pushed_at": "2026-12-14T19:30:04+00:00"
       },
       "link_state": "ok"
     },
@@ -868,7 +868,7 @@
       "source": "https://github.com/orbitdb/orbitdb",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-09T01:24:17+00:00"
+        "pushed_at": "2026-12-09T11:00:48+00:00"
       },
       "link_state": "ok"
     },
@@ -893,7 +893,7 @@
       "source": "https://github.com/Onmaynec/ForgeDB#readme",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-07T07:43:08+00:00"
+        "pushed_at": "2026-12-14T23:40:14+00:00"
       },
       "link_state": "ok"
     },
@@ -918,7 +918,7 @@
       "source": "https://github.com/libp2p/js-libp2p",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-08T08:29:54+00:00"
+        "pushed_at": "2026-12-13T12:02:06+00:00"
       },
       "link_state": "ok"
     },
@@ -943,7 +943,7 @@
       "source": "https://github.com/holepunchto/hypercore",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-09T02:59:23+00:00"
+        "pushed_at": "2026-12-14T23:47:14+00:00"
       },
       "link_state": "ok"
     },
@@ -993,7 +993,7 @@
       "source": "https://github.com/n0-computer/iroh",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-08T16:56:49+00:00"
+        "pushed_at": "2026-12-14T15:01:49+00:00"
       },
       "link_state": "ok"
     },
@@ -1043,7 +1043,7 @@
       "source": "https://github.com/nostr-protocol/nips/blob/master/01.md",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-02T15:21:31+00:00"
+        "pushed_at": "2026-12-13T23:45:14+00:00"
       },
       "link_state": "ok"
     },
@@ -1068,7 +1068,7 @@
       "source": "https://github.com/webtorrent/webtorrent",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-09T09:09:39+00:00"
+        "pushed_at": "2026-12-13T04:29:00+00:00"
       },
       "link_state": "ok"
     },
@@ -1318,7 +1318,7 @@
       "source": "https://github.com/zen-fs/core",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-08T22:07:53+00:00"
+        "pushed_at": "2026-12-14T16:44:56+00:00"
       },
       "link_state": "ok"
     },
@@ -1368,7 +1368,7 @@
       "source": "https://github.com/Tencent/MMKV",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-03T03:39:50+00:00"
+        "pushed_at": "2026-12-14T09:56:38+00:00"
       },
       "link_state": "ok"
     },
@@ -1418,7 +1418,7 @@
       "source": "https://actualbudget.org/docs/contributing/project-details/",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-08T22:14:05+00:00"
+        "pushed_at": "2026-12-14T15:22:49+00:00"
       },
       "link_state": "ok"
     },
@@ -1443,7 +1443,7 @@
       "source": "https://github.com/toeverything/AFFiNE",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-09T09:49:34+00:00"
+        "pushed_at": "2026-12-14T23:56:56+00:00"
       },
       "link_state": "ok"
     },
@@ -1468,7 +1468,7 @@
       "source": "https://github.com/anyproto/anytype-ts",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-07T11:52:08+00:00"
+        "pushed_at": "2026-12-14T17:53:32+00:00"
       },
       "link_state": "ok"
     },
@@ -1493,7 +1493,7 @@
       "source": "https://github.com/AppFlowy-IO/AppFlowy-Collab",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-07T04:06:47+00:00"
+        "pushed_at": "2026-12-11T08:25:22+00:00"
       },
       "link_state": "ok"
     },
@@ -1518,7 +1518,7 @@
       "source": "https://github.com/excalidraw/excalidraw",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-08T18:38:01+00:00"
+        "pushed_at": "2026-12-14T21:15:56+00:00"
       },
       "link_state": "ok"
     },
@@ -1543,7 +1543,7 @@
       "source": "https://github.com/laurent22/joplin",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-08T23:10:57+00:00"
+        "pushed_at": "2026-12-14T23:11:57+00:00"
       },
       "link_state": "ok"
     },
@@ -1568,7 +1568,7 @@
       "source": "https://github.com/logseq/logseq",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-09T08:11:45+00:00"
+        "pushed_at": "2026-12-14T20:26:45+00:00"
       },
       "link_state": "ok"
     },
@@ -1593,7 +1593,7 @@
       "source": "https://obsidian.md/help/Files%2Band%2Bfolders/How%2BObsidian%2Bstores%2Bdata",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-09T09:27:15+00:00"
+        "pushed_at": "2026-12-14T23:23:13+00:00"
       },
       "link_state": "ok"
     },
@@ -1618,7 +1618,7 @@
       "source": "https://orkas.ai/security/",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-08T22:59:59+00:00"
+        "pushed_at": "2026-12-13T22:34:53+00:00"
       },
       "link_state": "ok"
     },
@@ -1643,7 +1643,7 @@
       "source": "https://github.com/siyuan-note/siyuan",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-09T09:28:38+00:00"
+        "pushed_at": "2026-12-14T16:16:57+00:00"
       },
       "link_state": "ok"
     },
@@ -1668,7 +1668,7 @@
       "source": "https://github.com/TriliumNext/Trilium",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-09T09:11:28+00:00"
+        "pushed_at": "2026-12-14T23:40:43+00:00"
       },
       "link_state": "ok"
     },
@@ -1718,7 +1718,7 @@
       "source": "https://github.com/sqlitebrowser/sqlitebrowser",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-09T00:18:24+00:00"
+        "pushed_at": "2026-12-14T12:09:11+00:00"
       },
       "link_state": "ok"
     },
@@ -1793,7 +1793,7 @@
       "source": "https://github.com/simonw/sqlite-utils",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-04T16:22:13+00:00"
+        "pushed_at": "2026-12-14T22:41:58+00:00"
       },
       "link_state": "ok"
     },
@@ -1968,7 +1968,7 @@
       "source": "https://organicmaps.app/",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-08T21:42:49+00:00"
+        "pushed_at": "2026-12-14T22:23:01+00:00"
       },
       "link_state": "ok"
     },
@@ -1993,7 +1993,7 @@
       "source": "https://github.com/kiwix/kiwix-desktop#readme",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-07T12:01:34+00:00"
+        "pushed_at": "2026-12-14T12:01:36+00:00"
       },
       "link_state": "ok"
     },
@@ -2018,7 +2018,7 @@
       "source": "https://github.com/localsend/localsend#readme",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-05T23:43:23+00:00"
+        "pushed_at": "2026-12-14T16:11:33+00:00"
       },
       "link_state": "ok"
     },
