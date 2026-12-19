@@ -2066,6 +2066,26 @@
         "pushed_at": "2026-12-08T18:33:35+00:00"
       },
       "link_state": "ok"
+    },
+    {
+      "id": "sessionsnap",
+      "name": "SessionSnap",
+      "category": "applications",
+      "url": "https://microsoftedge.microsoft.com/addons/detail/bcikbamcmjeogcpedknmhdhhkjbohpca",
+      "source": "https://alapha888.github.io/session-snap-privacy/",
+      "description": {
+        "en": "Edge extension that snapshots open tabs and windows into local storage for offline browsing, search and restore; sessions export and import as JSON files the user controls. No account, no upload, no telemetry. Free tier keeps 14 days; a one-time Pro unlock extends retention and adds daily backup files.",
+        "ru": "Расширение для Edge: сохраняет снимки открытых вкладок и окон в локальное хранилище для офлайн-просмотра, поиска и восстановления; сессии экспортируются и импортируются как JSON-файлы под контролем пользователя. Без аккаунта, загрузки на сервер и телеметрии. Бесплатный тариф хранит 14 дней; разовая Pro-версия продлевает хранение и добавляет ежедневные резервные файлы."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None; local storage only, manual JSON export/import to move between devices",
+        "ru": "Нет; только локальное хранилище, перенос между устройствами — вручную через экспорт/импорт JSON"
+      },
+      "license": "Proprietary (freemium; one-time Pro unlock)",
+      "stage": "active",
+      "status": "active",
+      "link_state": "ok"
     }
   ]
 }
