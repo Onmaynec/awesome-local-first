@@ -2066,6 +2066,31 @@
         "pushed_at": "2026-12-08T18:33:35+00:00"
       },
       "link_state": "ok"
+    },
+    {
+      "id": "facial-geometry-ratios",
+      "name": "TheFaceRatio (facial-geometry-ratios)",
+      "category": "applications",
+      "url": "https://github.com/soler-yang/facial-geometry-ratios",
+      "repo": "soler-yang/facial-geometry-ratios",
+      "description": {
+        "en": "Browser-local WebAssembly 478-landmark facial geometry, HVID millimeter eyewear sizing, and 12-season OKLab color analysis with zero uploads for local scans (live demo: thefaceratio.com).",
+        "ru": "Локальный браузерный анализ геометрии лица (478 точек WebAssembly), подбора оправы по HVID и 12-сезонного цветоанализа OKLab без загрузки фото на сервер (демо: thefaceratio.com)."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None (100% browser-local; optional AI renders opt-in)",
+        "ru": "Нет (100% локально в браузере; AI-рендеры опционально)"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://thefaceratio.com/",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-20T12:00:00+00:00"
+      },
+      "link_state": "ok"
     }
   ]
 }
