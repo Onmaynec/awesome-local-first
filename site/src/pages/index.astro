@@ -206,7 +206,9 @@ function renderActiveFilters(){
   for(let i=0;i<ordered.length;i++){if(grid.children[i]!==ordered[i])grid.insertBefore(ordered[i],grid.children[i]||null);}
   if(focused instanceof HTMLElement && grid.contains(focused) && !focused.closest('[hidden]') && document.activeElement!==focused)focused.focus({preventScroll:true});
   storePublicQuery();
-  byId('results').textContent=String(count)+' / '+String(cards.length);\n  renderActiveFilters();\n  byId('reset').disabled=!search.value&&!selects.some(s=>s.value)&&sort.value==='name';
+  byId('results').textContent=String(count)+' / '+String(cards.length);
+  renderActiveFilters();
+  byId('reset').disabled=!search.value&&!selects.some(s=>s.value)&&sort.value==='name';
   byId('empty').hidden=count!==0;
 }
 function syncSelection(){
