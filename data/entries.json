@@ -2098,18 +2098,18 @@
       "category": "applications",
       "url": "https://pixelarthive.com/",
       "description": {
-        "en": "Browser-based pixel-art converter and upscaler; image processing is reported to run locally, but offline reload support is unverified.",
-        "ru": "Браузерный конвертер и увеличитель пиксельной графики; заявлена локальная обработка изображений, но работа после офлайн-перезагрузки не подтверждена."
+        "en": "Browser-based pixel-art converter, pixelation and upscaler. Images are processed locally; already-loaded tools can continue processing local or loaded images offline. The site uses Cloudflare Web Analytics, Google Analytics 4 and Microsoft Clarity.",
+        "ru": "Браузерный конвертер, пикселизатор и увеличитель пиксельной графики. Изображения обрабатываются локально; уже загруженные инструменты продолжают работать с локальными или загруженными изображениями без сети. Сайт использует Cloudflare Web Analytics, Google Analytics 4 и Microsoft Clarity."
       },
       "crdt": "n/a",
       "sync": {
-        "en": "No sync; custom palettes are reported to use browser storage; telemetry has not been fully audited.",
-        "ru": "Синхронизации нет; пользовательские палитры, по имеющимся сведениям, хранятся в браузере; телеметрия полностью не проверена."
+        "en": "No data sync; palettes and preferences use browser localStorage. Initial page/tool loading requires a network connection.",
+        "ru": "Синхронизации данных нет; палитры и настройки хранятся в localStorage браузера. Для первоначальной загрузки страницы и инструмента нужен интернет."
       },
-      "license": "Unknown (no public license verified)",
+      "license": "Proprietary (site software; no code redistribution grant)",
       "stage": "active",
       "status": "active",
-      "source": "https://getprojectradar.com/notes/pixelarthive",
+      "source": "https://pixelarthive.com/privacy",
       "link_state": "ok"
     },
     {
