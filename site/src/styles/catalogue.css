@@ -437,3 +437,66 @@ img,svg,video,canvas{max-width:100%;height:auto}
  .catalogue-results-line{margin-top:19px}
 }
 @media(prefers-reduced-motion:reduce){.category-shortcuts{scroll-behavior:auto;scroll-snap-type:none}}
+
+
+/* Stage 11 — category taxonomy and field pages */
+.taxonomy-heading{display:grid;grid-template-columns:minmax(0,1fr) 150px;align-items:end;gap:40px;padding:24px 0 34px;border-bottom:1px solid var(--line)}
+.taxonomy-heading .kicker{margin:0 0 12px}
+.taxonomy-heading h1{max-width:780px;margin:0;font:500 clamp(2.8rem,6.5vw,5.4rem)/.98 Georgia,"Times New Roman",serif;letter-spacing:-.055em}
+.taxonomy-deck{max-width:640px;margin:17px 0 0;color:var(--muted);font-size:1.02rem;line-height:1.7}
+.taxonomy-summary{display:grid;grid-template-columns:1fr;justify-items:end;gap:3px;padding-bottom:4px}
+.taxonomy-summary strong{font:500 2.2rem/1 Georgia,"Times New Roman",serif;color:var(--accent);font-variant-numeric:tabular-nums}
+.taxonomy-summary span{margin-bottom:10px;color:var(--muted);font: .55rem/1.35 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.1em}
+.taxonomy-toolbar{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.taxonomy-toolbar>span{color:var(--muted);font: .62rem/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.12em}
+.taxonomy-toolbar>a{font-size:.77rem;font-weight:650;text-decoration:underline;text-underline-offset:4px}
+.taxonomy-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line);margin:26px 0 50px}
+.taxonomy-card{display:flex;flex-direction:column;min-height:190px;min-width:0;padding:17px 19px 15px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--panel) 46%,transparent);transition:background .16s}
+.taxonomy-card:hover{background:var(--panel);color:var(--text)}
+.taxonomy-card-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.taxonomy-number{color:var(--accent);font: .72rem/1 ui-monospace,SFMono-Regular,Consolas,monospace}
+.taxonomy-count{color:var(--muted);font: .57rem/1.2 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.06em}
+.taxonomy-card h2{margin:28px 0 24px;font:500 clamp(1.25rem,2vw,1.65rem)/1.16 Georgia,"Times New Roman",serif;letter-spacing:-.025em}
+.taxonomy-card-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:11px;border-top:1px solid var(--line);color:var(--muted);font-size:.68rem}
+.taxonomy-card-bottom>span:last-child{color:var(--accent);font-size:1rem}
+.taxonomy-card:hover .taxonomy-card-bottom{color:var(--accent)}
+.category-breadcrumb{display:flex;align-items:center;gap:10px;margin:0 0 28px;color:var(--muted);font-size:.75rem}
+.category-breadcrumb a{text-decoration:underline;text-underline-offset:3px}
+.category-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(170px,.36fr);align-items:end;gap:35px;padding:5px 0 32px;border-bottom:1px solid var(--line)}
+.category-hero .kicker{margin:0 0 12px}
+.category-hero h1{margin:0;font:500 clamp(2.8rem,6vw,5.1rem)/.98 Georgia,"Times New Roman",serif;letter-spacing:-.055em;overflow-wrap:anywhere}
+.category-lede{max-width:720px;margin:17px 0 0;color:var(--muted);font-size:1.02rem;line-height:1.7}
+.category-figures{display:grid;grid-template-columns:1fr 1fr;gap:15px;padding-bottom:5px}
+.category-figures>div{display:flex;flex-direction:column;gap:5px}
+.category-figures strong{font:500 clamp(1.8rem,3vw,2.7rem)/1 Georgia,"Times New Roman",serif;color:var(--accent);font-variant-numeric:tabular-nums}
+.category-figures span{color:var(--muted);font: .53rem/1.35 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.08em}
+.category-action-row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:17px 0;border-bottom:1px solid var(--line)}
+.category-filter-link{font-size:.79rem;font-weight:650;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+.category-action-row>span{color:var(--muted);font: .59rem/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.07em}
+.category-project-cards{margin:22px 0 42px}
+.category-neighbours{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 0 48px}
+.category-neighbours>a{display:flex;flex-direction:column;gap:8px;padding:17px 18px;min-width:0}
+.category-neighbours>a+a{border-left:1px solid var(--line);text-align:right}
+.category-neighbours span{color:var(--muted);font: .57rem/1.3 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.1em}
+.category-neighbours strong{font:500 1.15rem/1.25 Georgia,"Times New Roman",serif;overflow-wrap:anywhere}
+.category-neighbours a:hover strong{color:var(--accent)}
+.category-empty{padding:24px 0;color:var(--muted)}
+@media(max-width:900px){.taxonomy-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.taxonomy-heading{grid-template-columns:minmax(0,1fr) 120px;gap:20px}.category-hero{grid-template-columns:minmax(0,1fr) minmax(145px,.4fr);gap:20px}}
+@media(max-width:600px){
+ .taxonomy-heading{grid-template-columns:minmax(0,1fr);gap:20px;padding-top:8px}
+ .taxonomy-heading h1{font-size:clamp(2.8rem,12vw,4rem)}
+ .taxonomy-summary{display:flex;justify-content:flex-start;align-items:baseline;gap:8px}
+ .taxonomy-summary strong{font-size:1.7rem}
+ .taxonomy-summary span{margin:0 12px 0 0}
+ .taxonomy-grid{grid-template-columns:1fr;margin-top:18px}
+ .taxonomy-card{min-height:145px;padding:15px}
+ .taxonomy-card h2{margin:19px 0}
+ .category-breadcrumb{margin-bottom:22px}
+ .category-hero{grid-template-columns:1fr;gap:22px;padding-bottom:24px}
+ .category-hero h1{font-size:clamp(2.8rem,12vw,4.2rem)}
+ .category-figures{max-width:280px}
+ .category-action-row{align-items:flex-start;flex-direction:column;gap:8px}
+ .category-neighbours>a{padding:14px 10px}
+ .category-neighbours strong{font-size:.95rem}
+}
+@media(prefers-reduced-motion:reduce){.taxonomy-card{transition:none}}
