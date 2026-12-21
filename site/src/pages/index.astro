@@ -4,6 +4,7 @@ import '../styles/catalogue.css';
 import OfflineStatus from '../components/OfflineStatus.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
+import ProjectCard from '../components/ProjectCard.astro';
 const {categories, entries} = catalogue;
 const repo = 'https://github.com/Onmaynec/awesome-local-first';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -81,14 +82,7 @@ const safe = (url:string) => {try {const u=new URL(url);return ['http:','https:'
 <noscript><p>JavaScript enables filters and language switching; all entries remain readable. <a href={repo+'/blob/main/README.ru.md'}>Русская версия</a>.</p></noscript>
 <div id="empty" class="search-empty" hidden><span class="empty-index" aria-hidden="true">∅</span><div><h3 data-en="No entries match this search." data-ru="По этому запросу ничего не найдено.">No entries match this search.</h3><p data-en="Try a shorter term, check the spelling, or clear the search to see the full index." data-ru="Попробуй сократить запрос, проверить написание или очистить поиск, чтобы увидеть весь каталог.">Try a shorter term, check the spelling, or clear the search to see the full index.</p><button id="empty-clear-search" type="button" data-en="Clear search" data-ru="Очистить поиск">Clear search</button></div></div>
 <div class="cards" id="cards">
-{sorted.map(e=>{const c=categories.find(c=>c.id===e.category);return (
-<article class="project" data-entry={e.id} data-name={e.name} data-pushed={e.github?.pushed_at||""} data-category={e.category} data-status={e.status} data-crdt={e.crdt} data-license={e.license} data-search={[e.name,e.description.en,e.description.ru,e.sync.en,e.sync.ru,e.license,c?.en,c?.ru,e.repo].join(' ').toLowerCase()}>
-<div class="card-top"><span class="category" data-en={c?.en} data-ru={c?.ru}>{c?.en}</span><span class={'status '+e.status}><span aria-hidden="true">●</span> <span data-en={e.status} data-ru={statusLabels[e.status]||e.status}>{e.status}</span></span></div>
-<h3><a href={base+"/projects/"+e.id+"/"}>{e.name} <span aria-hidden="true">→</span></a></h3>
-<p class="description" data-en={e.description.en} data-ru={e.description.ru}>{e.description.en}</p>
-<dl><div><dt data-en="License" data-ru="Лицензия">License</dt><dd>{e.license}</dd></div><div><dt>CRDT</dt><dd data-en={e.crdt} data-ru={crdtLabels[e.crdt]||e.crdt}>{e.crdt}</dd></div><div class="sync"><dt data-en="Sync" data-ru="Синхронизация">Sync</dt><dd data-en={e.sync.en} data-ru={e.sync.ru}>{e.sync.en}</dd></div></dl>
-<div class="card-bottom"><a href={safe(e.url)} data-en="Project ↗" data-ru="Проект ↗">Project ↗</a><a href={safe(e.source)} data-en="Evidence ↗" data-ru="Источник ↗">Evidence ↗</a><div class="card-controls"><button type="button" data-save={e.id} aria-label={'Save '+e.name} aria-pressed="false">☆</button><button type="button" data-compare={e.id} aria-pressed="false"><span data-en="Compare" data-ru="Сравнить">Compare</span></button></div></div>
-</article>);})}
+{sorted.map(e=><ProjectCard entry={e} category={categories.find(c=>c.id===e.category)} base={base} statusLabels={statusLabels} crdtLabels={crdtLabels}/>)}
 </div>
 </section>
 <aside class="note"><h2 data-en="Built for open discovery." data-ru="Открытый каталог.">Built for open discovery.</h2><p data-en="Status is a maintenance signal, not a quality rating. Sync metadata is not a guarantee of full offline operation. Every entry links to its evidence." data-ru="Статус отражает активность, а не качество. Модель синхронизации не гарантирует полноценную офлайн-работу. Каждая запись ссылается на источник.">Status is a maintenance signal, not a quality rating. Sync metadata is not a guarantee of full offline operation. Every entry links to its evidence.</p><a href={repo+'/blob/main/CONTRIBUTING.md'} data-en="How to contribute ↗" data-ru="Как помочь проекту ↗">How to contribute ↗</a></aside>
