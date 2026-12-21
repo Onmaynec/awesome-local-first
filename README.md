@@ -30,9 +30,9 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Resources](#resources) (1)
 - [Engine comparison](docs/comparison.md)
 - [Contributing](CONTRIBUTING.md)
-- [Roadmap] (ROADMAP.md)
-
 - [Roadmap](ROADMAP.md)
+
+## Legend
 
 **CRDT:** yes — built in; no — not built in; optional — integration; unknown — not confirmed; n/a — not applicable.
 
