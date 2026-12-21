@@ -46,7 +46,7 @@ body{background-color:var(--bg);background-image:radial-gradient(ellipse at 78% 
 .category-shortcuts{gap:9px;margin:0 0 22px}
 .category-shortcuts>a:not(.secondary){padding:9px 12px;border-radius:999px;background:color-mix(in srgb,var(--panel) 80%,var(--soft));font-weight:600}
 .category-shortcuts>a:hover{border-color:var(--accent);transform:translateY(-1px)}
-.filters{padding:16px;border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--panel) 88%,transparent);box-shadow:var(--shadow);grid-template-columns:minmax(220px,1.7fr) repeat(4,minmax(110px,1fr)) auto;gap:12px}
+.filters{padding:16px;border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--panel) 88%,transparent);box-shadow:var(--shadow);grid-template-columns:minmax(220px,1.7fr) repeat(5,minmax(90px,1fr)) auto;gap:12px}
 .filters .search{grid-column:auto}
 .filters input,.filters select{height:44px;border-radius:10px}
 .filters input:focus,.filters select:focus{border-color:var(--accent)}
