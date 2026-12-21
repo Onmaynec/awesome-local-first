@@ -5,12 +5,44 @@ import ProjectCard from '../../components/ProjectCard.astro';
 export function getStaticPaths(){return catalogue.categories.map(category=>({params:{id:category.id},props:{category}}))}
 const {category:c}=Astro.props;
 const base=import.meta.env.BASE_URL.replace(/\/$/,'');
-const entries=catalogue.entries.filter(e=>e.category===c.id).sort((a,b)=>a.name.localeCompare(b.name,'en'));
+const index=catalogue.categories.findIndex(category=>category.id===c.id);
+const entries=catalogue.entries.filter(entry=>entry.category===c.id).sort((a,b)=>a.name.localeCompare(b.name,'en'));
+const active=entries.filter(entry=>entry.status==='active').length;
+const descriptions={
+  'crdt-libraries':{en:'Conflict-free replicated data types and collaborative structures that let independent copies converge.',ru:'CRDT-типы и структуры совместной работы, позволяющие независимым копиям данных согласованно объединяться.'},
+  'sync-engines':{en:'Database-level synchronization systems that move changes between devices while keeping local data usable.',ru:'Системы синхронизации на уровне баз данных, передающие изменения между устройствами и сохраняя доступность локальных данных.'},
+  'full-stack-frameworks':{en:'Frameworks for building complete applications around local-first data flows and collaborative experiences.',ru:'Фреймворки для создания полноценных приложений на основе локальных данных и совместной работы.'},
+  'local-databases':{en:'Databases designed to keep application data close to the user, including offline-capable storage.',ru:'Базы данных, которые хранят данные приложения рядом с пользователем и поддерживают автономную работу.'},
+  'p2p-networking':{en:'Protocols and networking tools for direct communication and peer-to-peer data exchange.',ru:'Протоколы и сетевые инструменты для прямого взаимодействия и обмена данными между узлами.'},
+  'storage-persistence':{en:'Storage layers and persistence tools for durable, portable and user-controlled data.',ru:'Слои хранения и инструменты сохранения для надёжных, переносимых данных под контролем пользователя.'},
+  'applications':{en:'End-user software that puts local-first principles into practice in everyday workflows.',ru:'Пользовательские приложения, воплощающие принципы local-first в повседневных задачах.'},
+  'developer-tools':{en:'Libraries and utilities that help developers build, inspect and maintain local-first systems.',ru:'Библиотеки и утилиты, помогающие разработчикам создавать, исследовать и поддерживать local-first-системы.'},
+  'resources':{en:'Reading, references and learning material for understanding the local-first ecosystem.',ru:'Материалы, справочники и источники для изучения экосистемы local-first.'}
+};
+const description=descriptions[c.id]||{en:'Projects and resources related to this part of the local-first ecosystem.',ru:'Проекты и материалы, относящиеся к этому направлению local-first.'};
+const previous=catalogue.categories[(index-1+catalogue.categories.length)%catalogue.categories.length];
+const next=catalogue.categories[(index+1)%catalogue.categories.length];
 ---
-<Discovery title={c.en} description={'Explore '+c.en+' in the Awesome Local-First catalogue.'}>
-<a href={base+'/categories/'} data-en="← All categories" data-ru="← Все категории">← All categories</a>
-<h1 data-en={c.en} data-ru={c.ru}>{c.en}</h1>
-<p><strong>{entries.length}</strong> <span data-en="curated entries" data-ru="записей в каталоге">curated entries</span></p>
-<div class="actions"><a class="primary" href={base+'/?category='+encodeURIComponent(c.id)+'#catalogue'} data-en="Filter and compare →" data-ru="Фильтровать и сравнить →">Filter and compare →</a></div>
-<div class="cards category-project-cards">{entries.map(e=><ProjectCard entry={e} category={c} base={base} statusLabels={{active:'Активный',beta:'Бета',stale:'Нет активности',archived:'Архивный',dead:'Недоступен',unknown:'Неизвестно'}} crdtLabels={{yes:'Да',no:'Нет',optional:'Опционально',unknown:'Неизвестно','n/a':'Неприменимо'}} showControls={false}/>)}</div>
+<Discovery title={c.en} description={description.en}>
+  <nav class="category-breadcrumb" aria-label="Breadcrumb"><a href={base+'/categories/'} data-en="All fields" data-ru="Все направления">All fields</a><span aria-hidden="true">/</span><span data-en={c.en} data-ru={c.ru}>{c.en}</span></nav>
+  <header class="category-hero">
+    <div class="category-hero-copy">
+      <p class="kicker" data-en={'FIELD '+String(index+1).padStart(2,'0')+' / THE ATLAS'} data-ru={'НАПРАВЛЕНИЕ '+String(index+1).padStart(2,'0')+' / АТЛАС'}>{'FIELD '+String(index+1).padStart(2,'0')+' / THE ATLAS'}</p>
+      <h1 data-en={c.en} data-ru={c.ru}>{c.en}</h1>
+      <p class="category-lede" data-en={description.en} data-ru={description.ru}>{description.en}</p>
+    </div>
+    <div class="category-figures">
+      <div><strong>{String(entries.length).padStart(2,'0')}</strong><span data-en="INDEXED PROJECTS" data-ru="ПРОЕКТОВ В КАТАЛОГЕ">INDEXED PROJECTS</span></div>
+      <div><strong>{String(active).padStart(2,'0')}</strong><span data-en="ACTIVE" data-ru="АКТИВНЫХ">ACTIVE</span></div>
+    </div>
+  </header>
+  <div class="category-action-row">
+    <a class="category-filter-link" href={base+'/?category='+encodeURIComponent(c.id)+'#catalogue'} data-en="Open this field in the catalogue ↗" data-ru="Открыть направление в каталоге ↗">Open this field in the catalogue ↗</a>
+    <span data-en="A–Z · {entries.length} RECORDS" data-ru="А–Я · {entries.length} ЗАПИСЕЙ">A–Z · {entries.length} RECORDS</span>
+  </div>
+  {entries.length>0 ? <div class="cards category-project-cards">{entries.map(e=><ProjectCard entry={e} category={c} base={base} statusLabels={{active:'Активный',beta:'Бета',stale:'Нет активности',archived:'Архивный',dead:'Недоступен',unknown:'Неизвестно'}} crdtLabels={{yes:'Да',no:'Нет',optional:'Опционально',unknown:'Неизвестно','n/a':'Неприменимо'}} showControls={false}/>)}</div> : <p class="category-empty" data-en="No entries have been indexed in this field yet." data-ru="В этом направлении пока нет записей.">No entries have been indexed in this field yet.</p>}
+  <nav class="category-neighbours" aria-label="Adjacent categories">
+    <a href={base+'/categories/'+previous.id+'/'}><span data-en="PREVIOUS FIELD" data-ru="ПРЕДЫДУЩЕЕ НАПРАВЛЕНИЕ">PREVIOUS FIELD</span><strong data-en={previous.en} data-ru={previous.ru}>{previous.en}</strong></a>
+    <a href={base+'/categories/'+next.id+'/'}><span data-en="NEXT FIELD" data-ru="СЛЕДУЮЩЕЕ НАПРАВЛЕНИЕ">NEXT FIELD</span><strong data-en={next.en} data-ru={next.ru}>{next.en}</strong></a>
+  </nav>
 </Discovery>
