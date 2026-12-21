@@ -78,7 +78,6 @@
 
 | Название | Описание | CRDT | Sync | Лицензия | Статус |
 | --- | --- | --- | --- | --- | --- |
-| [Pulsify](https://github.com/Gin-Quin/pulsify) | Типизированные local-first документы со схемой, CRDT-слиянием и офлайн-хранением для приложений на TypeScript. | yes | WebSocket клиент/сервер; собственный ретранслятор PostgreSQL или SQLite либо облачный сервис | Apache-2.0 | active |
 | [DXOS](https://github.com/dxos/dxos) | SDK децентрализованных приложений с графовым хранилищем ECHO и совместной работой. | yes | P2P / WebRTC | FSL-1.1-Apache-2.0 | active |
 | [Evolu](https://github.com/evoluhq/evolu) | Слой данных на SQLite с шифрованной репликацией изменений и собственными ретрансляторами. | yes | Шифрованные ретрансляторы | MIT | active |
 | [GUN](https://github.com/amark/gun) | Децентрализованный граф данных с офлайн-хранением и модулями идентификации и безопасности. | yes | P2P / узлы-ретрансляторы | Zlib OR MIT OR Apache-2.0 | active |
@@ -86,6 +85,7 @@
 | [Jazz](https://github.com/garden-co/jazz) | Реляционный слой данных с подключаемым офлайн-клиентом и декларативными правами (2.0 beta). | unknown | Серверное согласование | MIT | beta |
 | [LiveStore](https://github.com/livestorejs/livestore) | Реактивное состояние SQLite на основе синхронизируемого журнала событий. | no | Журнал событий / провайдер | Apache-2.0 | beta |
 | [NextGraph](https://github.com/nextgraph-org/nextgraph-rs) | Шифрованный P2P-фреймворк для RDF, форматированного текста и документов; зеркало GitHub. | yes | P2P / брокеры | MIT OR Apache-2.0 | beta |
+| [Pulsify](https://github.com/Gin-Quin/pulsify) | Типизированные local-first документы со схемой, CRDT-слиянием и офлайн-хранением для приложений на TypeScript. | yes | WebSocket клиент/сервер; собственный ретранслятор PostgreSQL или SQLite либо облачный сервис | Apache-2.0 | active |
 | [Verdant](https://github.com/a-type/verdant) | Типизированные документы в IndexedDB, опциональный сервер синхронизации и presence. | yes | HTTP / WebSocket | MIT | beta |
 
 <a id="local-databases"></a>
@@ -148,7 +148,6 @@
 
 | Название | Описание | CRDT | Sync | Лицензия | Статус |
 | --- | --- | --- | --- | --- | --- |
-| [PixelArtHive](https://pixelarthive.com/) | Браузерные инструменты пиксель-арта: обрабатывают выбранные локальные изображения и экспортируют результат офлайн после загрузки приложения. | n/a | Нет для обработки изображений; пользовательские палитры хранятся в браузере | Proprietary (free-to-use; see site terms) | active |
 | [Actual Budget](https://github.com/actualbudget/actual) | Личный бюджет с локальной копией данных и синхронизацией через сервер. | yes | Свой сервер; опциональное E2EE | MIT | active |
 | [AFFiNE](https://github.com/toeverything/AFFiNE) | Рабочее пространство для документов, баз и досок с офлайн-режимом. | yes | Облако / свой сервер | MIT + AFFiNE EE License | active |
 | [Anytype (desktop)](https://github.com/anyproto/anytype-ts) | Шифрованное пространство знаний на локальных объектах и any-sync. | yes | P2P / узлы синхронизации | ASAL-1.0 | active |
@@ -161,6 +160,7 @@
 | [Obsidian](https://github.com/obsidianmd/obsidian-releases) | Локальные хранилища Markdown с опциональной встроенной или внешней синхронизацией. | unknown | Опциональная Sync / файлы | Proprietary | active |
 | [Organic Maps](https://github.com/organicmaps/organicmaps) | Карты для Android и iOS: после загрузки региона поиск, маршруты, GPS-навигация и запись треков работают без сети. | n/a | Загрузка и обновление карт; опциональные копирование и синхронизация через iCloud на iOS | Apache-2.0 (code); separate map data terms | active |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Рабочая среда для координации ИИ-агентов. Файлы проектов, история и результаты по умолчанию хранятся на устройстве. | unknown | Опциональная облачная синхронизация | MIT | active |
+| [PixelArtHive](https://pixelarthive.com/) | Браузерные инструменты пиксель-арта: обрабатывают выбранные локальные изображения и экспортируют результат офлайн после загрузки приложения. | n/a | Нет для обработки изображений; пользовательские палитры хранятся в браузере | Proprietary (free-to-use; see site terms) | active |
 | [Planispan](https://github.com/planispan/planispan) | Обмер чертежей в PDF и экспорт ведомостей объёмов работ без подключения к сети. Проекты хранятся локально в браузере или настольном приложении. | no | Без синхронизации с сервером. Файлы проектов переносятся вручную. | MIT | active |
 | [SiYuan](https://github.com/siyuan-note/siyuan) | Локальная база знаний с блочными ссылками и снимками данных. | unknown | Опциональная облачная синхронизация | AGPL-3.0 | active |
 | [Trilium Notes](https://github.com/TriliumNext/Trilium) | Иерархические заметки и граф знаний; настольный клиент и свой сервер синхронизации. | unknown | Свой сервер синхронизации | AGPL-3.0 | active |
