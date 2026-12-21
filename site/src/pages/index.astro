@@ -75,6 +75,7 @@ const safe = (url:string) => {try {const u=new URL(url);return ['http:','https:'
 <label><span data-en="Sort" data-ru="Сортировка">Sort</span><select id="sort"><option value="name" data-en="Name A–Z" data-ru="По названию">Name A–Z</option><option value="relevance" data-en="Relevance" data-ru="По релевантности">Relevance</option><option value="recent" data-en="Recent activity" data-ru="По активности">Recent activity</option></select></label>
 <button id="reset" type="button" data-en="Reset" data-ru="Сбросить">Reset</button>
 </div>
+<div id="active-filters" class="active-filters" aria-label="Active filters" data-en-label="Active filters" data-ru-label="Активные фильтры" hidden></div>
 <div class="discovery-tools"><button id="favorites" type="button" aria-pressed="false"><span data-en="★ Saved only" data-ru="★ Избранное">★ Saved only</span> <span id="saved-count">0</span></button><a id="compare-link" class="secondary" href={base+'/compare/'}><span data-en="Compare projects" data-ru="Сравнить проекты">Compare projects</span> <span id="compare-count">0/4</span> ↗</a><button id="clear-compare" type="button" data-en="Clear selection" data-ru="Очистить выбор">Clear selection</button><span id="selection-note" role="status" aria-live="polite"></span></div>
 <div class="discovery-tools export-tools"><button id="copy-filters" type="button" data-en="Copy search link" data-ru="Копировать ссылку на поиск">Copy search link</button><button id="export-json" type="button">JSON ↓</button><button id="export-csv" type="button">CSV ↓</button><span id="export-note" role="status" aria-live="polite"></span></div>
 <noscript><p>JavaScript enables filters and language switching; all entries remain readable. <a href={repo+'/blob/main/README.ru.md'}>Русская версия</a>.</p></noscript>
@@ -138,7 +139,56 @@ restoreFilters();
 function normalize(s:string){return s.normalize('NFKC').toLowerCase().replace(/ё/g,'е')}
 function words(){return normalize(search.value).trim().split(/\s+/).filter(Boolean)}
 function score(c:HTMLElement,tokens:string[]){const name=normalize(c.dataset.name||''),hay=normalize(c.dataset.search||'');return tokens.reduce((sum,w)=>sum+(name===w?100:name.startsWith(w)?30:name.includes(w)?15:hay.includes(w)?1:0),0)}
-function filter(){
+
+const filterLabels={
+  category:{en:'Category',ru:'Категория'},
+  status:{en:'Status',ru:'Статус'},
+  crdt:{en:'CRDT',ru:'CRDT'},
+  license:{en:'License',ru:'Лицензия'},
+  sort:{en:'Sort',ru:'Сортировка'}
+};
+function renderActiveFilters(){
+  const host=byId('active-filters');
+  host.replaceChildren();
+  const active=[];
+  for(const el of [...selects,sort]){
+    if(!el.value||(el.id==='sort'&&el.value==='name'))continue;
+    const option=el.selectedOptions[0];
+    const value=option?.dataset[lang]||option?.textContent||el.value;
+    active.push({key:el.id,label:filterLabels[el.id][lang],value});
+  }
+  if(search.value.trim())active.unshift({key:'q',label:lang==='ru'?'Поиск':'Search',value:search.value.trim()});
+  host.hidden=active.length===0;
+  host.setAttribute('aria-label',lang==='ru'?'Активные фильтры':'Active filters');
+  if(!active.length)return;
+  const caption=document.createElement('span');
+  caption.className='active-filters-caption';
+  caption.textContent=lang==='ru'?'Выбрано:':'Active:';
+  host.append(caption);
+  for(const item of active){
+    const chip=document.createElement('button');
+    chip.type='button';chip.className='filter-chip';
+    chip.dataset.removeFilter=item.key;
+    chip.setAttribute('aria-label',(lang==='ru'?'Убрать фильтр ':'Remove filter ')+item.label+': '+item.value);
+    const label=document.createElement('span');label.textContent=item.label+': ';
+    const value=document.createElement('strong');value.textContent=item.value;
+    const close=document.createElement('span');close.setAttribute('aria-hidden','true');close.textContent=' ×';
+    chip.append(label,value,close);
+    chip.addEventListener('click',()=>{
+      if(item.key==='q')search.value='';
+      else if(item.key==='sort')sort.value='name';
+      else {const select=selects.find(s=>s.id===item.key);if(select)select.value='';}
+      filter();
+    });
+    host.append(chip);
+  }
+  const clear=document.createElement('button');
+  clear.type='button';clear.className='clear-all-filters';
+  clear.textContent=lang==='ru'?'Сбросить всё':'Clear all';
+  clear.addEventListener('click',()=>{search.value='';selects.forEach(s=>s.value='');sort.value='name';filter()});
+  host.append(clear);
+}
+\nfunction filter(){
   const tokens=words();
   const ordered=[...cards].sort((a,b)=>{
     const name=(a.dataset.name||'').localeCompare(b.dataset.name||'',lang);
@@ -156,7 +206,7 @@ function filter(){
   for(let i=0;i<ordered.length;i++){if(grid.children[i]!==ordered[i])grid.insertBefore(ordered[i],grid.children[i]||null);}
   if(focused instanceof HTMLElement && grid.contains(focused) && !focused.closest('[hidden]') && document.activeElement!==focused)focused.focus({preventScroll:true});
   storePublicQuery();
-  byId('results').textContent=String(count)+' / '+String(cards.length);
+  byId('results').textContent=String(count)+' / '+String(cards.length);\n  renderActiveFilters();\n  byId('reset').disabled=!search.value&&!selects.some(s=>s.value)&&sort.value==='name';
   byId('empty').hidden=count!==0;
 }
 function syncSelection(){
