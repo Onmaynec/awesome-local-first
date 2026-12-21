@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**82 entries · 9 categories.**
+**84 entries · 9 categories.**
 
 ## How to suggest a project
 
@@ -21,11 +21,11 @@ Data should remain useful on the device even without a connection. Sync is not a
 
 - [CRDT libraries](#crdt-libraries) (8)
 - [Sync engines (DB-level)](#sync-engines) (8)
-- [Full-stack frameworks](#full-stack-frameworks) (8)
+- [Full-stack frameworks](#full-stack-frameworks) (9)
 - [Local databases](#local-databases) (10)
 - [P2P & networking](#p2p-networking) (11)
 - [Storage & persistence](#storage-persistence) (12)
-- [Applications](#applications) (15)
+- [Applications](#applications) (16)
 - [Developer tools](#developer-tools) (9)
 - [Resources](#resources) (1)
 - [Engine comparison](docs/comparison.md)
@@ -78,6 +78,7 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 
 | Name | Description | CRDT | Sync | License | Status |
 | --- | --- | --- | --- | --- | --- |
+| [Pulsify](https://github.com/Gin-Quin/pulsify) | Typed local-first documents with schema-defined CRDT merging and offline persistence for TypeScript apps. | yes | WebSocket client/server; self-hosted PostgreSQL or SQLite relay, or hosted cloud | Apache-2.0 | active |
 | [DXOS](https://github.com/dxos/dxos) | Decentralized app SDK with ECHO graph storage and collaboration. | yes | P2P / WebRTC | FSL-1.1-Apache-2.0 | active |
 | [Evolu](https://github.com/evoluhq/evolu) | SQLite data layer with encrypted change replication and self-hostable relays. | yes | Encrypted relays | MIT | active |
 | [GUN](https://github.com/amark/gun) | Decentralized graph data with offline persistence and modular identity/security tools. | yes | P2P / relay peers | Zlib OR MIT OR Apache-2.0 | active |
@@ -147,6 +148,7 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 
 | Name | Description | CRDT | Sync | License | Status |
 | --- | --- | --- | --- | --- | --- |
+| [PixelArtHive](https://pixelarthive.com/) | Browser-based pixel-art tools that process user-selected local images and export results offline after the app is loaded. | n/a | None for image processing; custom palettes stored in the browser | Proprietary (free-to-use; see site terms) | active |
 | [Actual Budget](https://github.com/actualbudget/actual) | Personal budgeting with a local copy of the budget and optional server sync. | yes | Self-hosted server; optional E2EE | MIT | active |
 | [AFFiNE](https://github.com/toeverything/AFFiNE) | Offline-capable workspace for documents, databases and whiteboards. | yes | Optional cloud / self-hosted | MIT + AFFiNE EE License | active |
 | [Anytype (desktop)](https://github.com/anyproto/anytype-ts) | Encrypted knowledge workspace built on local objects and any-sync. | yes | P2P / sync nodes | ASAL-1.0 | active |
