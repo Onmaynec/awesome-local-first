@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**83 entries · 9 categories.**
+**84 entries · 9 categories.**
 
 ## How to suggest a project
 
@@ -25,7 +25,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Local databases](#local-databases) (10)
 - [P2P & networking](#p2p-networking) (11)
 - [Storage & persistence](#storage-persistence) (12)
-- [Applications](#applications) (16)
+- [Applications](#applications) (17)
 - [Developer tools](#developer-tools) (9)
 - [Resources](#resources) (1)
 - [Engine comparison](docs/comparison.md)
@@ -161,6 +161,7 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Desktop workspace for coordinating AI agents, with project files, history and outputs stored locally by default. | unknown | Optional cloud sync | MIT | active |
 | [PixelArtHive](https://pixelarthive.com/) | Browser-based pixel-art converter and upscaler; image processing is reported to run locally, but offline reload support is unverified. | n/a | No sync; custom palettes are reported to use browser storage; telemetry has not been fully audited. | Unknown (no public license verified) | active |
 | [Planispan](https://github.com/planispan/planispan) | Measure PDF plans and export quantity takeoffs offline. Projects are saved locally in the browser or desktop app. | no | No server sync. Transfer project files manually. | MIT | active |
+| [SessionSnap](https://microsoftedge.microsoft.com/addons/detail/bcikbamcmjeogcpedknmhdhhkjbohpca) | Edge extension that snapshots open tabs and windows into local storage for offline browsing, search and restore; sessions export and import as JSON files the user controls. No account, no upload, no telemetry. Free tier keeps 14 days; a one-time Pro unlock extends retention and adds daily backup files. | no | None; local storage only, manual JSON export/import to move between devices | Proprietary (freemium; one-time Pro unlock) | active |
 | [SiYuan](https://github.com/siyuan-note/siyuan) | Local personal knowledge base with block references and snapshots. | unknown | Optional cloud sync | AGPL-3.0 | active |
 | [Trilium Notes](https://github.com/TriliumNext/Trilium) | Hierarchical notes and personal knowledge graphs; desktop and self-hosted sync. | unknown | Self-hosted sync server | AGPL-3.0 | active |
 
