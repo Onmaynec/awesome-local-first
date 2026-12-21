@@ -31,21 +31,37 @@ const safe = (url:string) => {try {const u=new URL(url);return ['http:','https:'
 <a class="skip" href="#catalogue" data-en="Skip to catalogue" data-ru="К каталогу">Skip to catalogue</a>
 <SiteHeader />
 <main class="shell"><OfflineStatus/>
-<section class="hero">
-<div class="eyebrow"><span class="dot"></span><span data-en="THE LOCAL-FIRST ECOSYSTEM" data-ru="ЭКОСИСТЕМА LOCAL-FIRST">THE LOCAL-FIRST ECOSYSTEM</span></div>
-<h1><span data-en="Your data." data-ru="Твои данные.">Your data.</span><br/><span class="accent" data-en="Your control." data-ru="Твой контроль.">Your control.</span></h1>
-<p data-en="Discover software that keeps data useful on the device. Explore the tools, compare their trade-offs and build for a world that isn't always online." data-ru="Открой инструменты, которые сохраняют данные доступными на устройстве. Изучи технологии и создавай приложения для мира, где интернет есть не всегда.">Discover software that keeps data useful on the device. Explore the tools, compare their trade-offs and build for a world that isn't always online.</p>
-<div class="actions"><a class="primary" href="#catalogue" data-en="Explore catalogue ↓" data-ru="Открыть каталог ↓">Explore catalogue ↓</a><a class="secondary" href={repo+'/issues/new'} data-en="Suggest a project ↗" data-ru="Предложить проект ↗">Suggest a project ↗</a></div>
-<div class="stats"><div><strong>{entries.length}</strong><span data-en="Curated entries" data-ru="Записей">Curated entries</span></div><div><strong>{categories.length}</strong><span data-en="Categories" data-ru="Категорий">Categories</span></div><div><strong>{activeCount}</strong><span data-en="Active entries" data-ru="Активных записей">Active entries</span></div></div>
-<div class="hero-art" aria-hidden="true">
-  <div class="hero-art-grid"></div>
-  <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-  <div class="core"><span class="core-mark">◇</span><span class="core-label">LOCAL FIRST</span></div>
-  <span class="orbit-node node-device">DEVICE <b>●</b></span>
-  <span class="orbit-node node-data">YOUR DATA <b>↗</b></span>
-  <span class="orbit-node node-sync">SYNC <b>⇄</b></span>
-  <span class="orbit-caption">OFFLINE BY DEFAULT · OPEN BY DESIGN</span>
+<section class="hero atlas-hero">
+<div class="hero-copy">
+  <div class="eyebrow"><span class="dot"></span><span data-en="AN OPEN FIELD GUIDE · EST. FOR BUILDERS" data-ru="ОТКРЫТЫЙ СПРАВОЧНИК · ДЛЯ СОЗДАТЕЛЕЙ">AN OPEN FIELD GUIDE · EST. FOR BUILDERS</span></div>
+  <p class="hero-index" data-en="INDEPENDENT INDEX / 001—00" data-ru="НЕЗАВИСИМЫЙ УКАЗАТЕЛЬ / 001">INDEPENDENT INDEX / 001</p>
+  <h1><span data-en="Software that" data-ru="Программы, которые">Software that</span><br/><em data-en="starts with you." data-ru="начинаются с тебя.">starts with you.</em></h1>
+  <p class="hero-lede" data-en="A field guide to local-first software: tools that keep your data close, your work available offline, and your choices in your hands." data-ru="Путеводитель по local-first: инструменты, которые хранят данные рядом, сохраняют доступ к работе без сети и оставляют контроль в твоих руках.">A field guide to local-first software: tools that keep your data close, your work available offline, and your choices in your hands.</p>
+  <div class="actions"><a class="primary" href="#catalogue" data-en="Explore the index ↓" data-ru="Открыть указатель ↓">Explore the index ↓</a><a class="hero-text-link" href={repo+'/issues/new'} data-en="Contribute a project ↗" data-ru="Предложить проект ↗">Contribute a project ↗</a></div>
+  <div class="hero-footnote"><span data-en="NO ACCOUNT REQUIRED" data-ru="БЕЗ РЕГИСТРАЦИИ">NO ACCOUNT REQUIRED</span><span aria-hidden="true">·</span><span data-en="OPEN DATA" data-ru="ОТКРЫТЫЕ ДАННЫЕ">OPEN DATA</span><span aria-hidden="true">·</span><span data-en="OFFLINE-READY" data-ru="ГОТОВ К РАБОТЕ ОФЛАЙН">OFFLINE-READY</span></div>
 </div>
+<aside class="hero-plate" aria-label="Local-first principles">
+  <div class="plate-head"><span data-en="THE LOCAL-FIRST MODEL" data-ru="МОДЕЛЬ LOCAL-FIRST">THE LOCAL-FIRST MODEL</span><span>FIG. 01</span></div>
+  <div class="plate-diagram" aria-hidden="true">
+    <div class="plate-orbit plate-orbit-a"></div><div class="plate-orbit plate-orbit-b"></div>
+    <div class="plate-center"><span>◇</span><b>YOUR<br/>DEVICE</b></div>
+    <div class="plate-node plate-node-local"><i></i><b>LOCAL DATA</b><small>READ · WRITE</small></div>
+    <div class="plate-node plate-node-sync"><i></i><b>SYNC WHEN READY</b><small>OPTIONAL · CONTROLLED</small></div>
+    <div class="plate-node plate-node-cloud"><i></i><b>OTHER PEERS</b><small>NO SINGLE REQUIRED PATH</small></div>
+  </div>
+  <div class="plate-caption"><span data-en="01 / LOCAL BY DEFAULT" data-ru="01 / ЛОКАЛЬНО ПО УМОЛЧАНИЮ">01 / LOCAL BY DEFAULT</span><span data-en="02 / NETWORK BY CHOICE" data-ru="02 / СЕТЬ ПО ВЫБОРУ">02 / NETWORK BY CHOICE</span></div>
+</aside>
+<div class="hero-stats" aria-label="Catalogue overview">
+  <div><strong>{entries.length}</strong><span data-en="curated projects" data-ru="проектов в каталоге">curated projects</span></div>
+  <div><strong>{categories.length}</strong><span data-en="technology families" data-ru="технологических групп">technology families</span></div>
+  <div><strong>{activeCount}</strong><span data-en="marked active" data-ru="отмечены активными">marked active</span></div>
+</div>
+</section>
+<section class="atlas-categories" aria-labelledby="atlas-categories-title">
+  <div class="atlas-section-heading"><div><p class="kicker" data-en="A MAP OF THE TERRITORY" data-ru="КАРТА ЭКОСИСТЕМЫ">A MAP OF THE TERRITORY</p><h2 id="atlas-categories-title" data-en="Start with a discipline." data-ru="Начни с направления.">Start with a discipline.</h2></div><a href={base+'/categories/'} data-en="All categories ↗" data-ru="Все категории ↗">All categories ↗</a></div>
+  <div class="atlas-category-grid">
+  {categories.map((category,index)=><a class="atlas-category" href={base+'/categories/'+category.id+'/'}><span class="atlas-category-no">{String(index+1).padStart(2,'0')}</span><strong data-en={category.en} data-ru={category.ru}>{category.en}</strong><span class="atlas-category-count">{entries.filter(e=>e.category===category.id).length} <span data-en="entries" data-ru="проектов">entries</span> ↗</span></a>)}
+  </div>
 </section>
 <section id="catalogue" class="catalogue">
 <div class="section-head"><div><p class="kicker" data-en="DISCOVER" data-ru="ИССЛЕДУЙ">DISCOVER</p><h2 data-en="Explore the catalogue" data-ru="Каталог технологий">Explore the catalogue</h2></div><span id="results" aria-live="polite">{entries.length} / {entries.length}</span></div>
