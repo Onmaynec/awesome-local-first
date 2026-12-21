@@ -34,7 +34,7 @@ const safe = (url:string) => {try {const u=new URL(url);return ['http:','https:'
 <section class="hero atlas-hero">
 <div class="hero-copy">
   <div class="eyebrow"><span class="dot"></span><span data-en="AN OPEN FIELD GUIDE · EST. FOR BUILDERS" data-ru="ОТКРЫТЫЙ СПРАВОЧНИК · ДЛЯ СОЗДАТЕЛЕЙ">AN OPEN FIELD GUIDE · EST. FOR BUILDERS</span></div>
-  <p class="hero-index" data-en="INDEPENDENT INDEX / 001—00" data-ru="НЕЗАВИСИМЫЙ УКАЗАТЕЛЬ / 001">INDEPENDENT INDEX / 001</p>
+  <p class="hero-index" data-en={`INDEPENDENT INDEX / 001—${String(categories.length).padStart(3, "0")}`} data-ru={`НЕЗАВИСИМЫЙ УКАЗАТЕЛЬ / 001—${String(categories.length).padStart(3, "0")}`}>INDEPENDENT INDEX / 001</p>
   <h1><span data-en="Software that" data-ru="Программы, которые">Software that</span><br/><em data-en="starts with you." data-ru="начинаются с тебя.">starts with you.</em></h1>
   <p class="hero-lede" data-en="A field guide to local-first software: tools that keep your data close, your work available offline, and your choices in your hands." data-ru="Путеводитель по local-first: инструменты, которые хранят данные рядом, сохраняют доступ к работе без сети и оставляют контроль в твоих руках.">A field guide to local-first software: tools that keep your data close, your work available offline, and your choices in your hands.</p>
   <div class="actions"><a class="primary" href="#catalogue" data-en="Explore the index ↓" data-ru="Открыть указатель ↓">Explore the index ↓</a><a class="hero-text-link" href={repo+'/issues/new'} data-en="Contribute a project ↗" data-ru="Предложить проект ↗">Contribute a project ↗</a></div>
