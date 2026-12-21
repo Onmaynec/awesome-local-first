@@ -2131,6 +2131,31 @@
       "stage": "active",
       "status": "active",
       "link_state": "ok"
+    },
+    {
+      "id": "pulsify",
+      "name": "Pulsify",
+      "category": "crdt-libraries",
+      "url": "https://github.com/Gin-Quin/pulsify",
+      "repo": "Gin-Quin/pulsify",
+      "description": {
+        "en": "Typed TypeScript CRDT documents with schema validation, LWW fields, RGA sequences, versioned binary sync and local persistence connectors.",
+        "ru": "Типизированные CRDT-документы для TypeScript с проверкой схем, LWW-полями, RGA-последовательностями, версионируемым бинарным протоколом синхронизации и коннекторами локального хранения."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Local connectors + WebSocket; self-hosted PostgreSQL / SQLite or Pulsify Cloud",
+        "ru": "Локальные коннекторы + WebSocket; собственные PostgreSQL / SQLite или Pulsify Cloud"
+      },
+      "license": "Apache-2.0 (except cloud-server and cloud-service: FSL-1.1-ALv2; Apache-2.0 after 2 years)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/Gin-Quin/pulsify/blob/main/README.md",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-16T17:52:21+00:00"
+      },
+      "link_state": "ok"
     }
   ]
 }

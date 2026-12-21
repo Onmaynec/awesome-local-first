@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**84 entries · 9 categories.**
+**85 entries · 9 categories.**
 
 ## How to suggest a project
 
@@ -19,7 +19,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 
 ## Contents
 
-- [CRDT libraries](#crdt-libraries) (8)
+- [CRDT libraries](#crdt-libraries) (9)
 - [Sync engines (DB-level)](#sync-engines) (8)
 - [Full-stack frameworks](#full-stack-frameworks) (8)
 - [Local databases](#local-databases) (10)
@@ -53,6 +53,7 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [Diamond Types](https://github.com/josephg/diamond-types) | Experimental Rust CRDT for collaborative text. | yes | Transport separate | ISC | beta |
 | [json-joy](https://github.com/streamich/json-joy) | JSON CRDT implementation and editing utilities. | yes | Transport separate | Apache-2.0 (package) | active |
 | [Loro](https://github.com/loro-dev/loro) | CRDTs for collaborative JSON, text and version history. | yes | Transport separate | MIT | active |
+| [Pulsify](https://github.com/Gin-Quin/pulsify) | Typed TypeScript CRDT documents with schema validation, LWW fields, RGA sequences, versioned binary sync and local persistence connectors. | yes | Local connectors + WebSocket; self-hosted PostgreSQL / SQLite or Pulsify Cloud | Apache-2.0 (except cloud-server and cloud-service: FSL-1.1-ALv2; Apache-2.0 after 2 years) | active |
 | [Rust CRDT](https://github.com/rust-crdt/rust-crdt) | Serializable Rust CRDT primitives (sets, registers, counters). | yes | Transport separate | Apache-2.0 | stale |
 | [Yjs](https://github.com/yjs/yjs) | Shared types for text, arrays and maps; lots of editor bindings. | yes | Providers / P2P | MIT | active |
 | [Yrs](https://github.com/y-crdt/y-crdt) | Rust implementation of Yjs, with bindings for other languages. | yes | Providers / custom | MIT | active |
