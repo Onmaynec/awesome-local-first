@@ -348,26 +348,6 @@
       "link_state": "ok"
     },
     {
-      "id": "pixelarthive",
-      "name": "PixelArtHive",
-      "category": "applications",
-      "url": "https://pixelarthive.com/",
-      "description": {
-        "en": "Browser-based pixel-art tools that process user-selected local images and export results offline after the app is loaded.",
-        "ru": "Браузерные инструменты пиксель-арта: обрабатывают выбранные локальные изображения и экспортируют результат офлайн после загрузки приложения."
-      },
-      "crdt": "n/a",
-      "sync": {
-        "en": "None for image processing; custom palettes stored in the browser",
-        "ru": "Нет для обработки изображений; пользовательские палитры хранятся в браузере"
-      },
-      "license": "Proprietary (free-to-use; see site terms)",
-      "stage": "active",
-      "status": "active",
-      "source": "https://pixelarthive.com/terms",
-      "link_state": "ok"
-    },
-    {
       "id": "planispan",
       "name": "Planispan",
       "category": "applications",
@@ -1040,27 +1020,6 @@
         "archived": false,
         "pushed_at": "2026-11-20T04:25:55+00:00"
       },
-      "link_state": "ok"
-    },
-    {
-      "id": "pulsify",
-      "name": "Pulsify",
-      "category": "full-stack-frameworks",
-      "url": "https://github.com/Gin-Quin/pulsify",
-      "repo": "Gin-Quin/pulsify",
-      "description": {
-        "en": "Typed local-first documents with schema-defined CRDT merging and offline persistence for TypeScript apps.",
-        "ru": "Типизированные local-first документы со схемой, CRDT-слиянием и офлайн-хранением для приложений на TypeScript."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "WebSocket client/server; self-hosted PostgreSQL or SQLite relay, or hosted cloud",
-        "ru": "WebSocket клиент/сервер; собственный ретранслятор PostgreSQL или SQLite либо облачный сервис"
-      },
-      "license": "Apache-2.0",
-      "stage": "early",
-      "status": "active",
-      "source": "https://github.com/Gin-Quin/pulsify/blob/main/LICENSE",
       "link_state": "ok"
     },
     {
