@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**84 записи · 9 категорий.**
+**82 записи · 9 категорий.**
 
 ## Как предложить проект
 
@@ -21,11 +21,11 @@
 
 - [CRDT-библиотеки](#crdt-libraries) (8)
 - [Движки синхронизации БД](#sync-engines) (8)
-- [Full-stack фреймворки](#full-stack-frameworks) (9)
+- [Full-stack фреймворки](#full-stack-frameworks) (8)
 - [Локальные базы данных](#local-databases) (10)
 - [P2P и сети](#p2p-networking) (11)
 - [Хранение и сохранность данных](#storage-persistence) (12)
-- [Приложения](#applications) (16)
+- [Приложения](#applications) (15)
 - [Инструменты разработчика](#developer-tools) (9)
 - [Ресурсы](#resources) (1)
 - [Сравнение движков](docs/comparison.ru.md)
@@ -85,7 +85,6 @@
 | [Jazz](https://github.com/garden-co/jazz) | Реляционный слой данных с подключаемым офлайн-клиентом и декларативными правами (2.0 beta). | unknown | Серверное согласование | MIT | beta |
 | [LiveStore](https://github.com/livestorejs/livestore) | Реактивное состояние SQLite на основе синхронизируемого журнала событий. | no | Журнал событий / провайдер | Apache-2.0 | beta |
 | [NextGraph](https://github.com/nextgraph-org/nextgraph-rs) | Шифрованный P2P-фреймворк для RDF, форматированного текста и документов; зеркало GitHub. | yes | P2P / брокеры | MIT OR Apache-2.0 | beta |
-| [Pulsify](https://github.com/Gin-Quin/pulsify) | Типизированные local-first документы со схемой, CRDT-слиянием и офлайн-хранением для приложений на TypeScript. | yes | WebSocket клиент/сервер; собственный ретранслятор PostgreSQL или SQLite либо облачный сервис | Apache-2.0 | active |
 | [Verdant](https://github.com/a-type/verdant) | Типизированные документы в IndexedDB, опциональный сервер синхронизации и presence. | yes | HTTP / WebSocket | MIT | beta |
 
 <a id="local-databases"></a>
@@ -160,7 +159,6 @@
 | [Obsidian](https://github.com/obsidianmd/obsidian-releases) | Локальные хранилища Markdown с опциональной встроенной или внешней синхронизацией. | unknown | Опциональная Sync / файлы | Proprietary | active |
 | [Organic Maps](https://github.com/organicmaps/organicmaps) | Карты для Android и iOS: после загрузки региона поиск, маршруты, GPS-навигация и запись треков работают без сети. | n/a | Загрузка и обновление карт; опциональные копирование и синхронизация через iCloud на iOS | Apache-2.0 (code); separate map data terms | active |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Рабочая среда для координации ИИ-агентов. Файлы проектов, история и результаты по умолчанию хранятся на устройстве. | unknown | Опциональная облачная синхронизация | MIT | active |
-| [PixelArtHive](https://pixelarthive.com/) | Браузерные инструменты пиксель-арта: обрабатывают выбранные локальные изображения и экспортируют результат офлайн после загрузки приложения. | n/a | Нет для обработки изображений; пользовательские палитры хранятся в браузере | Proprietary (free-to-use; see site terms) | active |
 | [Planispan](https://github.com/planispan/planispan) | Обмер чертежей в PDF и экспорт ведомостей объёмов работ без подключения к сети. Проекты хранятся локально в браузере или настольном приложении. | no | Без синхронизации с сервером. Файлы проектов переносятся вручную. | MIT | active |
 | [SiYuan](https://github.com/siyuan-note/siyuan) | Локальная база знаний с блочными ссылками и снимками данных. | unknown | Опциональная облачная синхронизация | AGPL-3.0 | active |
 | [Trilium Notes](https://github.com/TriliumNext/Trilium) | Иерархические заметки и граф знаний; настольный клиент и свой сервер синхронизации. | unknown | Свой сервер синхронизации | AGPL-3.0 | active |
