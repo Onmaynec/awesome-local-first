@@ -1,7 +1,7 @@
 # Link check / Проверка ссылок
 
-Checked / Проверено: 2026-12-14 (UTC)
-Entries / Записи: 81
-Findings / Замечания: 0
+Checked / Проверено: 2026-12-21 (UTC)
+Entries / Записи: 82
+Findings / Замечания: 1
 
-No findings / Замечаний нет.
+- Briar (https://code.briarproject.org/briar/briar): URL unknown: ReadTimeout
