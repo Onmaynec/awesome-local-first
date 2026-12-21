@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**84 записей · 9 категорий.**
+**85 записей · 9 категорий.**
 
 ## Как предложить проект
 
@@ -19,7 +19,7 @@
 
 ## Содержание
 
-- [CRDT-библиотеки](#crdt-libraries) (8)
+- [CRDT-библиотеки](#crdt-libraries) (9)
 - [Движки синхронизации БД](#sync-engines) (8)
 - [Full-stack фреймворки](#full-stack-frameworks) (8)
 - [Локальные базы данных](#local-databases) (10)
@@ -53,6 +53,7 @@
 | [Diamond Types](https://github.com/josephg/diamond-types) | Экспериментальная Rust-библиотека для совместного редактирования текста. | yes | Транспорт отдельно | ISC | beta |
 | [json-joy](https://github.com/streamich/json-joy) | Реализация JSON CRDT и инструменты редактирования. | yes | Транспорт отдельно | Apache-2.0 (package) | active |
 | [Loro](https://github.com/loro-dev/loro) | CRDT для совместной работы с JSON, текстом и историей версий. | yes | Транспорт отдельно | MIT | active |
+| [Pulsify](https://github.com/Gin-Quin/pulsify) | Типизированные CRDT-документы для TypeScript с проверкой схем, LWW-полями, RGA-последовательностями, версионируемым бинарным протоколом синхронизации и коннекторами локального хранения. | yes | Локальные коннекторы + WebSocket; собственные PostgreSQL / SQLite или Pulsify Cloud | Apache-2.0 (except cloud-server and cloud-service: FSL-1.1-ALv2; Apache-2.0 after 2 years) | active |
 | [Rust CRDT](https://github.com/rust-crdt/rust-crdt) | Сериализуемые CRDT-примитивы Rust: множества, регистры, счётчики. | yes | Транспорт отдельно | Apache-2.0 | stale |
 | [Yjs](https://github.com/yjs/yjs) | Общие типы для текста, массивов и словарей; много интеграций с редакторами. | yes | Провайдеры / P2P | MIT | active |
 | [Yrs](https://github.com/y-crdt/y-crdt) | Реализация Yjs на Rust с привязками для других языков. | yes | Провайдеры / свой транспорт | MIT | active |
