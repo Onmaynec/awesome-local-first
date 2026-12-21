@@ -48,381 +48,6 @@
   ],
   "entries": [
     {
-      "id": "actual-budget",
-      "name": "Actual Budget",
-      "category": "applications",
-      "url": "https://github.com/actualbudget/actual",
-      "repo": "actualbudget/actual",
-      "description": {
-        "en": "Personal budgeting with a local copy of the budget and optional server sync.",
-        "ru": "Личный бюджет с локальной копией данных и синхронизацией через сервер."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "Self-hosted server; optional E2EE",
-        "ru": "Свой сервер; опциональное E2EE"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://actualbudget.org/docs/contributing/project-details/",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-21T08:57:30+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "affine",
-      "name": "AFFiNE",
-      "category": "applications",
-      "url": "https://github.com/toeverything/AFFiNE",
-      "repo": "toeverything/AFFiNE",
-      "description": {
-        "en": "Offline-capable workspace for documents, databases and whiteboards.",
-        "ru": "Рабочее пространство для документов, баз и досок с офлайн-режимом."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "Optional cloud / self-hosted",
-        "ru": "Облако / свой сервер"
-      },
-      "license": "MIT + AFFiNE EE License",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/toeverything/AFFiNE",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-21T10:02:15+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "anytype",
-      "name": "Anytype (desktop)",
-      "category": "applications",
-      "url": "https://github.com/anyproto/anytype-ts",
-      "repo": "anyproto/anytype-ts",
-      "description": {
-        "en": "Encrypted knowledge workspace built on local objects and any-sync.",
-        "ru": "Шифрованное пространство знаний на локальных объектах и any-sync."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "P2P / sync nodes",
-        "ru": "P2P / узлы синхронизации"
-      },
-      "license": "ASAL-1.0",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/anyproto/anytype-ts",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-17T09:01:22+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "appflowy",
-      "name": "AppFlowy",
-      "category": "applications",
-      "url": "https://github.com/AppFlowy-IO/AppFlowy",
-      "repo": "AppFlowy-IO/AppFlowy",
-      "description": {
-        "en": "Offline-capable desktop workspace with a Yrs-based collaborative data layer.",
-        "ru": "Рабочее пространство с офлайн-режимом и слоем совместных данных на Yrs."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "AppFlowy Cloud / self-hosted",
-        "ru": "AppFlowy Cloud / свой сервер"
-      },
-      "license": "AGPL-3.0",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/AppFlowy-IO/AppFlowy-Collab",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-11T08:25:22+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "excalidraw",
-      "name": "Excalidraw",
-      "category": "applications",
-      "url": "https://github.com/excalidraw/excalidraw",
-      "repo": "excalidraw/excalidraw",
-      "description": {
-        "en": "Sketching whiteboard with browser autosave and an offline PWA.",
-        "ru": "Доска для набросков с автосохранением в браузере и офлайн-PWA."
-      },
-      "crdt": "unknown",
-      "sync": {
-        "en": "Optional live collaboration",
-        "ru": "Опциональная совместная работа"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/excalidraw/excalidraw",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-20T12:13:42+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "fieldpulse",
-      "name": "FieldPulse",
-      "category": "applications",
-      "url": "https://github.com/Onmaynec/FieldPulse",
-      "repo": "Onmaynec/FieldPulse",
-      "description": {
-        "en": "Field-service PWA for recording work, checklists and photos offline after assignments are loaded.",
-        "ru": "PWA для выездных работ: после загрузки заданий можно без сети заполнять чек-листы и прикладывать фото."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "IndexedDB queue; server sync with version conflict detection",
-        "ru": "Очередь IndexedDB; серверная синхронизация с выявлением конфликтов версий"
-      },
-      "license": "MIT",
-      "stage": "beta",
-      "status": "beta",
-      "source": "https://github.com/Onmaynec/FieldPulse/blob/main/README.md",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-11-28T22:35:08+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "joplin",
-      "name": "Joplin (clients)",
-      "category": "applications",
-      "url": "https://github.com/laurent22/joplin",
-      "repo": "laurent22/joplin",
-      "description": {
-        "en": "Offline-first notes and tasks; supports several sync targets and E2EE.",
-        "ru": "Офлайн-заметки и задачи, несколько способов синхронизации и E2EE."
-      },
-      "crdt": "unknown",
-      "sync": {
-        "en": "Optional server / cloud storage",
-        "ru": "Сервер / облачное хранилище"
-      },
-      "license": "AGPL-3.0-or-later",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/laurent22/joplin",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-21T08:32:45+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "kiwix-reader",
-      "name": "Kiwix Reader (Desktop)",
-      "category": "applications",
-      "url": "https://github.com/kiwix/kiwix-desktop",
-      "repo": "kiwix/kiwix-desktop",
-      "description": {
-        "en": "Offline reader for Windows and Linux that opens downloaded ZIM snapshots of Wikipedia and other web resources.",
-        "ru": "Офлайн-читалка для Windows и Linux: открывает заранее скачанные ZIM-снимки Википедии и других веб-ресурсов."
-      },
-      "crdt": "n/a",
-      "sync": {
-        "en": "Download or copy ZIM snapshots; no live sync",
-        "ru": "Загрузка или копирование ZIM-снимков; без непрерывной синхронизации"
-      },
-      "license": "GPL-3.0 (desktop client); content licenses vary",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/kiwix/kiwix-desktop#readme",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-21T09:15:26+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "logseq",
-      "name": "Logseq (DB version)",
-      "category": "applications",
-      "url": "https://github.com/logseq/logseq",
-      "repo": "logseq/logseq",
-      "description": {
-        "en": "Outliner and knowledge graph; database version and new RTC sync are experimental.",
-        "ru": "Аутлайнер и граф знаний; версия с БД и новый RTC экспериментальны."
-      },
-      "crdt": "unknown",
-      "sync": {
-        "en": "RTC (alpha)",
-        "ru": "RTC (alpha)"
-      },
-      "license": "AGPL-3.0",
-      "stage": "beta",
-      "status": "beta",
-      "source": "https://github.com/logseq/logseq",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-21T10:05:30+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "obsidian",
-      "name": "Obsidian",
-      "category": "applications",
-      "url": "https://github.com/obsidianmd/obsidian-releases",
-      "repo": "obsidianmd/obsidian-releases",
-      "description": {
-        "en": "Local Markdown vaults, with optional built-in or external file sync.",
-        "ru": "Локальные хранилища Markdown с опциональной встроенной или внешней синхронизацией."
-      },
-      "crdt": "unknown",
-      "sync": {
-        "en": "Optional Sync / file sync",
-        "ru": "Опциональная Sync / файлы"
-      },
-      "license": "Proprietary",
-      "stage": "active",
-      "status": "active",
-      "source": "https://obsidian.md/help/Files%2Band%2Bfolders/How%2BObsidian%2Bstores%2Bdata",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-21T09:24:42+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "organic-maps",
-      "name": "Organic Maps",
-      "category": "applications",
-      "url": "https://github.com/organicmaps/organicmaps",
-      "repo": "organicmaps/organicmaps",
-      "description": {
-        "en": "Offline maps for Android and iOS: download regions in advance for search, routing, GPS navigation and track recording without a connection.",
-        "ru": "Карты для Android и iOS: после загрузки региона поиск, маршруты, GPS-навигация и запись треков работают без сети."
-      },
-      "crdt": "n/a",
-      "sync": {
-        "en": "Map downloads and updates; optional iCloud backup and sync on iOS",
-        "ru": "Загрузка и обновление карт; опциональные копирование и синхронизация через iCloud на iOS"
-      },
-      "license": "Apache-2.0 (code); separate map data terms",
-      "stage": "active",
-      "status": "active",
-      "source": "https://organicmaps.app/",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-20T22:27:01+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "orkas",
-      "name": "Orkas",
-      "category": "applications",
-      "url": "https://github.com/Orkas-AI/Orkas",
-      "repo": "Orkas-AI/Orkas",
-      "description": {
-        "en": "Desktop workspace for coordinating AI agents, with project files, history and outputs stored locally by default.",
-        "ru": "Рабочая среда для координации ИИ-агентов. Файлы проектов, история и результаты по умолчанию хранятся на устройстве."
-      },
-      "crdt": "unknown",
-      "sync": {
-        "en": "Optional cloud sync",
-        "ru": "Опциональная облачная синхронизация"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://orkas.ai/security/",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-20T22:41:02+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "planispan",
-      "name": "Planispan",
-      "category": "applications",
-      "url": "https://github.com/planispan/planispan",
-      "repo": "planispan/planispan",
-      "description": {
-        "en": "Measure PDF plans and export quantity takeoffs offline. Projects are saved locally in the browser or desktop app.",
-        "ru": "Обмер чертежей в PDF и экспорт ведомостей объёмов работ без подключения к сети. Проекты хранятся локально в браузере или настольном приложении."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "No server sync. Transfer project files manually.",
-        "ru": "Без синхронизации с сервером. Файлы проектов переносятся вручную."
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/planispan/planispan#readme",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-21T06:07:52+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "siyuan",
-      "name": "SiYuan",
-      "category": "applications",
-      "url": "https://github.com/siyuan-note/siyuan",
-      "repo": "siyuan-note/siyuan",
-      "description": {
-        "en": "Local personal knowledge base with block references and snapshots.",
-        "ru": "Локальная база знаний с блочными ссылками и снимками данных."
-      },
-      "crdt": "unknown",
-      "sync": {
-        "en": "Optional cloud sync",
-        "ru": "Опциональная облачная синхронизация"
-      },
-      "license": "AGPL-3.0",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/siyuan-note/siyuan",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-21T09:39:12+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "trilium",
-      "name": "Trilium Notes",
-      "category": "applications",
-      "url": "https://github.com/TriliumNext/Trilium",
-      "repo": "TriliumNext/Trilium",
-      "description": {
-        "en": "Hierarchical notes and personal knowledge graphs; desktop and self-hosted sync.",
-        "ru": "Иерархические заметки и граф знаний; настольный клиент и свой сервер синхронизации."
-      },
-      "crdt": "unknown",
-      "sync": {
-        "en": "Self-hosted sync server",
-        "ru": "Свой сервер синхронизации"
-      },
-      "license": "AGPL-3.0",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/TriliumNext/Trilium",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-21T09:35:56+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
       "id": "automerge",
       "name": "Automerge",
       "category": "crdt-libraries",
@@ -548,6 +173,31 @@
       "link_state": "ok"
     },
     {
+      "id": "pulsify",
+      "name": "Pulsify",
+      "category": "crdt-libraries",
+      "url": "https://github.com/Gin-Quin/pulsify",
+      "repo": "Gin-Quin/pulsify",
+      "description": {
+        "en": "Typed TypeScript CRDT documents with schema validation, LWW fields, RGA sequences, versioned binary sync and local persistence connectors.",
+        "ru": "Типизированные CRDT-документы для TypeScript с проверкой схем, LWW-полями, RGA-последовательностями, версионируемым бинарным протоколом синхронизации и коннекторами локального хранения."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Local connectors + WebSocket; self-hosted PostgreSQL / SQLite or Pulsify Cloud",
+        "ru": "Локальные коннекторы + WebSocket; собственные PostgreSQL / SQLite или Pulsify Cloud"
+      },
+      "license": "Apache-2.0 (except cloud-server and cloud-service: FSL-1.1-ALv2; Apache-2.0 after 2 years)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/Gin-Quin/pulsify/blob/main/README.md",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-16T17:52:21+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
       "id": "rust-crdt",
       "name": "Rust CRDT",
       "category": "crdt-libraries",
@@ -623,227 +273,202 @@
       "link_state": "ok"
     },
     {
-      "id": "any-sync-tools",
-      "name": "Any-Sync Tools",
-      "category": "developer-tools",
-      "url": "https://github.com/anyproto/any-sync-tools",
-      "repo": "anyproto/any-sync-tools",
+      "id": "couchdb",
+      "name": "Apache CouchDB",
+      "category": "sync-engines",
+      "url": "https://github.com/apache/couchdb",
+      "repo": "apache/couchdb",
       "description": {
-        "en": "Network configuration, connectivity diagnostics and space ACL inspection.",
-        "ru": "Настройка сети, диагностика соединений и просмотр ACL пространства."
+        "en": "JSON document database with multi-primary replication.",
+        "ru": "Документная JSON-БД с репликацией между независимыми узлами."
       },
-      "crdt": "n/a",
+      "crdt": "no",
       "sync": {
-        "en": "Any-Sync diagnostics",
-        "ru": "Диагностика Any-Sync"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/anyproto/any-sync-tools",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-10-23T11:59:55+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "db-browser-sqlite",
-      "name": "DB Browser for SQLite",
-      "category": "developer-tools",
-      "url": "https://github.com/sqlitebrowser/sqlitebrowser",
-      "repo": "sqlitebrowser/sqlitebrowser",
-      "description": {
-        "en": "Desktop GUI for inspecting and editing SQLite files.",
-        "ru": "Настольный интерфейс для просмотра и редактирования файлов SQLite."
-      },
-      "crdt": "n/a",
-      "sync": {
-        "en": "Local inspection",
-        "ru": "Локальный просмотр"
-      },
-      "license": "MPL-2.0 OR GPL-3.0-or-later",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/sqlitebrowser/sqlitebrowser",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-21T10:02:51+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "loro-inspector",
-      "name": "Loro Inspector",
-      "category": "developer-tools",
-      "url": "https://github.com/loro-dev/loro-inspector",
-      "repo": "loro-dev/loro-inspector",
-      "description": {
-        "en": "Explore Loro snapshots, document history and the change DAG.",
-        "ru": "Просмотр снимков Loro, истории документа и графа изменений."
-      },
-      "crdt": "n/a",
-      "sync": {
-        "en": "Document inspection",
-        "ru": "Просмотр документа"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "stale",
-      "source": "https://github.com/loro-dev/loro-inspector",
-      "github": {
-        "archived": false,
-        "pushed_at": "2025-06-21T14:48:18+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "opfs-explorer",
-      "name": "OPFS Explorer",
-      "category": "developer-tools",
-      "url": "https://github.com/hasanbayatme/opfs-explorer",
-      "repo": "hasanbayatme/opfs-explorer",
-      "description": {
-        "en": "Browser DevTools panel for browsing, exporting and editing OPFS files.",
-        "ru": "Панель DevTools для просмотра, экспорта и редактирования файлов OPFS."
-      },
-      "crdt": "n/a",
-      "sync": {
-        "en": "Local inspection",
-        "ru": "Локальный просмотр"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/hasanbayatme/opfs-explorer",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-09-01T15:02:45+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "sqlite-index-rehearsal",
-      "name": "SQLite Index Rehearsal",
-      "category": "developer-tools",
-      "url": "https://github.com/Onmaynec/Sqlite-index-rehearsal",
-      "repo": "Onmaynec/Sqlite-index-rehearsal",
-      "description": {
-        "en": "Benchmarks candidate SQLite indexes on local copies without modifying the original database.",
-        "ru": "Сравнивает варианты индексов SQLite на локальных копиях, не меняя исходную базу."
-      },
-      "crdt": "n/a",
-      "sync": {
-        "en": "No sync; local analysis",
-        "ru": "Без синхронизации; локальный анализ"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/Onmaynec/Sqlite-index-rehearsal/blob/main/README.md",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-07T07:07:35+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "sqlite-viewer",
-      "name": "SQLite Viewer",
-      "category": "developer-tools",
-      "url": "https://github.com/inloop/sqlite-viewer",
-      "repo": "inloop/sqlite-viewer",
-      "description": {
-        "en": "Browser-based viewer for SQLite database files.",
-        "ru": "Просмотр файлов SQLite в браузере."
-      },
-      "crdt": "n/a",
-      "sync": {
-        "en": "Local inspection",
-        "ru": "Локальный просмотр"
-      },
-      "license": "Apache-2.0",
-      "stage": "active",
-      "status": "stale",
-      "source": "https://github.com/inloop/sqlite-viewer",
-      "github": {
-        "archived": false,
-        "pushed_at": "2024-07-22T08:57:47+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "sqlite-utils",
-      "name": "sqlite-utils",
-      "category": "developer-tools",
-      "url": "https://github.com/simonw/sqlite-utils",
-      "repo": "simonw/sqlite-utils",
-      "description": {
-        "en": "CLI and Python library for inspecting, importing and transforming SQLite data.",
-        "ru": "CLI и Python-библиотека для просмотра, импорта и преобразования данных SQLite."
-      },
-      "crdt": "n/a",
-      "sync": {
-        "en": "Local inspection",
-        "ru": "Локальный просмотр"
+        "en": "HTTP replication",
+        "ru": "HTTP-репликация"
       },
       "license": "Apache-2.0",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/simonw/sqlite-utils",
+      "source": "https://github.com/apache/couchdb",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T22:41:58+00:00"
+        "pushed_at": "2026-12-19T21:49:49+00:00"
       },
       "link_state": "ok"
     },
     {
-      "id": "y-sweet-debugger",
-      "name": "Y-Sweet debugger",
-      "category": "developer-tools",
-      "url": "https://github.com/jamsocket/y-sweet/tree/main/debugger",
-      "repo": "jamsocket/y-sweet",
+      "id": "sync-gateway",
+      "name": "Couchbase Sync Gateway",
+      "category": "sync-engines",
+      "url": "https://github.com/couchbase/sync_gateway",
+      "repo": "couchbase/sync_gateway",
       "description": {
-        "en": "Inspect Yjs document contents and presence from the Y-Sweet project.",
-        "ru": "Просмотр содержимого Yjs-документов и состояния присутствия в Y-Sweet."
+        "en": "Synchronization and access control for Couchbase Lite clients.",
+        "ru": "Синхронизация и управление доступом для клиентов Couchbase Lite."
       },
-      "crdt": "n/a",
+      "crdt": "no",
       "sync": {
-        "en": "Y-Sweet diagnostics",
-        "ru": "Диагностика Y-Sweet"
+        "en": "Client/server",
+        "ru": "Клиент/сервер"
       },
-      "license": "MIT",
+      "license": "Mixed incl. BUSL-1.1",
       "stage": "active",
-      "status": "stale",
-      "source": "https://github.com/jamsocket/y-sweet/tree/main/debugger",
+      "status": "active",
+      "source": "https://github.com/couchbase/sync_gateway/blob/main/LICENSE",
       "github": {
         "archived": false,
-        "pushed_at": "2025-12-04T19:28:33+00:00"
+        "pushed_at": "2026-12-18T17:09:19+00:00"
       },
       "link_state": "ok"
     },
     {
-      "id": "yjs-inspector",
-      "name": "Yjs Inspector",
-      "category": "developer-tools",
-      "url": "https://github.com/yjs/yjs-inspector",
-      "repo": "yjs/yjs-inspector",
+      "id": "cr-sqlite",
+      "name": "cr-sqlite",
+      "category": "sync-engines",
+      "url": "https://github.com/vlcn-io/cr-sqlite",
+      "repo": "vlcn-io/cr-sqlite",
       "description": {
-        "en": "Load a document, examine Yjs internals and export a snapshot.",
-        "ru": "Загрузка документа, изучение внутреннего состояния Yjs и экспорт снимка."
+        "en": "Extends SQLite with convergent multi-writer tables.",
+        "ru": "Расширяет SQLite реплицируемыми таблицами для нескольких авторов."
       },
-      "crdt": "n/a",
+      "crdt": "yes",
       "sync": {
-        "en": "Document inspection",
-        "ru": "Просмотр документа"
+        "en": "Transport separate",
+        "ru": "Транспорт отдельно"
       },
       "license": "MIT",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/yjs/yjs-inspector",
+      "source": "https://github.com/vlcn-io/cr-sqlite",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-01T03:13:59+00:00"
+        "pushed_at": "2026-08-10T10:55:49+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "electric",
+      "name": "Electric",
+      "category": "sync-engines",
+      "url": "https://github.com/neondatabase/electric",
+      "repo": "neondatabase/electric",
+      "description": {
+        "en": "Streams subsets of Postgres data into clients; read-path only.",
+        "ru": "Передаёт подмножества данных Postgres клиентам; только чтение."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Server → client (HTTP)",
+        "ru": "Сервер → клиент (HTTP)"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://electric.ax/docs/sync/",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-16T20:30:08+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "powersync",
+      "name": "PowerSync",
+      "category": "sync-engines",
+      "url": "https://github.com/powersync-ja/powersync-service",
+      "repo": "powersync-ja/powersync-service",
+      "description": {
+        "en": "Backend-to-SQLite sync with a client upload queue.",
+        "ru": "Синхронизация серверной БД с SQLite и клиентская очередь записи."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Server + client uploads",
+        "ru": "Сервер + очередь записи"
+      },
+      "license": "Apache-2.0 (service)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/powersync-ja/powersync-service",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-21T00:35:34+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "rxdb",
+      "name": "RxDB",
+      "category": "sync-engines",
+      "url": "https://github.com/pubkey/rxdb",
+      "repo": "pubkey/rxdb",
+      "description": {
+        "en": "Reactive client database with adaptable push/pull replication.",
+        "ru": "Реактивная клиентская БД с настраиваемой push/pull-репликацией."
+      },
+      "crdt": "optional",
+      "sync": {
+        "en": "Custom backend / plugins",
+        "ru": "Свой сервер / плагины"
+      },
+      "license": "Apache-2.0 (core)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://rxdb.info/replication.html",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-21T08:15:27+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "triplit",
+      "name": "Triplit",
+      "category": "sync-engines",
+      "url": "https://github.com/aspen-cloud/triplit",
+      "repo": "aspen-cloud/triplit",
+      "description": {
+        "en": "Full-stack database with subscriptions and field-level merging.",
+        "ru": "Общая база для сервера и клиента с подписками и слиянием полей."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "WebSocket client/server",
+        "ru": "WebSocket, клиент/сервер"
+      },
+      "license": "AGPL-3.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/aspen-cloud/triplit",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-01-19T12:33:40+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "zero",
+      "name": "Zero",
+      "category": "sync-engines",
+      "url": "https://github.com/rocicorp/mono",
+      "repo": "rocicorp/mono",
+      "description": {
+        "en": "Reactive queries and server reconciliation; offline reads only after disconnect.",
+        "ru": "Реактивные запросы и серверное согласование; после отключения только чтение."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Server reconciliation",
+        "ru": "Серверное согласование"
+      },
+      "license": "Apache-2.0 (repo)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://zero.rocicorp.dev/docs/connection",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-19T04:38:57+00:00"
       },
       "link_state": "ok"
     },
@@ -1568,31 +1193,6 @@
       "link_state": "ok"
     },
     {
-      "id": "edgeatlas",
-      "name": "EdgeAtlas",
-      "category": "resources",
-      "url": "https://github.com/Onmaynec/Edge-Atlas",
-      "repo": "Onmaynec/Edge-Atlas",
-      "description": {
-        "en": "Reference corpus of engineering edge cases, with a downloadable searchable catalogue that runs without a server or internet access.",
-        "ru": "Корпус пограничных случаев для разработчиков. Скачиваемый каталог с поиском работает без сервера и интернета."
-      },
-      "crdt": "n/a",
-      "sync": {
-        "en": "Downloadable snapshots; no sync",
-        "ru": "Скачиваемые снимки; без синхронизации"
-      },
-      "license": "CC0-1.0 (corpus); MIT (code/docs)",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/Onmaynec/Edge-Atlas/blob/main/docs/ru/CATALOG.md",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-04T00:08:50+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
       "id": "absurd-sql",
       "name": "absurd-sql",
       "category": "storage-persistence",
@@ -1893,202 +1493,302 @@
       "link_state": "ok"
     },
     {
-      "id": "couchdb",
-      "name": "Apache CouchDB",
-      "category": "sync-engines",
-      "url": "https://github.com/apache/couchdb",
-      "repo": "apache/couchdb",
+      "id": "actual-budget",
+      "name": "Actual Budget",
+      "category": "applications",
+      "url": "https://github.com/actualbudget/actual",
+      "repo": "actualbudget/actual",
       "description": {
-        "en": "JSON document database with multi-primary replication.",
-        "ru": "Документная JSON-БД с репликацией между независимыми узлами."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "HTTP replication",
-        "ru": "HTTP-репликация"
-      },
-      "license": "Apache-2.0",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/apache/couchdb",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-19T21:49:49+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "sync-gateway",
-      "name": "Couchbase Sync Gateway",
-      "category": "sync-engines",
-      "url": "https://github.com/couchbase/sync_gateway",
-      "repo": "couchbase/sync_gateway",
-      "description": {
-        "en": "Synchronization and access control for Couchbase Lite clients.",
-        "ru": "Синхронизация и управление доступом для клиентов Couchbase Lite."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Client/server",
-        "ru": "Клиент/сервер"
-      },
-      "license": "Mixed incl. BUSL-1.1",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/couchbase/sync_gateway/blob/main/LICENSE",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-18T17:09:19+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "cr-sqlite",
-      "name": "cr-sqlite",
-      "category": "sync-engines",
-      "url": "https://github.com/vlcn-io/cr-sqlite",
-      "repo": "vlcn-io/cr-sqlite",
-      "description": {
-        "en": "Extends SQLite with convergent multi-writer tables.",
-        "ru": "Расширяет SQLite реплицируемыми таблицами для нескольких авторов."
+        "en": "Personal budgeting with a local copy of the budget and optional server sync.",
+        "ru": "Личный бюджет с локальной копией данных и синхронизацией через сервер."
       },
       "crdt": "yes",
       "sync": {
-        "en": "Transport separate",
-        "ru": "Транспорт отдельно"
+        "en": "Self-hosted server; optional E2EE",
+        "ru": "Свой сервер; опциональное E2EE"
       },
       "license": "MIT",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/vlcn-io/cr-sqlite",
+      "source": "https://actualbudget.org/docs/contributing/project-details/",
       "github": {
         "archived": false,
-        "pushed_at": "2026-08-10T10:55:49+00:00"
+        "pushed_at": "2026-12-21T08:57:30+00:00"
       },
       "link_state": "ok"
     },
     {
-      "id": "electric",
-      "name": "Electric",
-      "category": "sync-engines",
-      "url": "https://github.com/neondatabase/electric",
-      "repo": "neondatabase/electric",
+      "id": "affine",
+      "name": "AFFiNE",
+      "category": "applications",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "repo": "toeverything/AFFiNE",
       "description": {
-        "en": "Streams subsets of Postgres data into clients; read-path only.",
-        "ru": "Передаёт подмножества данных Postgres клиентам; только чтение."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Server → client (HTTP)",
-        "ru": "Сервер → клиент (HTTP)"
-      },
-      "license": "Apache-2.0",
-      "stage": "active",
-      "status": "active",
-      "source": "https://electric.ax/docs/sync/",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-16T20:30:08+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "powersync",
-      "name": "PowerSync",
-      "category": "sync-engines",
-      "url": "https://github.com/powersync-ja/powersync-service",
-      "repo": "powersync-ja/powersync-service",
-      "description": {
-        "en": "Backend-to-SQLite sync with a client upload queue.",
-        "ru": "Синхронизация серверной БД с SQLite и клиентская очередь записи."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Server + client uploads",
-        "ru": "Сервер + очередь записи"
-      },
-      "license": "Apache-2.0 (service)",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/powersync-ja/powersync-service",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-21T00:35:34+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "rxdb",
-      "name": "RxDB",
-      "category": "sync-engines",
-      "url": "https://github.com/pubkey/rxdb",
-      "repo": "pubkey/rxdb",
-      "description": {
-        "en": "Reactive client database with adaptable push/pull replication.",
-        "ru": "Реактивная клиентская БД с настраиваемой push/pull-репликацией."
-      },
-      "crdt": "optional",
-      "sync": {
-        "en": "Custom backend / plugins",
-        "ru": "Свой сервер / плагины"
-      },
-      "license": "Apache-2.0 (core)",
-      "stage": "active",
-      "status": "active",
-      "source": "https://rxdb.info/replication.html",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-21T08:15:27+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "triplit",
-      "name": "Triplit",
-      "category": "sync-engines",
-      "url": "https://github.com/aspen-cloud/triplit",
-      "repo": "aspen-cloud/triplit",
-      "description": {
-        "en": "Full-stack database with subscriptions and field-level merging.",
-        "ru": "Общая база для сервера и клиента с подписками и слиянием полей."
+        "en": "Offline-capable workspace for documents, databases and whiteboards.",
+        "ru": "Рабочее пространство для документов, баз и досок с офлайн-режимом."
       },
       "crdt": "yes",
       "sync": {
-        "en": "WebSocket client/server",
-        "ru": "WebSocket, клиент/сервер"
+        "en": "Optional cloud / self-hosted",
+        "ru": "Облако / свой сервер"
+      },
+      "license": "MIT + AFFiNE EE License",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/toeverything/AFFiNE",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-21T10:02:15+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "anytype",
+      "name": "Anytype (desktop)",
+      "category": "applications",
+      "url": "https://github.com/anyproto/anytype-ts",
+      "repo": "anyproto/anytype-ts",
+      "description": {
+        "en": "Encrypted knowledge workspace built on local objects and any-sync.",
+        "ru": "Шифрованное пространство знаний на локальных объектах и any-sync."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "P2P / sync nodes",
+        "ru": "P2P / узлы синхронизации"
+      },
+      "license": "ASAL-1.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/anyproto/anytype-ts",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-17T09:01:22+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "appflowy",
+      "name": "AppFlowy",
+      "category": "applications",
+      "url": "https://github.com/AppFlowy-IO/AppFlowy",
+      "repo": "AppFlowy-IO/AppFlowy",
+      "description": {
+        "en": "Offline-capable desktop workspace with a Yrs-based collaborative data layer.",
+        "ru": "Рабочее пространство с офлайн-режимом и слоем совместных данных на Yrs."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "AppFlowy Cloud / self-hosted",
+        "ru": "AppFlowy Cloud / свой сервер"
       },
       "license": "AGPL-3.0",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/aspen-cloud/triplit",
+      "source": "https://github.com/AppFlowy-IO/AppFlowy-Collab",
       "github": {
         "archived": false,
-        "pushed_at": "2026-01-19T12:33:40+00:00"
+        "pushed_at": "2026-12-11T08:25:22+00:00"
       },
       "link_state": "ok"
     },
     {
-      "id": "zero",
-      "name": "Zero",
-      "category": "sync-engines",
-      "url": "https://github.com/rocicorp/mono",
-      "repo": "rocicorp/mono",
+      "id": "excalidraw",
+      "name": "Excalidraw",
+      "category": "applications",
+      "url": "https://github.com/excalidraw/excalidraw",
+      "repo": "excalidraw/excalidraw",
       "description": {
-        "en": "Reactive queries and server reconciliation; offline reads only after disconnect.",
-        "ru": "Реактивные запросы и серверное согласование; после отключения только чтение."
+        "en": "Sketching whiteboard with browser autosave and an offline PWA.",
+        "ru": "Доска для набросков с автосохранением в браузере и офлайн-PWA."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "Optional live collaboration",
+        "ru": "Опциональная совместная работа"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/excalidraw/excalidraw",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-20T12:13:42+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "fieldpulse",
+      "name": "FieldPulse",
+      "category": "applications",
+      "url": "https://github.com/Onmaynec/FieldPulse",
+      "repo": "Onmaynec/FieldPulse",
+      "description": {
+        "en": "Field-service PWA for recording work, checklists and photos offline after assignments are loaded.",
+        "ru": "PWA для выездных работ: после загрузки заданий можно без сети заполнять чек-листы и прикладывать фото."
       },
       "crdt": "no",
       "sync": {
-        "en": "Server reconciliation",
-        "ru": "Серверное согласование"
+        "en": "IndexedDB queue; server sync with version conflict detection",
+        "ru": "Очередь IndexedDB; серверная синхронизация с выявлением конфликтов версий"
       },
-      "license": "Apache-2.0 (repo)",
-      "stage": "active",
-      "status": "active",
-      "source": "https://zero.rocicorp.dev/docs/connection",
+      "license": "MIT",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://github.com/Onmaynec/FieldPulse/blob/main/README.md",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-19T04:38:57+00:00"
+        "pushed_at": "2026-11-28T22:35:08+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "joplin",
+      "name": "Joplin (clients)",
+      "category": "applications",
+      "url": "https://github.com/laurent22/joplin",
+      "repo": "laurent22/joplin",
+      "description": {
+        "en": "Offline-first notes and tasks; supports several sync targets and E2EE.",
+        "ru": "Офлайн-заметки и задачи, несколько способов синхронизации и E2EE."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "Optional server / cloud storage",
+        "ru": "Сервер / облачное хранилище"
+      },
+      "license": "AGPL-3.0-or-later",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/laurent22/joplin",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-21T08:32:45+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "kiwix-reader",
+      "name": "Kiwix Reader (Desktop)",
+      "category": "applications",
+      "url": "https://github.com/kiwix/kiwix-desktop",
+      "repo": "kiwix/kiwix-desktop",
+      "description": {
+        "en": "Offline reader for Windows and Linux that opens downloaded ZIM snapshots of Wikipedia and other web resources.",
+        "ru": "Офлайн-читалка для Windows и Linux: открывает заранее скачанные ZIM-снимки Википедии и других веб-ресурсов."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Download or copy ZIM snapshots; no live sync",
+        "ru": "Загрузка или копирование ZIM-снимков; без непрерывной синхронизации"
+      },
+      "license": "GPL-3.0 (desktop client); content licenses vary",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/kiwix/kiwix-desktop#readme",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-21T09:15:26+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "logseq",
+      "name": "Logseq (DB version)",
+      "category": "applications",
+      "url": "https://github.com/logseq/logseq",
+      "repo": "logseq/logseq",
+      "description": {
+        "en": "Outliner and knowledge graph; database version and new RTC sync are experimental.",
+        "ru": "Аутлайнер и граф знаний; версия с БД и новый RTC экспериментальны."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "RTC (alpha)",
+        "ru": "RTC (alpha)"
+      },
+      "license": "AGPL-3.0",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://github.com/logseq/logseq",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-21T10:05:30+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "category": "applications",
+      "url": "https://github.com/obsidianmd/obsidian-releases",
+      "repo": "obsidianmd/obsidian-releases",
+      "description": {
+        "en": "Local Markdown vaults, with optional built-in or external file sync.",
+        "ru": "Локальные хранилища Markdown с опциональной встроенной или внешней синхронизацией."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "Optional Sync / file sync",
+        "ru": "Опциональная Sync / файлы"
+      },
+      "license": "Proprietary",
+      "stage": "active",
+      "status": "active",
+      "source": "https://obsidian.md/help/Files%2Band%2Bfolders/How%2BObsidian%2Bstores%2Bdata",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-21T09:24:42+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "organic-maps",
+      "name": "Organic Maps",
+      "category": "applications",
+      "url": "https://github.com/organicmaps/organicmaps",
+      "repo": "organicmaps/organicmaps",
+      "description": {
+        "en": "Offline maps for Android and iOS: download regions in advance for search, routing, GPS navigation and track recording without a connection.",
+        "ru": "Карты для Android и iOS: после загрузки региона поиск, маршруты, GPS-навигация и запись треков работают без сети."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Map downloads and updates; optional iCloud backup and sync on iOS",
+        "ru": "Загрузка и обновление карт; опциональные копирование и синхронизация через iCloud на iOS"
+      },
+      "license": "Apache-2.0 (code); separate map data terms",
+      "stage": "active",
+      "status": "active",
+      "source": "https://organicmaps.app/",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-20T22:27:01+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "orkas",
+      "name": "Orkas",
+      "category": "applications",
+      "url": "https://github.com/Orkas-AI/Orkas",
+      "repo": "Orkas-AI/Orkas",
+      "description": {
+        "en": "Desktop workspace for coordinating AI agents, with project files, history and outputs stored locally by default.",
+        "ru": "Рабочая среда для координации ИИ-агентов. Файлы проектов, история и результаты по умолчанию хранятся на устройстве."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "Optional cloud sync",
+        "ru": "Опциональная облачная синхронизация"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://orkas.ai/security/",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-20T22:41:02+00:00"
       },
       "link_state": "ok"
     },
@@ -2113,6 +1813,31 @@
       "link_state": "ok"
     },
     {
+      "id": "planispan",
+      "name": "Planispan",
+      "category": "applications",
+      "url": "https://github.com/planispan/planispan",
+      "repo": "planispan/planispan",
+      "description": {
+        "en": "Measure PDF plans and export quantity takeoffs offline. Projects are saved locally in the browser or desktop app.",
+        "ru": "Обмер чертежей в PDF и экспорт ведомостей объёмов работ без подключения к сети. Проекты хранятся локально в браузере или настольном приложении."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "No server sync. Transfer project files manually.",
+        "ru": "Без синхронизации с сервером. Файлы проектов переносятся вручную."
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/planispan/planispan#readme",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-21T06:07:52+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
       "id": "sessionsnap",
       "name": "SessionSnap",
       "category": "applications",
@@ -2133,27 +1858,322 @@
       "link_state": "ok"
     },
     {
-      "id": "pulsify",
-      "name": "Pulsify",
-      "category": "crdt-libraries",
-      "url": "https://github.com/Gin-Quin/pulsify",
-      "repo": "Gin-Quin/pulsify",
+      "id": "siyuan",
+      "name": "SiYuan",
+      "category": "applications",
+      "url": "https://github.com/siyuan-note/siyuan",
+      "repo": "siyuan-note/siyuan",
       "description": {
-        "en": "Typed TypeScript CRDT documents with schema validation, LWW fields, RGA sequences, versioned binary sync and local persistence connectors.",
-        "ru": "Типизированные CRDT-документы для TypeScript с проверкой схем, LWW-полями, RGA-последовательностями, версионируемым бинарным протоколом синхронизации и коннекторами локального хранения."
+        "en": "Local personal knowledge base with block references and snapshots.",
+        "ru": "Локальная база знаний с блочными ссылками и снимками данных."
       },
-      "crdt": "yes",
+      "crdt": "unknown",
       "sync": {
-        "en": "Local connectors + WebSocket; self-hosted PostgreSQL / SQLite or Pulsify Cloud",
-        "ru": "Локальные коннекторы + WebSocket; собственные PostgreSQL / SQLite или Pulsify Cloud"
+        "en": "Optional cloud sync",
+        "ru": "Опциональная облачная синхронизация"
       },
-      "license": "Apache-2.0 (except cloud-server and cloud-service: FSL-1.1-ALv2; Apache-2.0 after 2 years)",
+      "license": "AGPL-3.0",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/Gin-Quin/pulsify/blob/main/README.md",
+      "source": "https://github.com/siyuan-note/siyuan",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-16T17:52:21+00:00"
+        "pushed_at": "2026-12-21T09:39:12+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "trilium",
+      "name": "Trilium Notes",
+      "category": "applications",
+      "url": "https://github.com/TriliumNext/Trilium",
+      "repo": "TriliumNext/Trilium",
+      "description": {
+        "en": "Hierarchical notes and personal knowledge graphs; desktop and self-hosted sync.",
+        "ru": "Иерархические заметки и граф знаний; настольный клиент и свой сервер синхронизации."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "Self-hosted sync server",
+        "ru": "Свой сервер синхронизации"
+      },
+      "license": "AGPL-3.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/TriliumNext/Trilium",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-21T09:35:56+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "any-sync-tools",
+      "name": "Any-Sync Tools",
+      "category": "developer-tools",
+      "url": "https://github.com/anyproto/any-sync-tools",
+      "repo": "anyproto/any-sync-tools",
+      "description": {
+        "en": "Network configuration, connectivity diagnostics and space ACL inspection.",
+        "ru": "Настройка сети, диагностика соединений и просмотр ACL пространства."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Any-Sync diagnostics",
+        "ru": "Диагностика Any-Sync"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/anyproto/any-sync-tools",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-10-23T11:59:55+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "db-browser-sqlite",
+      "name": "DB Browser for SQLite",
+      "category": "developer-tools",
+      "url": "https://github.com/sqlitebrowser/sqlitebrowser",
+      "repo": "sqlitebrowser/sqlitebrowser",
+      "description": {
+        "en": "Desktop GUI for inspecting and editing SQLite files.",
+        "ru": "Настольный интерфейс для просмотра и редактирования файлов SQLite."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Local inspection",
+        "ru": "Локальный просмотр"
+      },
+      "license": "MPL-2.0 OR GPL-3.0-or-later",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/sqlitebrowser/sqlitebrowser",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-21T10:02:51+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "loro-inspector",
+      "name": "Loro Inspector",
+      "category": "developer-tools",
+      "url": "https://github.com/loro-dev/loro-inspector",
+      "repo": "loro-dev/loro-inspector",
+      "description": {
+        "en": "Explore Loro snapshots, document history and the change DAG.",
+        "ru": "Просмотр снимков Loro, истории документа и графа изменений."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Document inspection",
+        "ru": "Просмотр документа"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "stale",
+      "source": "https://github.com/loro-dev/loro-inspector",
+      "github": {
+        "archived": false,
+        "pushed_at": "2025-06-21T14:48:18+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "opfs-explorer",
+      "name": "OPFS Explorer",
+      "category": "developer-tools",
+      "url": "https://github.com/hasanbayatme/opfs-explorer",
+      "repo": "hasanbayatme/opfs-explorer",
+      "description": {
+        "en": "Browser DevTools panel for browsing, exporting and editing OPFS files.",
+        "ru": "Панель DevTools для просмотра, экспорта и редактирования файлов OPFS."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Local inspection",
+        "ru": "Локальный просмотр"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/hasanbayatme/opfs-explorer",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-09-01T15:02:45+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "remynd",
+      "name": "ReMynd",
+      "category": "developer-tools",
+      "url": "https://remyndai.com/",
+      "description": {
+        "en": "Local-first screen and call memory for macOS and Windows 11. Stores recordings and searchable history on-device by default, with a local MCP server for Claude Code, Codex and other agents; optional cloud AI features process selected activity.",
+        "ru": "Local-first память экрана и звонков для macOS и Windows 11. По умолчанию хранит записи и поисковую историю на устройстве; предоставляет локальный MCP-сервер для Claude Code, Codex и других агентов. Отдельные AI-функции используют облачную обработку."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Local storage by default; optional cloud backup and cloud AI processing",
+        "ru": "Локальное хранение по умолчанию; опциональные облачные резервные копии и обработка AI"
+      },
+      "license": "Proprietary",
+      "stage": "active",
+      "status": "active",
+      "source": "https://remyndai.com/privacy-policy/",
+      "link_state": "ok"
+    },
+    {
+      "id": "sqlite-index-rehearsal",
+      "name": "SQLite Index Rehearsal",
+      "category": "developer-tools",
+      "url": "https://github.com/Onmaynec/Sqlite-index-rehearsal",
+      "repo": "Onmaynec/Sqlite-index-rehearsal",
+      "description": {
+        "en": "Benchmarks candidate SQLite indexes on local copies without modifying the original database.",
+        "ru": "Сравнивает варианты индексов SQLite на локальных копиях, не меняя исходную базу."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "No sync; local analysis",
+        "ru": "Без синхронизации; локальный анализ"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/Onmaynec/Sqlite-index-rehearsal/blob/main/README.md",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-07T07:07:35+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "sqlite-viewer",
+      "name": "SQLite Viewer",
+      "category": "developer-tools",
+      "url": "https://github.com/inloop/sqlite-viewer",
+      "repo": "inloop/sqlite-viewer",
+      "description": {
+        "en": "Browser-based viewer for SQLite database files.",
+        "ru": "Просмотр файлов SQLite в браузере."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Local inspection",
+        "ru": "Локальный просмотр"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "stale",
+      "source": "https://github.com/inloop/sqlite-viewer",
+      "github": {
+        "archived": false,
+        "pushed_at": "2024-07-22T08:57:47+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "sqlite-utils",
+      "name": "sqlite-utils",
+      "category": "developer-tools",
+      "url": "https://github.com/simonw/sqlite-utils",
+      "repo": "simonw/sqlite-utils",
+      "description": {
+        "en": "CLI and Python library for inspecting, importing and transforming SQLite data.",
+        "ru": "CLI и Python-библиотека для просмотра, импорта и преобразования данных SQLite."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Local inspection",
+        "ru": "Локальный просмотр"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/simonw/sqlite-utils",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-14T22:41:58+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "y-sweet-debugger",
+      "name": "Y-Sweet debugger",
+      "category": "developer-tools",
+      "url": "https://github.com/jamsocket/y-sweet/tree/main/debugger",
+      "repo": "jamsocket/y-sweet",
+      "description": {
+        "en": "Inspect Yjs document contents and presence from the Y-Sweet project.",
+        "ru": "Просмотр содержимого Yjs-документов и состояния присутствия в Y-Sweet."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Y-Sweet diagnostics",
+        "ru": "Диагностика Y-Sweet"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "stale",
+      "source": "https://github.com/jamsocket/y-sweet/tree/main/debugger",
+      "github": {
+        "archived": false,
+        "pushed_at": "2025-12-04T19:28:33+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "yjs-inspector",
+      "name": "Yjs Inspector",
+      "category": "developer-tools",
+      "url": "https://github.com/yjs/yjs-inspector",
+      "repo": "yjs/yjs-inspector",
+      "description": {
+        "en": "Load a document, examine Yjs internals and export a snapshot.",
+        "ru": "Загрузка документа, изучение внутреннего состояния Yjs и экспорт снимка."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Document inspection",
+        "ru": "Просмотр документа"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/yjs/yjs-inspector",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-01T03:13:59+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "edgeatlas",
+      "name": "EdgeAtlas",
+      "category": "resources",
+      "url": "https://github.com/Onmaynec/Edge-Atlas",
+      "repo": "Onmaynec/Edge-Atlas",
+      "description": {
+        "en": "Reference corpus of engineering edge cases, with a downloadable searchable catalogue that runs without a server or internet access.",
+        "ru": "Корпус пограничных случаев для разработчиков. Скачиваемый каталог с поиском работает без сервера и интернета."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Downloadable snapshots; no sync",
+        "ru": "Скачиваемые снимки; без синхронизации"
+      },
+      "license": "CC0-1.0 (corpus); MIT (code/docs)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/Onmaynec/Edge-Atlas/blob/main/docs/ru/CATALOG.md",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T00:08:50+00:00"
       },
       "link_state": "ok"
     }
