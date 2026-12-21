@@ -1,3 +1,4 @@
+@import './tokens.css';
 /* Local-first: no remote fonts, scripts or images. */
 :root{color-scheme:light;--bg:#f5f7f3;--panel:#fff;--text:#18241e;--muted:#53665c;--line:#d8e2da;--accent:#086748;--soft:#e4f3e9;--green:#086748;--amber:#855100;--shadow:0 8px 28px #17281b08}
 :root[data-theme=dark]{color-scheme:dark;--bg:#101613;--panel:#18211c;--text:#ecf4ee;--muted:#a7b9ad;--line:#303e35;--accent:#75e0ab;--soft:#213b2e;--green:#75e0ab;--amber:#f2c578;--shadow:0 8px 28px #0002}
