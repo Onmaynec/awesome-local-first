@@ -92,7 +92,8 @@ const safe = (url:string) => {try {const u=new URL(url);return ['http:','https:'
 import catalogue from '../../../data/entries.json';
 import {readFilters,filterParams,csvCatalogue} from '../lib/publish.mjs';
 const byId = (id:string) => document.getElementById(id)!;
-const search = byId('search') as HTMLInputElement;\nconst clearSearch = byId('clear-search') as HTMLButtonElement;
+const search = byId('search') as HTMLInputElement;
+const clearSearch = byId('clear-search') as HTMLButtonElement;
 const selects = ['category','status','crdt','license'].map(id=>byId(id) as HTMLSelectElement);
 const cards = [...document.querySelectorAll<HTMLElement>('[data-entry]')];
 const read=(k:string)=>{try{return localStorage.getItem('alf:'+k)}catch{return null}};
@@ -182,7 +183,8 @@ function renderActiveFilters(){
   clear.addEventListener('click',()=>{search.value='';selects.forEach(s=>s.value='');sort.value='name';filter()});
   host.append(clear);
 }
-\nfunction filter(){
+
+function filter(){
   const tokens=words();
   const ordered=[...cards].sort((a,b)=>{
     const name=(a.dataset.name||'').localeCompare(b.dataset.name||'',lang);
@@ -224,7 +226,8 @@ function language(){
   document.querySelectorAll<HTMLElement>('[data-en][data-ru]').forEach(el=>{el.textContent=el.dataset[lang]||''});
   byId('language').textContent=lang==='en'?'RU':'EN';
   byId('language').setAttribute('aria-label',lang==='en'?'Switch to Russian':'Переключить на английский');
-  search.placeholder=lang==='en'?'Name, description, technology…':'Название, описание, технология…';\n  clearSearch.setAttribute('aria-label',lang==='en'?'Clear search':'Очистить поиск');
+  search.placeholder=lang==='en'?'Name, description, technology…':'Название, описание, технология…';
+  clearSearch.setAttribute('aria-label',lang==='en'?'Clear search':'Очистить поиск');
   byId('theme').setAttribute('aria-label',lang==='en'?'Switch theme':'Переключить тему');
   syncSelection();filter();
 }
@@ -232,7 +235,18 @@ function theme(value:string){document.documentElement.dataset.theme=value==='dar
 theme(read('theme')|| (matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
 byId('theme').addEventListener('click',()=>{const value=document.documentElement.dataset.theme==='dark'?'light':'dark';theme(value);save('theme',value)});
 byId('language').addEventListener('click',()=>{lang=lang==='en'?'ru':'en';save('lang',lang);language()});
-search.addEventListener('input',filter);\nfunction clearSearchQuery(){search.value='';filter();search.focus()}\nclearSearch.addEventListener('click',clearSearchQuery);\nbyId('empty-clear-search').addEventListener('click',clearSearchQuery);\ndocument.addEventListener('keydown',event=>{\n  if(event.defaultPrevented||event.altKey||event.ctrlKey||event.metaKey)return;\n  const target=event.target;\n  const typing=target instanceof HTMLElement&&(target.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName));\n  if(event.key==='/'&&!typing){event.preventDefault();search.focus()}\n  if(event.key==='Escape'&&document.activeElement===search&&search.value){event.preventDefault();clearSearchQuery()}\n});\nsort.addEventListener('change',filter);
+search.addEventListener('input',filter);
+function clearSearchQuery(){search.value='';filter();search.focus()}
+clearSearch.addEventListener('click',clearSearchQuery);
+byId('empty-clear-search').addEventListener('click',clearSearchQuery);
+document.addEventListener('keydown',event=>{
+  if(event.defaultPrevented||event.altKey||event.ctrlKey||event.metaKey)return;
+  const target=event.target;
+  const typing=target instanceof HTMLElement&&(target.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName));
+  if(event.key==='/'&&!typing){event.preventDefault();search.focus()}
+  if(event.key==='Escape'&&document.activeElement===search&&search.value){event.preventDefault();clearSearchQuery()}
+});
+sort.addEventListener('change',filter);
 selects.forEach(s=>s.addEventListener('change',filter));
 byId('reset').addEventListener('click',()=>{search.value='';selects.forEach(s=>s.value='');sort.value='name';favoritesOnly=false;syncSelection();filter();search.focus()});
 byId('favorites').addEventListener('click',()=>{favoritesOnly=!favoritesOnly;syncSelection();filter()});
