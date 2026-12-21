@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**85 записей · 9 категорий.**
+**86 записей · 9 категорий.**
 
 ## Как предложить проект
 
@@ -26,7 +26,7 @@
 - [P2P и сети](#p2p-networking) (11)
 - [Хранение и сохранность данных](#storage-persistence) (12)
 - [Приложения](#applications) (17)
-- [Инструменты разработчика](#developer-tools) (9)
+- [Инструменты разработчика](#developer-tools) (10)
 - [Ресурсы](#resources) (1)
 - [Сравнение движков](docs/comparison.ru.md)
 - [Как дополнить каталог](CONTRIBUTING.md#ru)
@@ -176,6 +176,7 @@
 | [DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser) | Настольный интерфейс для просмотра и редактирования файлов SQLite. | n/a | Локальный просмотр | MPL-2.0 OR GPL-3.0-or-later | active |
 | [Loro Inspector](https://github.com/loro-dev/loro-inspector) | Просмотр снимков Loro, истории документа и графа изменений. | n/a | Просмотр документа | MIT | stale |
 | [OPFS Explorer](https://github.com/hasanbayatme/opfs-explorer) | Панель DevTools для просмотра, экспорта и редактирования файлов OPFS. | n/a | Локальный просмотр | MIT | active |
+| [ReMynd](https://remyndai.com/) | Local-first память экрана и звонков для macOS и Windows 11. По умолчанию хранит записи и поисковую историю на устройстве; предоставляет локальный MCP-сервер для Claude Code, Codex и других агентов. Отдельные AI-функции используют облачную обработку. | n/a | Локальное хранение по умолчанию; опциональные облачные резервные копии и обработка AI | Proprietary | active |
 | [SQLite Index Rehearsal](https://github.com/Onmaynec/Sqlite-index-rehearsal) | Сравнивает варианты индексов SQLite на локальных копиях, не меняя исходную базу. | n/a | Без синхронизации; локальный анализ | MIT | active |
 | [SQLite Viewer](https://github.com/inloop/sqlite-viewer) | Просмотр файлов SQLite в браузере. | n/a | Локальный просмотр | Apache-2.0 | stale |
 | [sqlite-utils](https://github.com/simonw/sqlite-utils) | CLI и Python-библиотека для просмотра, импорта и преобразования данных SQLite. | n/a | Локальный просмотр | Apache-2.0 | active |
