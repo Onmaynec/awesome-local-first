@@ -306,3 +306,15 @@ img,svg,video,canvas{max-width:100%;height:auto}
 .search-empty button{min-height:40px;color:var(--accent);font-weight:650}
 @media(max-width:720px){.filters .search{grid-column:1/-1}.search-empty{padding:19px;gap:12px}}
 @media(max-width:420px){.search-shortcut{display:none}.search-empty{display:block}.search-empty .empty-index{display:block;margin-bottom:10px}}
+
+/* Stage 08 — active filter state */
+.active-filters{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:-7px 0 17px;padding:0 2px}
+.active-filters-caption{font-size:.75rem;color:var(--muted);font-weight:650;margin-right:3px}
+.filter-chip{display:inline-flex;align-items:center;gap:2px;min-height:32px;padding:5px 9px;border-radius:999px;background:var(--soft);border-color:color-mix(in srgb,var(--accent) 28%,var(--line));font-size:.74rem;color:var(--text)}
+.filter-chip strong{font-weight:700;color:var(--accent);overflow-wrap:anywhere}
+.filter-chip:hover{border-color:var(--accent);background:var(--panel)}
+.clear-all-filters{min-height:32px;padding:5px 8px;border:0;background:transparent;color:var(--muted);font-size:.74rem;text-decoration:underline;text-underline-offset:3px}
+.clear-all-filters:hover{color:var(--accent);border:0}
+#reset:disabled{opacity:.42;cursor:default}
+#results{font-variant-numeric:tabular-nums}
+@media(max-width:520px){.active-filters{gap:6px;margin-top:0}.filter-chip{font-size:.7rem;max-width:100%}}
