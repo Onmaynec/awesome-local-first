@@ -65,8 +65,20 @@ const safe = (url:string) => {try {const u=new URL(url);return ['http:','https:'
   </div>
 </section>
 <section id="catalogue" class="catalogue">
-<div class="section-head"><div><p class="kicker" data-en="DISCOVER" data-ru="ИССЛЕДУЙ">DISCOVER</p><h2 data-en="Explore the catalogue" data-ru="Каталог технологий">Explore the catalogue</h2></div><span id="results" aria-live="polite">{entries.length} / {entries.length}</span></div>
-<div class="category-shortcuts"><a href={base+'/categories/'} class="secondary" data-en="Browse all categories →" data-ru="Все категории →">Browse all categories →</a>{categories.map(c=><a href={base+'/categories/'+c.id+'/'}><span data-en={c.en} data-ru={c.ru}>{c.en}</span> <small>{entries.filter(e=>e.category===c.id).length}</small></a>)}</div>
+<header class="catalogue-intro">
+  <div class="catalogue-intro-copy">
+    <p class="kicker" data-en="THE FIELD INDEX" data-ru="УКАЗАТЕЛЬ ПРОЕКТОВ">THE FIELD INDEX</p>
+    <h2 data-en="Explore the catalogue" data-ru="Каталог технологий">Explore the catalogue</h2>
+    <p class="catalogue-deck" data-en="A working index of tools, foundations and applications built around local data ownership." data-ru="Практический указатель инструментов, инфраструктуры и приложений, построенных вокруг контроля над локальными данными.">A working index of tools, foundations and applications built around local data ownership.</p>
+  </div>
+  <div class="catalogue-total"><strong>{entries.length}</strong><span data-en="indexed projects" data-ru="проектов в указателе">indexed projects</span></div>
+</header>
+<nav class="category-shortcuts" aria-label="Browse catalogue by category">
+  <span class="category-shortcuts-label" data-en="BROWSE BY" data-ru="РАЗДЕЛЫ">BROWSE BY</span>
+  <a href={base+'/categories/'} class="category-all" data-en="All fields ↗" data-ru="Все направления ↗">All fields ↗</a>
+  {categories.map((c,index)=><a href={base+'/categories/'+c.id+'/'}><span class="shortcut-no">{String(index+1).padStart(2,'0')}</span><span data-en={c.en} data-ru={c.ru}>{c.en}</span><small>{entries.filter(e=>e.category===c.id).length}</small></a>)}
+</nav>
+<div class="catalogue-console">
 <div class="filters" role="search">
 <label class="search"><span class="search-label"><span data-en="Search the index" data-ru="Поиск по каталогу">Search the index</span><span class="search-shortcut" aria-hidden="true"><kbd>/</kbd></span></span><span class="search-field"><input id="search" type="search" maxlength="300" placeholder="Name, description, technology…" autocomplete="off" aria-controls="cards" aria-describedby="search-hint"/><button id="clear-search" type="button" aria-label="Clear search" data-en="Clear" data-ru="Очистить" hidden>Clear</button></span><span class="search-hint" id="search-hint" data-en="Search names, descriptions, sync models and technologies." data-ru="Ищи по названиям, описаниям, моделям синхронизации и технологиям.">Search names, descriptions, sync models and technologies.</span></label>
 <label><span data-en="Category" data-ru="Категория">Category</span><select id="category"><option value="" data-en="All categories" data-ru="Все категории">All categories</option>{categories.map(c=><option value={c.id} data-en={c.en} data-ru={c.ru}>{c.en}</option>)}</select></label>
@@ -78,7 +90,9 @@ const safe = (url:string) => {try {const u=new URL(url);return ['http:','https:'
 </div>
 <div id="active-filters" class="active-filters" aria-label="Active filters" data-en-label="Active filters" data-ru-label="Активные фильтры" hidden></div>
 <div class="discovery-tools"><button id="favorites" type="button" aria-pressed="false"><span data-en="★ Saved only" data-ru="★ Избранное">★ Saved only</span> <span id="saved-count">0</span></button><a id="compare-link" class="secondary" href={base+'/compare/'}><span data-en="Compare projects" data-ru="Сравнить проекты">Compare projects</span> <span id="compare-count">0/4</span> ↗</a><button id="clear-compare" type="button" data-en="Clear selection" data-ru="Очистить выбор">Clear selection</button><span id="selection-note" role="status" aria-live="polite"></span></div>
-<div class="discovery-tools export-tools"><button id="copy-filters" type="button" data-en="Copy search link" data-ru="Копировать ссылку на поиск">Copy search link</button><button id="export-json" type="button">JSON ↓</button><button id="export-csv" type="button">CSV ↓</button><span id="export-note" role="status" aria-live="polite"></span></div>
+<div class="discovery-tools export-tools"><span class="tools-caption" data-en="TAKE THIS INDEX" data-ru="ЭКСПОРТ">TAKE THIS INDEX</span><button id="copy-filters" type="button" data-en="Copy search link" data-ru="Копировать ссылку на поиск">Copy search link</button><button id="export-json" type="button">JSON ↓</button><button id="export-csv" type="button">CSV ↓</button><span id="export-note" role="status" aria-live="polite"></span></div>
+</div>
+<div class="catalogue-results-line"><span data-en="MATCHING ENTRIES" data-ru="НАЙДЕННЫЕ ЗАПИСИ">MATCHING ENTRIES</span><span id="results" aria-live="polite">{entries.length} / {entries.length}</span></div>
 <noscript><p>JavaScript enables filters and language switching; all entries remain readable. <a href={repo+'/blob/main/README.ru.md'}>Русская версия</a>.</p></noscript>
 <div id="empty" class="search-empty" hidden><span class="empty-index" aria-hidden="true">∅</span><div><h3 data-en="No entries match this search." data-ru="По этому запросу ничего не найдено.">No entries match this search.</h3><p data-en="Try a shorter term, check the spelling, or clear the search to see the full index." data-ru="Попробуй сократить запрос, проверить написание или очистить поиск, чтобы увидеть весь каталог.">Try a shorter term, check the spelling, or clear the search to see the full index.</p><button id="empty-clear-search" type="button" data-en="Clear search" data-ru="Очистить поиск">Clear search</button></div></div>
 <div class="cards" id="cards">
