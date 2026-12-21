@@ -48,1356 +48,6 @@
   ],
   "entries": [
     {
-      "id": "automerge",
-      "name": "Automerge",
-      "category": "crdt-libraries",
-      "url": "https://github.com/automerge/automerge",
-      "repo": "automerge/automerge",
-      "description": {
-        "en": "JSON-like collaborative documents with automatic merging.",
-        "ru": "Совместно редактируемые JSON-подобные документы с автоматическим слиянием."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "Transport separate",
-        "ru": "Транспорт отдельно"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/automerge/automerge",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-21T00:53:54+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "yjs",
-      "name": "Yjs",
-      "category": "crdt-libraries",
-      "url": "https://github.com/yjs/yjs",
-      "repo": "yjs/yjs",
-      "description": {
-        "en": "Shared types for text, arrays and maps; lots of editor bindings.",
-        "ru": "Общие типы для текста, массивов и словарей; много интеграций с редакторами."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "Providers / P2P",
-        "ru": "Провайдеры / P2P"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/yjs/yjs/blob/main/LICENSE",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-14T17:17:21+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "loro",
-      "name": "Loro",
-      "category": "crdt-libraries",
-      "url": "https://github.com/loro-dev/loro",
-      "repo": "loro-dev/loro",
-      "description": {
-        "en": "CRDTs for collaborative JSON, text and version history.",
-        "ru": "CRDT для совместной работы с JSON, текстом и историей версий."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "Transport separate",
-        "ru": "Транспорт отдельно"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/loro-dev/loro",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-19T16:42:57+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "json-joy",
-      "name": "json-joy",
-      "category": "crdt-libraries",
-      "url": "https://github.com/streamich/json-joy",
-      "repo": "streamich/json-joy",
-      "description": {
-        "en": "JSON CRDT implementation and editing utilities.",
-        "ru": "Реализация JSON CRDT и инструменты редактирования."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "Transport separate",
-        "ru": "Транспорт отдельно"
-      },
-      "license": "Apache-2.0 (package)",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/streamich/json-joy/blob/master/package.json",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-09-08T09:08:43+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "diamond-types",
-      "name": "Diamond Types",
-      "category": "crdt-libraries",
-      "url": "https://github.com/josephg/diamond-types",
-      "repo": "josephg/diamond-types",
-      "description": {
-        "en": "Experimental Rust CRDT for collaborative text.",
-        "ru": "Экспериментальная Rust-библиотека для совместного редактирования текста."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "Transport separate",
-        "ru": "Транспорт отдельно"
-      },
-      "license": "ISC",
-      "stage": "beta",
-      "status": "beta",
-      "source": "https://github.com/josephg/diamond-types/blob/master/Cargo.toml",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-09-02T06:04:59+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "yrs",
-      "name": "Yrs",
-      "category": "crdt-libraries",
-      "url": "https://github.com/y-crdt/y-crdt",
-      "repo": "y-crdt/y-crdt",
-      "description": {
-        "en": "Rust implementation of Yjs, with bindings for other languages.",
-        "ru": "Реализация Yjs на Rust с привязками для других языков."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "Providers / custom",
-        "ru": "Провайдеры / свой транспорт"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/y-crdt/y-crdt/blob/main/LICENSE",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-16T09:02:28+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "rust-crdt",
-      "name": "Rust CRDT",
-      "category": "crdt-libraries",
-      "url": "https://github.com/rust-crdt/rust-crdt",
-      "repo": "rust-crdt/rust-crdt",
-      "description": {
-        "en": "Serializable Rust CRDT primitives (sets, registers, counters).",
-        "ru": "Сериализуемые CRDT-примитивы Rust: множества, регистры, счётчики."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "Transport separate",
-        "ru": "Транспорт отдельно"
-      },
-      "license": "Apache-2.0",
-      "stage": "active",
-      "status": "stale",
-      "source": "https://github.com/rust-crdt/rust-crdt",
-      "github": {
-        "archived": false,
-        "pushed_at": "2024-06-16T00:56:53+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "collabs",
-      "name": "Collabs",
-      "category": "crdt-libraries",
-      "url": "https://github.com/composablesys/collabs",
-      "repo": "composablesys/collabs",
-      "description": {
-        "en": "Composable collaborative data structures for TypeScript.",
-        "ru": "Композиция совместно редактируемых структур данных в TypeScript."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "Custom network",
-        "ru": "Своя сеть"
-      },
-      "license": "Apache-2.0",
-      "stage": "active",
-      "status": "stale",
-      "source": "https://github.com/composablesys/collabs",
-      "github": {
-        "archived": false,
-        "pushed_at": "2025-03-25T14:49:38+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "electric",
-      "name": "Electric",
-      "category": "sync-engines",
-      "url": "https://github.com/neondatabase/electric",
-      "repo": "neondatabase/electric",
-      "description": {
-        "en": "Streams subsets of Postgres data into clients; read-path only.",
-        "ru": "Передаёт подмножества данных Postgres клиентам; только чтение."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Server → client (HTTP)",
-        "ru": "Сервер → клиент (HTTP)"
-      },
-      "license": "Apache-2.0",
-      "stage": "active",
-      "status": "active",
-      "source": "https://electric.ax/docs/sync/",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-16T20:30:08+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "powersync",
-      "name": "PowerSync",
-      "category": "sync-engines",
-      "url": "https://github.com/powersync-ja/powersync-service",
-      "repo": "powersync-ja/powersync-service",
-      "description": {
-        "en": "Backend-to-SQLite sync with a client upload queue.",
-        "ru": "Синхронизация серверной БД с SQLite и клиентская очередь записи."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Server + client uploads",
-        "ru": "Сервер + очередь записи"
-      },
-      "license": "Apache-2.0 (service)",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/powersync-ja/powersync-service",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-21T00:35:34+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "cr-sqlite",
-      "name": "cr-sqlite",
-      "category": "sync-engines",
-      "url": "https://github.com/vlcn-io/cr-sqlite",
-      "repo": "vlcn-io/cr-sqlite",
-      "description": {
-        "en": "Extends SQLite with convergent multi-writer tables.",
-        "ru": "Расширяет SQLite реплицируемыми таблицами для нескольких авторов."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "Transport separate",
-        "ru": "Транспорт отдельно"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/vlcn-io/cr-sqlite",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-08-10T10:55:49+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "triplit",
-      "name": "Triplit",
-      "category": "sync-engines",
-      "url": "https://github.com/aspen-cloud/triplit",
-      "repo": "aspen-cloud/triplit",
-      "description": {
-        "en": "Full-stack database with subscriptions and field-level merging.",
-        "ru": "Общая база для сервера и клиента с подписками и слиянием полей."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "WebSocket client/server",
-        "ru": "WebSocket, клиент/сервер"
-      },
-      "license": "AGPL-3.0",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/aspen-cloud/triplit",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-01-19T12:33:40+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "zero",
-      "name": "Zero",
-      "category": "sync-engines",
-      "url": "https://github.com/rocicorp/mono",
-      "repo": "rocicorp/mono",
-      "description": {
-        "en": "Reactive queries and server reconciliation; offline reads only after disconnect.",
-        "ru": "Реактивные запросы и серверное согласование; после отключения только чтение."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Server reconciliation",
-        "ru": "Серверное согласование"
-      },
-      "license": "Apache-2.0 (repo)",
-      "stage": "active",
-      "status": "active",
-      "source": "https://zero.rocicorp.dev/docs/connection",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-19T04:38:57+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "couchdb",
-      "name": "Apache CouchDB",
-      "category": "sync-engines",
-      "url": "https://github.com/apache/couchdb",
-      "repo": "apache/couchdb",
-      "description": {
-        "en": "JSON document database with multi-primary replication.",
-        "ru": "Документная JSON-БД с репликацией между независимыми узлами."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "HTTP replication",
-        "ru": "HTTP-репликация"
-      },
-      "license": "Apache-2.0",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/apache/couchdb",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-19T21:49:49+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "rxdb",
-      "name": "RxDB",
-      "category": "sync-engines",
-      "url": "https://github.com/pubkey/rxdb",
-      "repo": "pubkey/rxdb",
-      "description": {
-        "en": "Reactive client database with adaptable push/pull replication.",
-        "ru": "Реактивная клиентская БД с настраиваемой push/pull-репликацией."
-      },
-      "crdt": "optional",
-      "sync": {
-        "en": "Custom backend / plugins",
-        "ru": "Свой сервер / плагины"
-      },
-      "license": "Apache-2.0 (core)",
-      "stage": "active",
-      "status": "active",
-      "source": "https://rxdb.info/replication.html",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-20T14:41:18+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "sync-gateway",
-      "name": "Couchbase Sync Gateway",
-      "category": "sync-engines",
-      "url": "https://github.com/couchbase/sync_gateway",
-      "repo": "couchbase/sync_gateway",
-      "description": {
-        "en": "Synchronization and access control for Couchbase Lite clients.",
-        "ru": "Синхронизация и управление доступом для клиентов Couchbase Lite."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Client/server",
-        "ru": "Клиент/сервер"
-      },
-      "license": "Mixed incl. BUSL-1.1",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/couchbase/sync_gateway/blob/main/LICENSE",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-18T17:09:19+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "jazz",
-      "name": "Jazz",
-      "category": "full-stack-frameworks",
-      "url": "https://github.com/garden-co/jazz",
-      "repo": "garden-co/jazz",
-      "description": {
-        "en": "Relational data layer with an opt-in offline client and declarative permissions (2.0 beta).",
-        "ru": "Реляционный слой данных с подключаемым офлайн-клиентом и декларативными правами (2.0 beta)."
-      },
-      "crdt": "unknown",
-      "sync": {
-        "en": "Server reconciliation",
-        "ru": "Серверное согласование"
-      },
-      "license": "MIT",
-      "stage": "beta",
-      "status": "beta",
-      "source": "https://jazz.tools/docs/recipes/local-first/how-sync-works",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-20T13:40:11+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "evolu",
-      "name": "Evolu",
-      "category": "full-stack-frameworks",
-      "url": "https://github.com/evoluhq/evolu",
-      "repo": "evoluhq/evolu",
-      "description": {
-        "en": "SQLite data layer with encrypted change replication and self-hostable relays.",
-        "ru": "Слой данных на SQLite с шифрованной репликацией изменений и собственными ретрансляторами."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "Encrypted relays",
-        "ru": "Шифрованные ретрансляторы"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://www.evolu.dev/docs/api-reference/common/local-first/Protocol",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-17T05:24:09+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "dxos",
-      "name": "DXOS",
-      "category": "full-stack-frameworks",
-      "url": "https://github.com/dxos/dxos",
-      "repo": "dxos/dxos",
-      "description": {
-        "en": "Decentralized app SDK with ECHO graph storage and collaboration.",
-        "ru": "SDK децентрализованных приложений с графовым хранилищем ECHO и совместной работой."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "P2P / WebRTC",
-        "ru": "P2P / WebRTC"
-      },
-      "license": "FSL-1.1-Apache-2.0",
-      "stage": "active",
-      "status": "active",
-      "source": "https://dxos.org/docs/echo/introduction/",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-20T23:47:22+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "verdant",
-      "name": "Verdant",
-      "category": "full-stack-frameworks",
-      "url": "https://github.com/a-type/verdant",
-      "repo": "a-type/verdant",
-      "description": {
-        "en": "IndexedDB-backed, typed documents with an optional sync server and presence.",
-        "ru": "Типизированные документы в IndexedDB, опциональный сервер синхронизации и presence."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "HTTP / WebSocket",
-        "ru": "HTTP / WebSocket"
-      },
-      "license": "MIT",
-      "stage": "beta",
-      "status": "beta",
-      "source": "https://verdant.dev/docs/local-storage/entities",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-11-11T04:27:10+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "livestore",
-      "name": "LiveStore",
-      "category": "full-stack-frameworks",
-      "url": "https://github.com/livestorejs/livestore",
-      "repo": "livestorejs/livestore",
-      "description": {
-        "en": "Reactive SQLite state built from a synchronized event log.",
-        "ru": "Реактивное состояние SQLite на основе синхронизируемого журнала событий."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Event log / provider",
-        "ru": "Журнал событий / провайдер"
-      },
-      "license": "Apache-2.0",
-      "stage": "beta",
-      "status": "beta",
-      "source": "https://github.com/livestorejs/livestore",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-11-25T12:18:26+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "instantdb",
-      "name": "Instant",
-      "category": "full-stack-frameworks",
-      "url": "https://github.com/instantdb/instant",
-      "repo": "instantdb/instant",
-      "description": {
-        "en": "Relational queries, offline caching, optimistic mutations, auth and presence.",
-        "ru": "Реляционные запросы, офлайн-кэширование, оптимистичные изменения, авторизация и presence."
-      },
-      "crdt": "unknown",
-      "sync": {
-        "en": "Client/server",
-        "ru": "Клиент/сервер"
-      },
-      "license": "Apache-2.0",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/instantdb/instant",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-11-05T06:28:59+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "nextgraph",
-      "name": "NextGraph",
-      "category": "full-stack-frameworks",
-      "url": "https://github.com/nextgraph-org/nextgraph-rs",
-      "repo": "nextgraph-org/nextgraph-rs",
-      "description": {
-        "en": "Encrypted P2P framework for RDF, rich text and structured documents; GitHub mirror.",
-        "ru": "Шифрованный P2P-фреймворк для RDF, форматированного текста и документов; зеркало GitHub."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "P2P / brokers",
-        "ru": "P2P / брокеры"
-      },
-      "license": "MIT OR Apache-2.0",
-      "stage": "beta",
-      "status": "beta",
-      "source": "https://github.com/nextgraph-org/nextgraph-rs",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-11-20T04:25:55+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "gun",
-      "name": "GUN",
-      "category": "full-stack-frameworks",
-      "url": "https://github.com/amark/gun",
-      "repo": "amark/gun",
-      "description": {
-        "en": "Decentralized graph data with offline persistence and modular identity/security tools.",
-        "ru": "Децентрализованный граф данных с офлайн-хранением и модулями идентификации и безопасности."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "P2P / relay peers",
-        "ru": "P2P / узлы-ретрансляторы"
-      },
-      "license": "Zlib OR MIT OR Apache-2.0",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/amark/gun",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-12T02:59:28+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "sqlite",
-      "name": "SQLite",
-      "category": "local-databases",
-      "url": "https://sqlite.org/",
-      "repo": "sqlite/sqlite",
-      "description": {
-        "en": "Embedded SQL engine and application file format; no built-in runtime replication.",
-        "ru": "Встраиваемый SQL-движок и формат файлов приложения; без встроенной сетевой репликации."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "None; application-defined",
-        "ru": "Нет; реализуется приложением"
-      },
-      "license": "Public domain",
-      "stage": "active",
-      "status": "active",
-      "source": "https://sqlite.org/copyright.html",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-20T19:54:18+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "pglite",
-      "name": "PGlite",
-      "category": "local-databases",
-      "url": "https://github.com/electric-sql/pglite",
-      "repo": "electric-sql/pglite",
-      "description": {
-        "en": "PostgreSQL compiled to WebAssembly, with optional durable storage and live queries.",
-        "ru": "PostgreSQL в WebAssembly с опциональным постоянным хранилищем и реактивными запросами."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Optional Electric read sync",
-        "ru": "Опциональная доставка чтений Electric"
-      },
-      "license": "Apache-2.0 (wrapper)",
-      "stage": "beta",
-      "status": "beta",
-      "source": "https://pglite.dev/docs/sync",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-18T11:40:34+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "pouchdb",
-      "name": "Apache PouchDB",
-      "category": "local-databases",
-      "url": "https://github.com/apache/pouchdb",
-      "repo": "apache/pouchdb",
-      "description": {
-        "en": "Browser-friendly document database implementing CouchDB replication.",
-        "ru": "Документная БД для браузера, совместимая с протоколом репликации CouchDB."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "CouchDB replication",
-        "ru": "Репликация CouchDB"
-      },
-      "license": "Apache-2.0",
-      "stage": "active",
-      "status": "active",
-      "source": "https://pouchdb.com/guides/conflicts.html",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-12T09:39:06+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "tinybase",
-      "name": "TinyBase",
-      "category": "local-databases",
-      "url": "https://github.com/tinyplex/tinybase",
-      "repo": "tinyplex/tinybase",
-      "description": {
-        "en": "Reactive key-value/table store with MergeableStore CRDT and persistence adapters.",
-        "ru": "Реактивное хранилище таблиц и ключей с CRDT MergeableStore и адаптерами сохранения."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "Synchronizers / adapters",
-        "ru": "Синхронизаторы / адаптеры"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://tinybase.org/guides/synchronization/using-a-mergeablestore/",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-06T01:15:05+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "watermelondb",
-      "name": "WatermelonDB",
-      "category": "local-databases",
-      "url": "https://github.com/Nozbe/WatermelonDB",
-      "repo": "Nozbe/WatermelonDB",
-      "description": {
-        "en": "Reactive SQLite-oriented database for React and React Native; bring your own sync backend.",
-        "ru": "Реактивная БД на основе SQLite для React и React Native; нужен собственный сервер синхронизации."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Push/pull API",
-        "ru": "Push/pull API"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://watermelondb.dev/docs/Sync/Intro",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-09-16T12:21:16+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "fireproof",
-      "name": "Fireproof",
-      "category": "local-databases",
-      "url": "https://github.com/fireproof-storage/fireproof",
-      "repo": "fireproof-storage/fireproof",
-      "description": {
-        "en": "Embedded document ledger with Merkle CRDTs and encrypted content-addressed sync.",
-        "ru": "Встраиваемая документная БД с Merkle CRDT и шифрованной контентно-адресуемой синхронизацией."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "Storage gateways",
-        "ru": "Шлюзы хранилищ"
-      },
-      "license": "Apache-2.0",
-      "stage": "active",
-      "status": "active",
-      "source": "https://use-fireproof.com/docs/architecture/core/",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-11-18T13:07:36+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "dexie",
-      "name": "Dexie.js",
-      "category": "local-databases",
-      "url": "https://github.com/dexie/Dexie.js",
-      "repo": "dexie/Dexie.js",
-      "description": {
-        "en": "IndexedDB wrapper with live queries and optional Dexie Cloud synchronization.",
-        "ru": "Обёртка IndexedDB с реактивными запросами; синхронизация через опциональный Dexie Cloud."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Optional Dexie Cloud",
-        "ru": "Опциональный Dexie Cloud"
-      },
-      "license": "Apache-2.0 (library)",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/dexie/Dexie.js",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-18T10:06:50+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "realm-js",
-      "name": "Realm JS (community)",
-      "category": "local-databases",
-      "url": "https://github.com/realm/realm-js/tree/community",
-      "repo": "realm/realm-js",
-      "description": {
-        "en": "On-device object database for JS/TS; community build excludes deprecated Atlas Device Sync.",
-        "ru": "Локальная объектная БД для JS/TS; community-сборка не включает прекращённый Atlas Device Sync."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "None in community build",
-        "ru": "Нет в community-сборке"
-      },
-      "license": "Apache-2.0",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/realm/realm-js/tree/community",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-18T21:00:12+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "orbitdb",
-      "name": "OrbitDB",
-      "category": "local-databases",
-      "url": "https://github.com/orbitdb/orbitdb",
-      "repo": "orbitdb/orbitdb",
-      "description": {
-        "en": "Peer-replicated event logs, documents and key-value stores on Merkle-CRDTs.",
-        "ru": "Распределённые журналы, документы и key-value хранилища на Merkle CRDT."
-      },
-      "crdt": "yes",
-      "sync": {
-        "en": "IPFS / libp2p",
-        "ru": "IPFS / libp2p"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/orbitdb/orbitdb",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-19T12:53:02+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "forgedb",
-      "name": "ForgeDB",
-      "category": "local-databases",
-      "url": "https://github.com/Onmaynec/ForgeDB",
-      "repo": "Onmaynec/ForgeDB",
-      "description": {
-        "en": "Embedded Rust key-value store with transactions, write-ahead logging and crash recovery.",
-        "ru": "Встраиваемое key-value хранилище на Rust с транзакциями, журналом записи и восстановлением после сбоев."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "No built-in sync",
-        "ru": "Нет встроенной синхронизации"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/Onmaynec/ForgeDB#readme",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-21T00:52:50+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "libp2p",
-      "name": "js-libp2p",
-      "category": "p2p-networking",
-      "url": "https://github.com/libp2p/js-libp2p",
-      "repo": "libp2p/js-libp2p",
-      "description": {
-        "en": "Composable transports, peer discovery and stream multiplexing.",
-        "ru": "Комбинируемые транспорты, поиск узлов и мультиплексирование потоков."
-      },
-      "crdt": "n/a",
-      "sync": {
-        "en": "P2P transport",
-        "ru": "P2P-транспорт"
-      },
-      "license": "Apache-2.0",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/libp2p/js-libp2p",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-20T20:54:33+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "hypercore",
-      "name": "Hypercore",
-      "category": "p2p-networking",
-      "url": "https://github.com/holepunchto/hypercore",
-      "repo": "holepunchto/hypercore",
-      "description": {
-        "en": "Replicable, signed append-only logs.",
-        "ru": "Реплицируемые подписанные журналы с добавлением в конец."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Log replication",
-        "ru": "Репликация журнала"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/holepunchto/hypercore",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-18T20:54:03+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "hyperswarm",
-      "name": "Hyperswarm",
-      "category": "p2p-networking",
-      "url": "https://github.com/holepunchto/hyperswarm",
-      "repo": "holepunchto/hyperswarm",
-      "description": {
-        "en": "Peer discovery and encrypted connections using a DHT.",
-        "ru": "Поиск узлов и шифрованные соединения через DHT."
-      },
-      "crdt": "n/a",
-      "sync": {
-        "en": "P2P transport",
-        "ru": "P2P-транспорт"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/holepunchto/hyperswarm",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-09-22T16:37:34+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "iroh",
-      "name": "Iroh",
-      "category": "p2p-networking",
-      "url": "https://github.com/n0-computer/iroh",
-      "repo": "n0-computer/iroh",
-      "description": {
-        "en": "QUIC connections addressed by public keys, with NAT traversal.",
-        "ru": "QUIC-соединения по публичным ключам с обходом NAT."
-      },
-      "crdt": "n/a",
-      "sync": {
-        "en": "Direct / relay",
-        "ru": "Прямое / ретранслятор"
-      },
-      "license": "MIT OR Apache-2.0",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/n0-computer/iroh",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-17T13:05:21+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "kubo",
-      "name": "Kubo (IPFS)",
-      "category": "p2p-networking",
-      "url": "https://github.com/ipfs/kubo",
-      "repo": "ipfs/kubo",
-      "description": {
-        "en": "Go IPFS node for exchanging content-addressed blocks.",
-        "ru": "IPFS-узел на Go для обмена контентно-адресуемыми блоками."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "P2P / Bitswap",
-        "ru": "P2P / Bitswap"
-      },
-      "license": "MIT OR Apache-2.0",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/ipfs/kubo",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-01T21:50:34+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "nostr",
-      "name": "Nostr NIPs",
-      "category": "p2p-networking",
-      "url": "https://github.com/nostr-protocol/nips",
-      "repo": "nostr-protocol/nips",
-      "description": {
-        "en": "Specifications for signed events shared via relays.",
-        "ru": "Спецификации подписанных событий, передаваемых через ретрансляторы."
-      },
-      "crdt": "n/a",
-      "sync": {
-        "en": "Client / relay",
-        "ru": "Клиент / ретранслятор"
-      },
-      "license": "Public domain",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/nostr-protocol/nips/blob/master/01.md",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-16T19:09:51+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "webtorrent",
-      "name": "WebTorrent",
-      "category": "p2p-networking",
-      "url": "https://github.com/webtorrent/webtorrent",
-      "repo": "webtorrent/webtorrent",
-      "description": {
-        "en": "BitTorrent for browsers (WebRTC) and Node.js.",
-        "ru": "BitTorrent для браузеров (WebRTC) и Node.js."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "P2P file transfer",
-        "ru": "P2P-передача файлов"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/webtorrent/webtorrent",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-19T19:46:29+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "peerjs",
-      "name": "PeerJS",
-      "category": "p2p-networking",
-      "url": "https://github.com/peers/peerjs",
-      "repo": "peers/peerjs",
-      "description": {
-        "en": "A simpler WebRTC API for data and media connections.",
-        "ru": "Упрощённый API WebRTC для передачи данных и медиа."
-      },
-      "crdt": "n/a",
-      "sync": {
-        "en": "WebRTC / signaling",
-        "ru": "WebRTC / сигнализация"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/peers/peerjs",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-02-27T00:49:47+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "y-webrtc",
-      "name": "y-webrtc",
-      "category": "p2p-networking",
-      "url": "https://github.com/yjs/y-webrtc",
-      "repo": "yjs/y-webrtc",
-      "description": {
-        "en": "Connects Yjs documents over WebRTC; needs signaling.",
-        "ru": "Соединяет документы Yjs по WebRTC; нужна сигнализация."
-      },
-      "crdt": "optional",
-      "sync": {
-        "en": "WebRTC peers",
-        "ru": "WebRTC-узлы"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "stale",
-      "source": "https://github.com/yjs/y-webrtc",
-      "github": {
-        "archived": false,
-        "pushed_at": "2024-04-28T12:26:31+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "wa-sqlite",
-      "name": "wa-sqlite",
-      "category": "storage-persistence",
-      "url": "https://github.com/rhashimoto/wa-sqlite",
-      "repo": "rhashimoto/wa-sqlite",
-      "description": {
-        "en": "SQLite WASM with JavaScript VFS options for browser persistence.",
-        "ru": "SQLite WASM с JavaScript VFS для хранения в браузере."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Local only",
-        "ru": "Только локально"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/rhashimoto/wa-sqlite",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-11-18T20:43:53+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "sql-js",
-      "name": "sql.js",
-      "category": "storage-persistence",
-      "url": "https://github.com/sql-js/sql.js",
-      "repo": "sql-js/sql.js",
-      "description": {
-        "en": "In-memory SQLite compiled to WASM; import/export database bytes.",
-        "ru": "SQLite в памяти через WASM; импорт и экспорт файла базы."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Manual export",
-        "ru": "Ручной экспорт"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/sql-js/sql.js",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-11-30T16:34:25+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "absurd-sql",
-      "name": "absurd-sql",
-      "category": "storage-persistence",
-      "url": "https://github.com/jlongster/absurd-sql",
-      "repo": "jlongster/absurd-sql",
-      "description": {
-        "en": "Stores SQLite database blocks in IndexedDB.",
-        "ru": "Хранит блоки базы SQLite в IndexedDB."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Local only",
-        "ru": "Только локально"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "stale",
-      "source": "https://github.com/jlongster/absurd-sql",
-      "github": {
-        "archived": false,
-        "pushed_at": "2023-08-06T03:06:36+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "idb",
-      "name": "idb",
-      "category": "storage-persistence",
-      "url": "https://github.com/jakearchibald/idb",
-      "repo": "jakearchibald/idb",
-      "description": {
-        "en": "Promise-based IndexedDB API with TypeScript support.",
-        "ru": "API IndexedDB на промисах с поддержкой TypeScript."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Local only",
-        "ru": "Только локально"
-      },
-      "license": "ISC",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/jakearchibald/idb",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-10-06T08:17:37+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "idb-keyval",
-      "name": "idb-keyval",
-      "category": "storage-persistence",
-      "url": "https://github.com/jakearchibald/idb-keyval",
-      "repo": "jakearchibald/idb-keyval",
-      "description": {
-        "en": "Small async key-value store backed by IndexedDB.",
-        "ru": "Небольшое асинхронное key-value хранилище на IndexedDB."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Local only",
-        "ru": "Только локально"
-      },
-      "license": "Apache-2.0",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/jakearchibald/idb-keyval",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-07-08T10:34:33+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "localforage",
-      "name": "localForage",
-      "category": "storage-persistence",
-      "url": "https://github.com/localForage/localForage",
-      "repo": "localForage/localForage",
-      "description": {
-        "en": "Async browser storage with fallbacks to older APIs.",
-        "ru": "Асинхронное хранилище браузера с запасными API."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Local only",
-        "ru": "Только локально"
-      },
-      "license": "Apache-2.0",
-      "stage": "active",
-      "status": "stale",
-      "source": "https://github.com/localForage/localForage",
-      "github": {
-        "archived": false,
-        "pushed_at": "2024-07-30T20:27:14+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "lightning-fs",
-      "name": "LightningFS",
-      "category": "storage-persistence",
-      "url": "https://github.com/isomorphic-git/lightning-fs",
-      "repo": "isomorphic-git/lightning-fs",
-      "description": {
-        "en": "Browser filesystem backed by IndexedDB; useful with isomorphic-git.",
-        "ru": "Файловая система браузера на IndexedDB, полезна с isomorphic-git."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Local only",
-        "ru": "Только локально"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/isomorphic-git/lightning-fs",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-10-31T10:08:33+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "zenfs",
-      "name": "ZenFS",
-      "category": "storage-persistence",
-      "url": "https://github.com/zen-fs/core",
-      "repo": "zen-fs/core",
-      "description": {
-        "en": "Node-style filesystem with pluggable backends, including browser adapters.",
-        "ru": "Файловая система в стиле Node.js со сменными бэкендами, включая браузер."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Backend-dependent",
-        "ru": "Зависит от бэкенда"
-      },
-      "license": "LGPL-3.0-or-later",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/zen-fs/core",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-14T16:44:56+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "level",
-      "name": "Level",
-      "category": "storage-persistence",
-      "url": "https://github.com/Level/level",
-      "repo": "Level/level",
-      "description": {
-        "en": "Ordered key-value interface for Node.js and browsers.",
-        "ru": "Упорядоченное key-value хранилище для Node.js и браузеров."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Local only",
-        "ru": "Только локально"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/Level/level",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-05-02T00:40:26+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "mmkv",
-      "name": "MMKV",
-      "category": "storage-persistence",
-      "url": "https://github.com/Tencent/MMKV",
-      "repo": "Tencent/MMKV",
-      "description": {
-        "en": "Memory-mapped key-value storage for mobile and other native platforms.",
-        "ru": "Key-value хранилище на mmap для мобильных и других нативных платформ."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Local only",
-        "ru": "Только локально"
-      },
-      "license": "BSD-3-Clause",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/Tencent/MMKV",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-18T07:09:05+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "sqlocal",
-      "name": "SQLocal",
-      "category": "storage-persistence",
-      "url": "https://github.com/DallasHoff/sqlocal",
-      "repo": "DallasHoff/sqlocal",
-      "description": {
-        "en": "SQLite in a web worker, persisted to OPFS.",
-        "ru": "SQLite в веб-воркере с сохранением в OPFS."
-      },
-      "crdt": "no",
-      "sync": {
-        "en": "Local / cross-tab",
-        "ru": "Локально / между вкладками"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://sqlocal.dev/guide/introduction",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-09-12T05:44:43+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
       "id": "actual-budget",
       "name": "Actual Budget",
       "category": "applications",
@@ -1523,6 +173,31 @@
       "link_state": "ok"
     },
     {
+      "id": "fieldpulse",
+      "name": "FieldPulse",
+      "category": "applications",
+      "url": "https://github.com/Onmaynec/FieldPulse",
+      "repo": "Onmaynec/FieldPulse",
+      "description": {
+        "en": "Field-service PWA for recording work, checklists and photos offline after assignments are loaded.",
+        "ru": "PWA для выездных работ: после загрузки заданий можно без сети заполнять чек-листы и прикладывать фото."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "IndexedDB queue; server sync with version conflict detection",
+        "ru": "Очередь IndexedDB; серверная синхронизация с выявлением конфликтов версий"
+      },
+      "license": "MIT",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://github.com/Onmaynec/FieldPulse/blob/main/README.md",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-28T22:35:08+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
       "id": "joplin",
       "name": "Joplin (clients)",
       "category": "applications",
@@ -1544,6 +219,31 @@
       "github": {
         "archived": false,
         "pushed_at": "2026-12-20T23:45:25+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "kiwix-reader",
+      "name": "Kiwix Reader (Desktop)",
+      "category": "applications",
+      "url": "https://github.com/kiwix/kiwix-desktop",
+      "repo": "kiwix/kiwix-desktop",
+      "description": {
+        "en": "Offline reader for Windows and Linux that opens downloaded ZIM snapshots of Wikipedia and other web resources.",
+        "ru": "Офлайн-читалка для Windows и Linux: открывает заранее скачанные ZIM-снимки Википедии и других веб-ресурсов."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Download or copy ZIM snapshots; no live sync",
+        "ru": "Загрузка или копирование ZIM-снимков; без непрерывной синхронизации"
+      },
+      "license": "GPL-3.0 (desktop client); content licenses vary",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/kiwix/kiwix-desktop#readme",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-20T16:37:33+00:00"
       },
       "link_state": "ok"
     },
@@ -1598,6 +298,31 @@
       "link_state": "ok"
     },
     {
+      "id": "organic-maps",
+      "name": "Organic Maps",
+      "category": "applications",
+      "url": "https://github.com/organicmaps/organicmaps",
+      "repo": "organicmaps/organicmaps",
+      "description": {
+        "en": "Offline maps for Android and iOS: download regions in advance for search, routing, GPS navigation and track recording without a connection.",
+        "ru": "Карты для Android и iOS: после загрузки региона поиск, маршруты, GPS-навигация и запись треков работают без сети."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Map downloads and updates; optional iCloud backup and sync on iOS",
+        "ru": "Загрузка и обновление карт; опциональные копирование и синхронизация через iCloud на iOS"
+      },
+      "license": "Apache-2.0 (code); separate map data terms",
+      "stage": "active",
+      "status": "active",
+      "source": "https://organicmaps.app/",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-20T22:27:01+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
       "id": "orkas",
       "name": "Orkas",
       "category": "applications",
@@ -1619,6 +344,51 @@
       "github": {
         "archived": false,
         "pushed_at": "2026-12-20T22:41:02+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "pixelarthive",
+      "name": "PixelArtHive",
+      "category": "applications",
+      "url": "https://pixelarthive.com/",
+      "description": {
+        "en": "Browser-based pixel-art tools that process user-selected local images and export results offline after the app is loaded.",
+        "ru": "Браузерные инструменты пиксель-арта: обрабатывают выбранные локальные изображения и экспортируют результат офлайн после загрузки приложения."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "None for image processing; custom palettes stored in the browser",
+        "ru": "Нет для обработки изображений; пользовательские палитры хранятся в браузере"
+      },
+      "license": "Proprietary (free-to-use; see site terms)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://pixelarthive.com/terms",
+      "link_state": "ok"
+    },
+    {
+      "id": "planispan",
+      "name": "Planispan",
+      "category": "applications",
+      "url": "https://github.com/planispan/planispan",
+      "repo": "planispan/planispan",
+      "description": {
+        "en": "Measure PDF plans and export quantity takeoffs offline. Projects are saved locally in the browser or desktop app.",
+        "ru": "Обмер чертежей в PDF и экспорт ведомостей объёмов работ без подключения к сети. Проекты хранятся локально в браузере или настольном приложении."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "No server sync. Transfer project files manually.",
+        "ru": "Без синхронизации с сервером. Файлы проектов переносятся вручную."
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/planispan/planispan#readme",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-21T00:26:33+00:00"
       },
       "link_state": "ok"
     },
@@ -1669,6 +439,206 @@
       "github": {
         "archived": false,
         "pushed_at": "2026-12-21T00:07:27+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "automerge",
+      "name": "Automerge",
+      "category": "crdt-libraries",
+      "url": "https://github.com/automerge/automerge",
+      "repo": "automerge/automerge",
+      "description": {
+        "en": "JSON-like collaborative documents with automatic merging.",
+        "ru": "Совместно редактируемые JSON-подобные документы с автоматическим слиянием."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Transport separate",
+        "ru": "Транспорт отдельно"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/automerge/automerge",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-21T00:53:54+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "collabs",
+      "name": "Collabs",
+      "category": "crdt-libraries",
+      "url": "https://github.com/composablesys/collabs",
+      "repo": "composablesys/collabs",
+      "description": {
+        "en": "Composable collaborative data structures for TypeScript.",
+        "ru": "Композиция совместно редактируемых структур данных в TypeScript."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Custom network",
+        "ru": "Своя сеть"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "stale",
+      "source": "https://github.com/composablesys/collabs",
+      "github": {
+        "archived": false,
+        "pushed_at": "2025-03-25T14:49:38+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "diamond-types",
+      "name": "Diamond Types",
+      "category": "crdt-libraries",
+      "url": "https://github.com/josephg/diamond-types",
+      "repo": "josephg/diamond-types",
+      "description": {
+        "en": "Experimental Rust CRDT for collaborative text.",
+        "ru": "Экспериментальная Rust-библиотека для совместного редактирования текста."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Transport separate",
+        "ru": "Транспорт отдельно"
+      },
+      "license": "ISC",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://github.com/josephg/diamond-types/blob/master/Cargo.toml",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-09-02T06:04:59+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "json-joy",
+      "name": "json-joy",
+      "category": "crdt-libraries",
+      "url": "https://github.com/streamich/json-joy",
+      "repo": "streamich/json-joy",
+      "description": {
+        "en": "JSON CRDT implementation and editing utilities.",
+        "ru": "Реализация JSON CRDT и инструменты редактирования."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Transport separate",
+        "ru": "Транспорт отдельно"
+      },
+      "license": "Apache-2.0 (package)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/streamich/json-joy/blob/master/package.json",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-09-08T09:08:43+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "loro",
+      "name": "Loro",
+      "category": "crdt-libraries",
+      "url": "https://github.com/loro-dev/loro",
+      "repo": "loro-dev/loro",
+      "description": {
+        "en": "CRDTs for collaborative JSON, text and version history.",
+        "ru": "CRDT для совместной работы с JSON, текстом и историей версий."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Transport separate",
+        "ru": "Транспорт отдельно"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/loro-dev/loro",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-19T16:42:57+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "rust-crdt",
+      "name": "Rust CRDT",
+      "category": "crdt-libraries",
+      "url": "https://github.com/rust-crdt/rust-crdt",
+      "repo": "rust-crdt/rust-crdt",
+      "description": {
+        "en": "Serializable Rust CRDT primitives (sets, registers, counters).",
+        "ru": "Сериализуемые CRDT-примитивы Rust: множества, регистры, счётчики."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Transport separate",
+        "ru": "Транспорт отдельно"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "stale",
+      "source": "https://github.com/rust-crdt/rust-crdt",
+      "github": {
+        "archived": false,
+        "pushed_at": "2024-06-16T00:56:53+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "yjs",
+      "name": "Yjs",
+      "category": "crdt-libraries",
+      "url": "https://github.com/yjs/yjs",
+      "repo": "yjs/yjs",
+      "description": {
+        "en": "Shared types for text, arrays and maps; lots of editor bindings.",
+        "ru": "Общие типы для текста, массивов и словарей; много интеграций с редакторами."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Providers / P2P",
+        "ru": "Провайдеры / P2P"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/yjs/yjs/blob/main/LICENSE",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-14T17:17:21+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "yrs",
+      "name": "Yrs",
+      "category": "crdt-libraries",
+      "url": "https://github.com/y-crdt/y-crdt",
+      "repo": "y-crdt/y-crdt",
+      "description": {
+        "en": "Rust implementation of Yjs, with bindings for other languages.",
+        "ru": "Реализация Yjs на Rust с привязками для других языков."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Providers / custom",
+        "ru": "Провайдеры / свой транспорт"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/y-crdt/y-crdt/blob/main/LICENSE",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-16T09:02:28+00:00"
       },
       "link_state": "ok"
     },
@@ -1773,27 +743,27 @@
       "link_state": "ok"
     },
     {
-      "id": "sqlite-utils",
-      "name": "sqlite-utils",
+      "id": "sqlite-index-rehearsal",
+      "name": "SQLite Index Rehearsal",
       "category": "developer-tools",
-      "url": "https://github.com/simonw/sqlite-utils",
-      "repo": "simonw/sqlite-utils",
+      "url": "https://github.com/Onmaynec/Sqlite-index-rehearsal",
+      "repo": "Onmaynec/Sqlite-index-rehearsal",
       "description": {
-        "en": "CLI and Python library for inspecting, importing and transforming SQLite data.",
-        "ru": "CLI и Python-библиотека для просмотра, импорта и преобразования данных SQLite."
+        "en": "Benchmarks candidate SQLite indexes on local copies without modifying the original database.",
+        "ru": "Сравнивает варианты индексов SQLite на локальных копиях, не меняя исходную базу."
       },
       "crdt": "n/a",
       "sync": {
-        "en": "Local inspection",
-        "ru": "Локальный просмотр"
+        "en": "No sync; local analysis",
+        "ru": "Без синхронизации; локальный анализ"
       },
-      "license": "Apache-2.0",
+      "license": "MIT",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/simonw/sqlite-utils",
+      "source": "https://github.com/Onmaynec/Sqlite-index-rehearsal/blob/main/README.md",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T22:41:58+00:00"
+        "pushed_at": "2026-12-07T07:07:35+00:00"
       },
       "link_state": "ok"
     },
@@ -1819,6 +789,31 @@
       "github": {
         "archived": false,
         "pushed_at": "2024-07-22T08:57:47+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "sqlite-utils",
+      "name": "sqlite-utils",
+      "category": "developer-tools",
+      "url": "https://github.com/simonw/sqlite-utils",
+      "repo": "simonw/sqlite-utils",
+      "description": {
+        "en": "CLI and Python library for inspecting, importing and transforming SQLite data.",
+        "ru": "CLI и Python-библиотека для просмотра, импорта и преобразования данных SQLite."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Local inspection",
+        "ru": "Локальный просмотр"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/simonw/sqlite-utils",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-14T22:41:58+00:00"
       },
       "link_state": "ok"
     },
@@ -1873,152 +868,622 @@
       "link_state": "ok"
     },
     {
-      "id": "fieldpulse",
-      "name": "FieldPulse",
-      "category": "applications",
-      "url": "https://github.com/Onmaynec/FieldPulse",
-      "repo": "Onmaynec/FieldPulse",
+      "id": "dxos",
+      "name": "DXOS",
+      "category": "full-stack-frameworks",
+      "url": "https://github.com/dxos/dxos",
+      "repo": "dxos/dxos",
       "description": {
-        "en": "Field-service PWA for recording work, checklists and photos offline after assignments are loaded.",
-        "ru": "PWA для выездных работ: после загрузки заданий можно без сети заполнять чек-листы и прикладывать фото."
+        "en": "Decentralized app SDK with ECHO graph storage and collaboration.",
+        "ru": "SDK децентрализованных приложений с графовым хранилищем ECHO и совместной работой."
       },
-      "crdt": "no",
+      "crdt": "yes",
       "sync": {
-        "en": "IndexedDB queue; server sync with version conflict detection",
-        "ru": "Очередь IndexedDB; серверная синхронизация с выявлением конфликтов версий"
+        "en": "P2P / WebRTC",
+        "ru": "P2P / WebRTC"
+      },
+      "license": "FSL-1.1-Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://dxos.org/docs/echo/introduction/",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-20T23:47:22+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "evolu",
+      "name": "Evolu",
+      "category": "full-stack-frameworks",
+      "url": "https://github.com/evoluhq/evolu",
+      "repo": "evoluhq/evolu",
+      "description": {
+        "en": "SQLite data layer with encrypted change replication and self-hostable relays.",
+        "ru": "Слой данных на SQLite с шифрованной репликацией изменений и собственными ретрансляторами."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Encrypted relays",
+        "ru": "Шифрованные ретрансляторы"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://www.evolu.dev/docs/api-reference/common/local-first/Protocol",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-17T05:24:09+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "gun",
+      "name": "GUN",
+      "category": "full-stack-frameworks",
+      "url": "https://github.com/amark/gun",
+      "repo": "amark/gun",
+      "description": {
+        "en": "Decentralized graph data with offline persistence and modular identity/security tools.",
+        "ru": "Децентрализованный граф данных с офлайн-хранением и модулями идентификации и безопасности."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "P2P / relay peers",
+        "ru": "P2P / узлы-ретрансляторы"
+      },
+      "license": "Zlib OR MIT OR Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/amark/gun",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-12T02:59:28+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "instantdb",
+      "name": "Instant",
+      "category": "full-stack-frameworks",
+      "url": "https://github.com/instantdb/instant",
+      "repo": "instantdb/instant",
+      "description": {
+        "en": "Relational queries, offline caching, optimistic mutations, auth and presence.",
+        "ru": "Реляционные запросы, офлайн-кэширование, оптимистичные изменения, авторизация и presence."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "Client/server",
+        "ru": "Клиент/сервер"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/instantdb/instant",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-05T06:28:59+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "jazz",
+      "name": "Jazz",
+      "category": "full-stack-frameworks",
+      "url": "https://github.com/garden-co/jazz",
+      "repo": "garden-co/jazz",
+      "description": {
+        "en": "Relational data layer with an opt-in offline client and declarative permissions (2.0 beta).",
+        "ru": "Реляционный слой данных с подключаемым офлайн-клиентом и декларативными правами (2.0 beta)."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "Server reconciliation",
+        "ru": "Серверное согласование"
       },
       "license": "MIT",
       "stage": "beta",
       "status": "beta",
-      "source": "https://github.com/Onmaynec/FieldPulse/blob/main/README.md",
+      "source": "https://jazz.tools/docs/recipes/local-first/how-sync-works",
       "github": {
         "archived": false,
-        "pushed_at": "2026-11-28T22:35:08+00:00"
+        "pushed_at": "2026-12-20T13:40:11+00:00"
       },
       "link_state": "ok"
     },
     {
-      "id": "sqlite-index-rehearsal",
-      "name": "SQLite Index Rehearsal",
-      "category": "developer-tools",
-      "url": "https://github.com/Onmaynec/Sqlite-index-rehearsal",
-      "repo": "Onmaynec/Sqlite-index-rehearsal",
+      "id": "livestore",
+      "name": "LiveStore",
+      "category": "full-stack-frameworks",
+      "url": "https://github.com/livestorejs/livestore",
+      "repo": "livestorejs/livestore",
       "description": {
-        "en": "Benchmarks candidate SQLite indexes on local copies without modifying the original database.",
-        "ru": "Сравнивает варианты индексов SQLite на локальных копиях, не меняя исходную базу."
-      },
-      "crdt": "n/a",
-      "sync": {
-        "en": "No sync; local analysis",
-        "ru": "Без синхронизации; локальный анализ"
-      },
-      "license": "MIT",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/Onmaynec/Sqlite-index-rehearsal/blob/main/README.md",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-07T07:07:35+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "edgeatlas",
-      "name": "EdgeAtlas",
-      "category": "resources",
-      "url": "https://github.com/Onmaynec/Edge-Atlas",
-      "repo": "Onmaynec/Edge-Atlas",
-      "description": {
-        "en": "Reference corpus of engineering edge cases, with a downloadable searchable catalogue that runs without a server or internet access.",
-        "ru": "Корпус пограничных случаев для разработчиков. Скачиваемый каталог с поиском работает без сервера и интернета."
-      },
-      "crdt": "n/a",
-      "sync": {
-        "en": "Downloadable snapshots; no sync",
-        "ru": "Скачиваемые снимки; без синхронизации"
-      },
-      "license": "CC0-1.0 (corpus); MIT (code/docs)",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/Onmaynec/Edge-Atlas/blob/main/docs/ru/CATALOG.md",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-04T00:08:50+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "organic-maps",
-      "name": "Organic Maps",
-      "category": "applications",
-      "url": "https://github.com/organicmaps/organicmaps",
-      "repo": "organicmaps/organicmaps",
-      "description": {
-        "en": "Offline maps for Android and iOS: download regions in advance for search, routing, GPS navigation and track recording without a connection.",
-        "ru": "Карты для Android и iOS: после загрузки региона поиск, маршруты, GPS-навигация и запись треков работают без сети."
-      },
-      "crdt": "n/a",
-      "sync": {
-        "en": "Map downloads and updates; optional iCloud backup and sync on iOS",
-        "ru": "Загрузка и обновление карт; опциональные копирование и синхронизация через iCloud на iOS"
-      },
-      "license": "Apache-2.0 (code); separate map data terms",
-      "stage": "active",
-      "status": "active",
-      "source": "https://organicmaps.app/",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-20T22:27:01+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "kiwix-reader",
-      "name": "Kiwix Reader (Desktop)",
-      "category": "applications",
-      "url": "https://github.com/kiwix/kiwix-desktop",
-      "repo": "kiwix/kiwix-desktop",
-      "description": {
-        "en": "Offline reader for Windows and Linux that opens downloaded ZIM snapshots of Wikipedia and other web resources.",
-        "ru": "Офлайн-читалка для Windows и Linux: открывает заранее скачанные ZIM-снимки Википедии и других веб-ресурсов."
-      },
-      "crdt": "n/a",
-      "sync": {
-        "en": "Download or copy ZIM snapshots; no live sync",
-        "ru": "Загрузка или копирование ZIM-снимков; без непрерывной синхронизации"
-      },
-      "license": "GPL-3.0 (desktop client); content licenses vary",
-      "stage": "active",
-      "status": "active",
-      "source": "https://github.com/kiwix/kiwix-desktop#readme",
-      "github": {
-        "archived": false,
-        "pushed_at": "2026-12-20T16:37:33+00:00"
-      },
-      "link_state": "ok"
-    },
-    {
-      "id": "planispan",
-      "name": "Planispan",
-      "category": "applications",
-      "url": "https://github.com/planispan/planispan",
-      "repo": "planispan/planispan",
-      "description": {
-        "en": "Measure PDF plans and export quantity takeoffs offline. Projects are saved locally in the browser or desktop app.",
-        "ru": "Обмер чертежей в PDF и экспорт ведомостей объёмов работ без подключения к сети. Проекты хранятся локально в браузере или настольном приложении."
+        "en": "Reactive SQLite state built from a synchronized event log.",
+        "ru": "Реактивное состояние SQLite на основе синхронизируемого журнала событий."
       },
       "crdt": "no",
       "sync": {
-        "en": "No server sync. Transfer project files manually.",
-        "ru": "Без синхронизации с сервером. Файлы проектов переносятся вручную."
+        "en": "Event log / provider",
+        "ru": "Журнал событий / провайдер"
+      },
+      "license": "Apache-2.0",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://github.com/livestorejs/livestore",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-25T12:18:26+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "nextgraph",
+      "name": "NextGraph",
+      "category": "full-stack-frameworks",
+      "url": "https://github.com/nextgraph-org/nextgraph-rs",
+      "repo": "nextgraph-org/nextgraph-rs",
+      "description": {
+        "en": "Encrypted P2P framework for RDF, rich text and structured documents; GitHub mirror.",
+        "ru": "Шифрованный P2P-фреймворк для RDF, форматированного текста и документов; зеркало GitHub."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "P2P / brokers",
+        "ru": "P2P / брокеры"
+      },
+      "license": "MIT OR Apache-2.0",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://github.com/nextgraph-org/nextgraph-rs",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-20T04:25:55+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "pulsify",
+      "name": "Pulsify",
+      "category": "full-stack-frameworks",
+      "url": "https://github.com/Gin-Quin/pulsify",
+      "repo": "Gin-Quin/pulsify",
+      "description": {
+        "en": "Typed local-first documents with schema-defined CRDT merging and offline persistence for TypeScript apps.",
+        "ru": "Типизированные local-first документы со схемой, CRDT-слиянием и офлайн-хранением для приложений на TypeScript."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "WebSocket client/server; self-hosted PostgreSQL or SQLite relay, or hosted cloud",
+        "ru": "WebSocket клиент/сервер; собственный ретранслятор PostgreSQL или SQLite либо облачный сервис"
+      },
+      "license": "Apache-2.0",
+      "stage": "early",
+      "status": "active",
+      "source": "https://github.com/Gin-Quin/pulsify/blob/main/LICENSE",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-21T00:00:00+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "verdant",
+      "name": "Verdant",
+      "category": "full-stack-frameworks",
+      "url": "https://github.com/a-type/verdant",
+      "repo": "a-type/verdant",
+      "description": {
+        "en": "IndexedDB-backed, typed documents with an optional sync server and presence.",
+        "ru": "Типизированные документы в IndexedDB, опциональный сервер синхронизации и presence."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "HTTP / WebSocket",
+        "ru": "HTTP / WebSocket"
+      },
+      "license": "MIT",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://verdant.dev/docs/local-storage/entities",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-11T04:27:10+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "pouchdb",
+      "name": "Apache PouchDB",
+      "category": "local-databases",
+      "url": "https://github.com/apache/pouchdb",
+      "repo": "apache/pouchdb",
+      "description": {
+        "en": "Browser-friendly document database implementing CouchDB replication.",
+        "ru": "Документная БД для браузера, совместимая с протоколом репликации CouchDB."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "CouchDB replication",
+        "ru": "Репликация CouchDB"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://pouchdb.com/guides/conflicts.html",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-12T09:39:06+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "dexie",
+      "name": "Dexie.js",
+      "category": "local-databases",
+      "url": "https://github.com/dexie/Dexie.js",
+      "repo": "dexie/Dexie.js",
+      "description": {
+        "en": "IndexedDB wrapper with live queries and optional Dexie Cloud synchronization.",
+        "ru": "Обёртка IndexedDB с реактивными запросами; синхронизация через опциональный Dexie Cloud."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Optional Dexie Cloud",
+        "ru": "Опциональный Dexie Cloud"
+      },
+      "license": "Apache-2.0 (library)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/dexie/Dexie.js",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-18T10:06:50+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "fireproof",
+      "name": "Fireproof",
+      "category": "local-databases",
+      "url": "https://github.com/fireproof-storage/fireproof",
+      "repo": "fireproof-storage/fireproof",
+      "description": {
+        "en": "Embedded document ledger with Merkle CRDTs and encrypted content-addressed sync.",
+        "ru": "Встраиваемая документная БД с Merkle CRDT и шифрованной контентно-адресуемой синхронизацией."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Storage gateways",
+        "ru": "Шлюзы хранилищ"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://use-fireproof.com/docs/architecture/core/",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-18T13:07:36+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "forgedb",
+      "name": "ForgeDB",
+      "category": "local-databases",
+      "url": "https://github.com/Onmaynec/ForgeDB",
+      "repo": "Onmaynec/ForgeDB",
+      "description": {
+        "en": "Embedded Rust key-value store with transactions, write-ahead logging and crash recovery.",
+        "ru": "Встраиваемое key-value хранилище на Rust с транзакциями, журналом записи и восстановлением после сбоев."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "No built-in sync",
+        "ru": "Нет встроенной синхронизации"
       },
       "license": "MIT",
       "stage": "active",
       "status": "active",
-      "source": "https://github.com/planispan/planispan#readme",
+      "source": "https://github.com/Onmaynec/ForgeDB#readme",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-21T00:26:33+00:00"
+        "pushed_at": "2026-12-21T00:52:50+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "orbitdb",
+      "name": "OrbitDB",
+      "category": "local-databases",
+      "url": "https://github.com/orbitdb/orbitdb",
+      "repo": "orbitdb/orbitdb",
+      "description": {
+        "en": "Peer-replicated event logs, documents and key-value stores on Merkle-CRDTs.",
+        "ru": "Распределённые журналы, документы и key-value хранилища на Merkle CRDT."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "IPFS / libp2p",
+        "ru": "IPFS / libp2p"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/orbitdb/orbitdb",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-19T12:53:02+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "pglite",
+      "name": "PGlite",
+      "category": "local-databases",
+      "url": "https://github.com/electric-sql/pglite",
+      "repo": "electric-sql/pglite",
+      "description": {
+        "en": "PostgreSQL compiled to WebAssembly, with optional durable storage and live queries.",
+        "ru": "PostgreSQL в WebAssembly с опциональным постоянным хранилищем и реактивными запросами."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Optional Electric read sync",
+        "ru": "Опциональная доставка чтений Electric"
+      },
+      "license": "Apache-2.0 (wrapper)",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://pglite.dev/docs/sync",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-18T11:40:34+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "realm-js",
+      "name": "Realm JS (community)",
+      "category": "local-databases",
+      "url": "https://github.com/realm/realm-js/tree/community",
+      "repo": "realm/realm-js",
+      "description": {
+        "en": "On-device object database for JS/TS; community build excludes deprecated Atlas Device Sync.",
+        "ru": "Локальная объектная БД для JS/TS; community-сборка не включает прекращённый Atlas Device Sync."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None in community build",
+        "ru": "Нет в community-сборке"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/realm/realm-js/tree/community",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-18T21:00:12+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "sqlite",
+      "name": "SQLite",
+      "category": "local-databases",
+      "url": "https://sqlite.org/",
+      "repo": "sqlite/sqlite",
+      "description": {
+        "en": "Embedded SQL engine and application file format; no built-in runtime replication.",
+        "ru": "Встраиваемый SQL-движок и формат файлов приложения; без встроенной сетевой репликации."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "None; application-defined",
+        "ru": "Нет; реализуется приложением"
+      },
+      "license": "Public domain",
+      "stage": "active",
+      "status": "active",
+      "source": "https://sqlite.org/copyright.html",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-20T19:54:18+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "tinybase",
+      "name": "TinyBase",
+      "category": "local-databases",
+      "url": "https://github.com/tinyplex/tinybase",
+      "repo": "tinyplex/tinybase",
+      "description": {
+        "en": "Reactive key-value/table store with MergeableStore CRDT and persistence adapters.",
+        "ru": "Реактивное хранилище таблиц и ключей с CRDT MergeableStore и адаптерами сохранения."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Synchronizers / adapters",
+        "ru": "Синхронизаторы / адаптеры"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://tinybase.org/guides/synchronization/using-a-mergeablestore/",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-06T01:15:05+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "watermelondb",
+      "name": "WatermelonDB",
+      "category": "local-databases",
+      "url": "https://github.com/Nozbe/WatermelonDB",
+      "repo": "Nozbe/WatermelonDB",
+      "description": {
+        "en": "Reactive SQLite-oriented database for React and React Native; bring your own sync backend.",
+        "ru": "Реактивная БД на основе SQLite для React и React Native; нужен собственный сервер синхронизации."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Push/pull API",
+        "ru": "Push/pull API"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://watermelondb.dev/docs/Sync/Intro",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-09-16T12:21:16+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "briar",
+      "name": "Briar",
+      "category": "p2p-networking",
+      "url": "https://code.briarproject.org/briar/briar",
+      "description": {
+        "en": "Android messenger that exchanges messages directly over Bluetooth or Wi-Fi nearby and uses Tor when online.",
+        "ru": "Мессенджер для Android: поблизости передаёт сообщения по Bluetooth или Wi-Fi, через интернет использует Tor."
+      },
+      "crdt": "unknown",
+      "sync": {
+        "en": "Peer-to-peer via Bluetooth, Wi-Fi or Tor",
+        "ru": "Напрямую через Bluetooth, Wi-Fi или Tor"
+      },
+      "license": "GPL-3.0-only",
+      "stage": "active",
+      "status": "active",
+      "source": "https://briarproject.org/manual/",
+      "link_state": "ok"
+    },
+    {
+      "id": "hypercore",
+      "name": "Hypercore",
+      "category": "p2p-networking",
+      "url": "https://github.com/holepunchto/hypercore",
+      "repo": "holepunchto/hypercore",
+      "description": {
+        "en": "Replicable, signed append-only logs.",
+        "ru": "Реплицируемые подписанные журналы с добавлением в конец."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Log replication",
+        "ru": "Репликация журнала"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/holepunchto/hypercore",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-18T20:54:03+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "hyperswarm",
+      "name": "Hyperswarm",
+      "category": "p2p-networking",
+      "url": "https://github.com/holepunchto/hyperswarm",
+      "repo": "holepunchto/hyperswarm",
+      "description": {
+        "en": "Peer discovery and encrypted connections using a DHT.",
+        "ru": "Поиск узлов и шифрованные соединения через DHT."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "P2P transport",
+        "ru": "P2P-транспорт"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/holepunchto/hyperswarm",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-09-22T16:37:34+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "iroh",
+      "name": "Iroh",
+      "category": "p2p-networking",
+      "url": "https://github.com/n0-computer/iroh",
+      "repo": "n0-computer/iroh",
+      "description": {
+        "en": "QUIC connections addressed by public keys, with NAT traversal.",
+        "ru": "QUIC-соединения по публичным ключам с обходом NAT."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Direct / relay",
+        "ru": "Прямое / ретранслятор"
+      },
+      "license": "MIT OR Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/n0-computer/iroh",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-17T13:05:21+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "libp2p",
+      "name": "js-libp2p",
+      "category": "p2p-networking",
+      "url": "https://github.com/libp2p/js-libp2p",
+      "repo": "libp2p/js-libp2p",
+      "description": {
+        "en": "Composable transports, peer discovery and stream multiplexing.",
+        "ru": "Комбинируемые транспорты, поиск узлов и мультиплексирование потоков."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "P2P transport",
+        "ru": "P2P-транспорт"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/libp2p/js-libp2p",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-20T20:54:33+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "kubo",
+      "name": "Kubo (IPFS)",
+      "category": "p2p-networking",
+      "url": "https://github.com/ipfs/kubo",
+      "repo": "ipfs/kubo",
+      "description": {
+        "en": "Go IPFS node for exchanging content-addressed blocks.",
+        "ru": "IPFS-узел на Go для обмена контентно-адресуемыми блоками."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "P2P / Bitswap",
+        "ru": "P2P / Bitswap"
+      },
+      "license": "MIT OR Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/ipfs/kubo",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-01T21:50:34+00:00"
       },
       "link_state": "ok"
     },
@@ -2048,23 +1513,303 @@
       "link_state": "ok"
     },
     {
-      "id": "briar",
-      "name": "Briar",
+      "id": "nostr",
+      "name": "Nostr NIPs",
       "category": "p2p-networking",
-      "url": "https://code.briarproject.org/briar/briar",
+      "url": "https://github.com/nostr-protocol/nips",
+      "repo": "nostr-protocol/nips",
       "description": {
-        "en": "Android messenger that exchanges messages directly over Bluetooth or Wi-Fi nearby and uses Tor when online.",
-        "ru": "Мессенджер для Android: поблизости передаёт сообщения по Bluetooth или Wi-Fi, через интернет использует Tor."
+        "en": "Specifications for signed events shared via relays.",
+        "ru": "Спецификации подписанных событий, передаваемых через ретрансляторы."
       },
-      "crdt": "unknown",
+      "crdt": "n/a",
       "sync": {
-        "en": "Peer-to-peer via Bluetooth, Wi-Fi or Tor",
-        "ru": "Напрямую через Bluetooth, Wi-Fi или Tor"
+        "en": "Client / relay",
+        "ru": "Клиент / ретранслятор"
       },
-      "license": "GPL-3.0-only",
+      "license": "Public domain",
       "stage": "active",
       "status": "active",
-      "source": "https://briarproject.org/manual/",
+      "source": "https://github.com/nostr-protocol/nips/blob/master/01.md",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-16T19:09:51+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "peerjs",
+      "name": "PeerJS",
+      "category": "p2p-networking",
+      "url": "https://github.com/peers/peerjs",
+      "repo": "peers/peerjs",
+      "description": {
+        "en": "A simpler WebRTC API for data and media connections.",
+        "ru": "Упрощённый API WebRTC для передачи данных и медиа."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "WebRTC / signaling",
+        "ru": "WebRTC / сигнализация"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/peers/peerjs",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-02-27T00:49:47+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "webtorrent",
+      "name": "WebTorrent",
+      "category": "p2p-networking",
+      "url": "https://github.com/webtorrent/webtorrent",
+      "repo": "webtorrent/webtorrent",
+      "description": {
+        "en": "BitTorrent for browsers (WebRTC) and Node.js.",
+        "ru": "BitTorrent для браузеров (WebRTC) и Node.js."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "P2P file transfer",
+        "ru": "P2P-передача файлов"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/webtorrent/webtorrent",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-19T19:46:29+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "y-webrtc",
+      "name": "y-webrtc",
+      "category": "p2p-networking",
+      "url": "https://github.com/yjs/y-webrtc",
+      "repo": "yjs/y-webrtc",
+      "description": {
+        "en": "Connects Yjs documents over WebRTC; needs signaling.",
+        "ru": "Соединяет документы Yjs по WebRTC; нужна сигнализация."
+      },
+      "crdt": "optional",
+      "sync": {
+        "en": "WebRTC peers",
+        "ru": "WebRTC-узлы"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "stale",
+      "source": "https://github.com/yjs/y-webrtc",
+      "github": {
+        "archived": false,
+        "pushed_at": "2024-04-28T12:26:31+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "edgeatlas",
+      "name": "EdgeAtlas",
+      "category": "resources",
+      "url": "https://github.com/Onmaynec/Edge-Atlas",
+      "repo": "Onmaynec/Edge-Atlas",
+      "description": {
+        "en": "Reference corpus of engineering edge cases, with a downloadable searchable catalogue that runs without a server or internet access.",
+        "ru": "Корпус пограничных случаев для разработчиков. Скачиваемый каталог с поиском работает без сервера и интернета."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "Downloadable snapshots; no sync",
+        "ru": "Скачиваемые снимки; без синхронизации"
+      },
+      "license": "CC0-1.0 (corpus); MIT (code/docs)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/Onmaynec/Edge-Atlas/blob/main/docs/ru/CATALOG.md",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-04T00:08:50+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "absurd-sql",
+      "name": "absurd-sql",
+      "category": "storage-persistence",
+      "url": "https://github.com/jlongster/absurd-sql",
+      "repo": "jlongster/absurd-sql",
+      "description": {
+        "en": "Stores SQLite database blocks in IndexedDB.",
+        "ru": "Хранит блоки базы SQLite в IndexedDB."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Local only",
+        "ru": "Только локально"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "stale",
+      "source": "https://github.com/jlongster/absurd-sql",
+      "github": {
+        "archived": false,
+        "pushed_at": "2023-08-06T03:06:36+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "idb",
+      "name": "idb",
+      "category": "storage-persistence",
+      "url": "https://github.com/jakearchibald/idb",
+      "repo": "jakearchibald/idb",
+      "description": {
+        "en": "Promise-based IndexedDB API with TypeScript support.",
+        "ru": "API IndexedDB на промисах с поддержкой TypeScript."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Local only",
+        "ru": "Только локально"
+      },
+      "license": "ISC",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/jakearchibald/idb",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-10-06T08:17:37+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "idb-keyval",
+      "name": "idb-keyval",
+      "category": "storage-persistence",
+      "url": "https://github.com/jakearchibald/idb-keyval",
+      "repo": "jakearchibald/idb-keyval",
+      "description": {
+        "en": "Small async key-value store backed by IndexedDB.",
+        "ru": "Небольшое асинхронное key-value хранилище на IndexedDB."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Local only",
+        "ru": "Только локально"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/jakearchibald/idb-keyval",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-07-08T10:34:33+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "level",
+      "name": "Level",
+      "category": "storage-persistence",
+      "url": "https://github.com/Level/level",
+      "repo": "Level/level",
+      "description": {
+        "en": "Ordered key-value interface for Node.js and browsers.",
+        "ru": "Упорядоченное key-value хранилище для Node.js и браузеров."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Local only",
+        "ru": "Только локально"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/Level/level",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-05-02T00:40:26+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "lightning-fs",
+      "name": "LightningFS",
+      "category": "storage-persistence",
+      "url": "https://github.com/isomorphic-git/lightning-fs",
+      "repo": "isomorphic-git/lightning-fs",
+      "description": {
+        "en": "Browser filesystem backed by IndexedDB; useful with isomorphic-git.",
+        "ru": "Файловая система браузера на IndexedDB, полезна с isomorphic-git."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Local only",
+        "ru": "Только локально"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/isomorphic-git/lightning-fs",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-10-31T10:08:33+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "localforage",
+      "name": "localForage",
+      "category": "storage-persistence",
+      "url": "https://github.com/localForage/localForage",
+      "repo": "localForage/localForage",
+      "description": {
+        "en": "Async browser storage with fallbacks to older APIs.",
+        "ru": "Асинхронное хранилище браузера с запасными API."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Local only",
+        "ru": "Только локально"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "stale",
+      "source": "https://github.com/localForage/localForage",
+      "github": {
+        "archived": false,
+        "pushed_at": "2024-07-30T20:27:14+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "mmkv",
+      "name": "MMKV",
+      "category": "storage-persistence",
+      "url": "https://github.com/Tencent/MMKV",
+      "repo": "Tencent/MMKV",
+      "description": {
+        "en": "Memory-mapped key-value storage for mobile and other native platforms.",
+        "ru": "Key-value хранилище на mmap для мобильных и других нативных платформ."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Local only",
+        "ru": "Только локально"
+      },
+      "license": "BSD-3-Clause",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/Tencent/MMKV",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-18T07:09:05+00:00"
+      },
       "link_state": "ok"
     },
     {
@@ -2089,6 +1834,306 @@
       "github": {
         "archived": false,
         "pushed_at": "2026-12-08T18:33:35+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "sql-js",
+      "name": "sql.js",
+      "category": "storage-persistence",
+      "url": "https://github.com/sql-js/sql.js",
+      "repo": "sql-js/sql.js",
+      "description": {
+        "en": "In-memory SQLite compiled to WASM; import/export database bytes.",
+        "ru": "SQLite в памяти через WASM; импорт и экспорт файла базы."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Manual export",
+        "ru": "Ручной экспорт"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/sql-js/sql.js",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-30T16:34:25+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "sqlocal",
+      "name": "SQLocal",
+      "category": "storage-persistence",
+      "url": "https://github.com/DallasHoff/sqlocal",
+      "repo": "DallasHoff/sqlocal",
+      "description": {
+        "en": "SQLite in a web worker, persisted to OPFS.",
+        "ru": "SQLite в веб-воркере с сохранением в OPFS."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Local / cross-tab",
+        "ru": "Локально / между вкладками"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://sqlocal.dev/guide/introduction",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-09-12T05:44:43+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "wa-sqlite",
+      "name": "wa-sqlite",
+      "category": "storage-persistence",
+      "url": "https://github.com/rhashimoto/wa-sqlite",
+      "repo": "rhashimoto/wa-sqlite",
+      "description": {
+        "en": "SQLite WASM with JavaScript VFS options for browser persistence.",
+        "ru": "SQLite WASM с JavaScript VFS для хранения в браузере."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Local only",
+        "ru": "Только локально"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/rhashimoto/wa-sqlite",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-11-18T20:43:53+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "zenfs",
+      "name": "ZenFS",
+      "category": "storage-persistence",
+      "url": "https://github.com/zen-fs/core",
+      "repo": "zen-fs/core",
+      "description": {
+        "en": "Node-style filesystem with pluggable backends, including browser adapters.",
+        "ru": "Файловая система в стиле Node.js со сменными бэкендами, включая браузер."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Backend-dependent",
+        "ru": "Зависит от бэкенда"
+      },
+      "license": "LGPL-3.0-or-later",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/zen-fs/core",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-14T16:44:56+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "couchdb",
+      "name": "Apache CouchDB",
+      "category": "sync-engines",
+      "url": "https://github.com/apache/couchdb",
+      "repo": "apache/couchdb",
+      "description": {
+        "en": "JSON document database with multi-primary replication.",
+        "ru": "Документная JSON-БД с репликацией между независимыми узлами."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "HTTP replication",
+        "ru": "HTTP-репликация"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/apache/couchdb",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-19T21:49:49+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "sync-gateway",
+      "name": "Couchbase Sync Gateway",
+      "category": "sync-engines",
+      "url": "https://github.com/couchbase/sync_gateway",
+      "repo": "couchbase/sync_gateway",
+      "description": {
+        "en": "Synchronization and access control for Couchbase Lite clients.",
+        "ru": "Синхронизация и управление доступом для клиентов Couchbase Lite."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Client/server",
+        "ru": "Клиент/сервер"
+      },
+      "license": "Mixed incl. BUSL-1.1",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/couchbase/sync_gateway/blob/main/LICENSE",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-18T17:09:19+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "cr-sqlite",
+      "name": "cr-sqlite",
+      "category": "sync-engines",
+      "url": "https://github.com/vlcn-io/cr-sqlite",
+      "repo": "vlcn-io/cr-sqlite",
+      "description": {
+        "en": "Extends SQLite with convergent multi-writer tables.",
+        "ru": "Расширяет SQLite реплицируемыми таблицами для нескольких авторов."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "Transport separate",
+        "ru": "Транспорт отдельно"
+      },
+      "license": "MIT",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/vlcn-io/cr-sqlite",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-08-10T10:55:49+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "electric",
+      "name": "Electric",
+      "category": "sync-engines",
+      "url": "https://github.com/neondatabase/electric",
+      "repo": "neondatabase/electric",
+      "description": {
+        "en": "Streams subsets of Postgres data into clients; read-path only.",
+        "ru": "Передаёт подмножества данных Postgres клиентам; только чтение."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Server → client (HTTP)",
+        "ru": "Сервер → клиент (HTTP)"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://electric.ax/docs/sync/",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-16T20:30:08+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "powersync",
+      "name": "PowerSync",
+      "category": "sync-engines",
+      "url": "https://github.com/powersync-ja/powersync-service",
+      "repo": "powersync-ja/powersync-service",
+      "description": {
+        "en": "Backend-to-SQLite sync with a client upload queue.",
+        "ru": "Синхронизация серверной БД с SQLite и клиентская очередь записи."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Server + client uploads",
+        "ru": "Сервер + очередь записи"
+      },
+      "license": "Apache-2.0 (service)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/powersync-ja/powersync-service",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-21T00:35:34+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "rxdb",
+      "name": "RxDB",
+      "category": "sync-engines",
+      "url": "https://github.com/pubkey/rxdb",
+      "repo": "pubkey/rxdb",
+      "description": {
+        "en": "Reactive client database with adaptable push/pull replication.",
+        "ru": "Реактивная клиентская БД с настраиваемой push/pull-репликацией."
+      },
+      "crdt": "optional",
+      "sync": {
+        "en": "Custom backend / plugins",
+        "ru": "Свой сервер / плагины"
+      },
+      "license": "Apache-2.0 (core)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://rxdb.info/replication.html",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-20T14:41:18+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "triplit",
+      "name": "Triplit",
+      "category": "sync-engines",
+      "url": "https://github.com/aspen-cloud/triplit",
+      "repo": "aspen-cloud/triplit",
+      "description": {
+        "en": "Full-stack database with subscriptions and field-level merging.",
+        "ru": "Общая база для сервера и клиента с подписками и слиянием полей."
+      },
+      "crdt": "yes",
+      "sync": {
+        "en": "WebSocket client/server",
+        "ru": "WebSocket, клиент/сервер"
+      },
+      "license": "AGPL-3.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/aspen-cloud/triplit",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-01-19T12:33:40+00:00"
+      },
+      "link_state": "ok"
+    },
+    {
+      "id": "zero",
+      "name": "Zero",
+      "category": "sync-engines",
+      "url": "https://github.com/rocicorp/mono",
+      "repo": "rocicorp/mono",
+      "description": {
+        "en": "Reactive queries and server reconciliation; offline reads only after disconnect.",
+        "ru": "Реактивные запросы и серверное согласование; после отключения только чтение."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Server reconciliation",
+        "ru": "Серверное согласование"
+      },
+      "license": "Apache-2.0 (repo)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://zero.rocicorp.dev/docs/connection",
+      "github": {
+        "archived": false,
+        "pushed_at": "2026-12-19T04:38:57+00:00"
       },
       "link_state": "ok"
     }
