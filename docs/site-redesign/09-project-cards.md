@@ -23,6 +23,10 @@ External destinations are restricted to HTTP(S) URLs. Evidence links are omitted
 
 This stage changes project-card presentation and reuses it on category detail pages. Catalogue layout, category index design, project detail pages, comparison and collection workflows remain assigned to their later stages.
 
+## Integration cleanup
+
+During integration, the homepage script was found to contain literal escaped line-break sequences between JavaScript statements. These were normalized to actual line breaks so the script remains parseable; no discovery behaviour or selectors were changed.
+
 ## Validation status
 
 Markup and existing JavaScript selectors were reviewed against the current branch. Automated Astro build, browser interaction checks, responsive screenshots and accessibility verification remain scheduled for stage 19.
