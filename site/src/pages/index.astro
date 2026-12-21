@@ -19,8 +19,8 @@ const safe = (url:string) => {try {const u=new URL(url);return ['http:','https:'
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="description" content="A curated bilingual catalogue of local-first and offline-first software. Explore databases, sync engines, CRDTs and applications." />
-<meta name="theme-color" content="#101613" />
-<title>Awesome Local-First — Explore the ecosystem</title>
+<meta name="theme-color" content="#f2f1eb" />
+<title>Awesome Local-First — The local-first field guide</title>
 <meta property="og:title" content="Awesome Local-First"/><meta property="og:description" content="Discover local-first and offline-first software."/><meta property="og:type" content="website"/><meta property="og:url" content={Astro.url.href}/><link rel="sitemap" href={base+"/sitemap.xml"}/>
 <link rel="canonical" href={'https://onmaynec.github.io'+base+'/'} />
 <link rel="icon" href={base+'/favicon.svg'} type="image/svg+xml" />
@@ -28,29 +28,41 @@ const safe = (url:string) => {try {const u=new URL(url);return ['http:','https:'
 <body>
 <a class="skip" href="#catalogue" data-en="Skip to catalogue" data-ru="К каталогу">Skip to catalogue</a>
 <header class="top"><div class="shell top-inner">
-<a class="brand" href={base+'/'}><span class="mark" aria-hidden="true">◇</span> Awesome<span class="accent">Local-First</span></a>
+<a class="brand" href={base+'/'}><span class="mark" aria-hidden="true">◈</span> Awesome<span class="accent">Local-First</span></a>
 <nav aria-label="Site navigation"><a href="#catalogue" data-en="Catalogue" data-ru="Каталог">Catalogue</a><a href={base+"/categories/"} data-en="Categories" data-ru="Категории">Categories</a><a href={base+'/compare/'} data-en="Comparison" data-ru="Сравнение">Comparison</a><a href={base+'/collections/'} data-en="Collections" data-ru="Коллекции">Collections</a><a href={repo}>GitHub ↗</a></nav>
 <div class="tools"><button id="language" type="button" aria-label="Switch language">RU</button><button id="theme" type="button" aria-label="Switch theme">☼</button></div>
 </div></header>
 <main class="shell"><OfflineStatus/>
 <section class="hero">
-<div class="eyebrow"><span class="dot"></span><span data-en="THE LOCAL-FIRST ECOSYSTEM" data-ru="ЭКОСИСТЕМА LOCAL-FIRST">THE LOCAL-FIRST ECOSYSTEM</span></div>
-<h1><span data-en="Your data." data-ru="Твои данные.">Your data.</span><br/><span class="accent" data-en="Your control." data-ru="Твой контроль.">Your control.</span></h1>
-<p data-en="Discover software that keeps data useful on the device. Explore the tools, compare their trade-offs and build for a world that isn't always online." data-ru="Открой инструменты, которые сохраняют данные доступными на устройстве. Изучи технологии и создавай приложения для мира, где интернет есть не всегда.">Discover software that keeps data useful on the device. Explore the tools, compare their trade-offs and build for a world that isn't always online.</p>
-<div class="actions"><a class="primary" href="#catalogue" data-en="Explore catalogue ↓" data-ru="Открыть каталог ↓">Explore catalogue ↓</a><a class="secondary" href={repo+'/issues/new'} data-en="Suggest a project ↗" data-ru="Предложить проект ↗">Suggest a project ↗</a></div>
-<div class="stats"><div><strong>{entries.length}</strong><span data-en="Curated entries" data-ru="Записей">Curated entries</span></div><div><strong>{categories.length}</strong><span data-en="Categories" data-ru="Категорий">Categories</span></div><div><strong>{activeCount}</strong><span data-en="Active entries" data-ru="Активных записей">Active entries</span></div></div>
+<div class="hero-copy">
+  <div class="eyebrow"><span class="dot"></span><span data-en="AN OPEN FIELD GUIDE TO LOCAL-FIRST SOFTWARE" data-ru="ПУТЕВОДИТЕЛЬ ПО LOCAL-FIRST ЭКОСИСТЕМЕ">AN OPEN FIELD GUIDE TO LOCAL-FIRST SOFTWARE</span></div>
+  <h1><span data-en="Software that" data-ru="Программы,">Software that</span><br/><span class="accent" data-en="starts with you." data-ru="которые начинаются с тебя.">starts with you.</span></h1>
+  <p data-en="A curated map of tools built around your device, your data and your right to work without a connection. Find the building blocks for resilient software." data-ru="Карта инструментов, построенных вокруг твоего устройства, твоих данных и возможности работать без подключения. Найди основу для устойчивых приложений.">A curated map of tools built around your device, your data and your right to work without a connection. Find the building blocks for resilient software.</p>
+  <div class="actions"><a class="primary" href="#catalogue" data-en="Explore the directory ↓" data-ru="Открыть каталог ↓">Explore the directory ↓</a><a class="text-link" href={repo+'/issues/new'} data-en="Submit a project ↗" data-ru="Предложить проект ↗">Submit a project ↗</a></div>
+  <div class="hero-proof"><span class="proof-line"></span><span data-en="Independent · Open source · Community-curated" data-ru="Независимый · Открытый код · Подборка сообщества">Independent · Open source · Community-curated</span></div>
+</div>
 <div class="hero-art" aria-hidden="true">
-  <div class="hero-art-grid"></div>
-  <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-  <div class="core"><span class="core-mark">◇</span><span class="core-label">LOCAL FIRST</span></div>
-  <span class="orbit-node node-device">DEVICE <b>●</b></span>
-  <span class="orbit-node node-data">YOUR DATA <b>↗</b></span>
-  <span class="orbit-node node-sync">SYNC <b>⇄</b></span>
-  <span class="orbit-caption">OFFLINE BY DEFAULT · OPEN BY DESIGN</span>
+  <div class="art-topline"><span>FIELD NOTES / 001</span><span>LOCAL-FIRST SYSTEMS</span></div>
+  <div class="art-canvas">
+    <div class="art-grid"></div>
+    <div class="art-ring ring-a"></div><div class="art-ring ring-b"></div><div class="art-ring ring-c"></div>
+    <div class="art-axis axis-x"></div><div class="art-axis axis-y"></div>
+    <div class="art-center"><span class="center-symbol">◈</span><span>YOUR DEVICE</span></div>
+    <div class="art-node node-a"><i></i><span>LOCAL DATA</span></div>
+    <div class="art-node node-b"><i></i><span>SYNC LATER</span></div>
+    <div class="art-node node-c"><i></i><span>YOU CONTROL</span></div>
+    <span class="art-coordinate coord-a">51° 30' N</span><span class="art-coordinate coord-b">00° 07' W</span>
+  </div>
+  <div class="art-bottomline"><span>OFFLINE IS A FEATURE</span><span class="art-index">01 — 04</span></div>
+</div>
+<div class="stats">
+  <div><strong>{entries.length}</strong><span data-en="Projects mapped" data-ru="Проектов в каталоге">Projects mapped</span></div>
+  <div><strong>{categories.length}</strong><span data-en="Technology fields" data-ru="Технологических направлений">Technology fields</span></div>
+  <div><strong>{activeCount}</strong><span data-en="Actively maintained" data-ru="Активно развиваются">Actively maintained</span></div>
 </div>
 </section>
 <section id="catalogue" class="catalogue">
-<div class="section-head"><div><p class="kicker" data-en="DISCOVER" data-ru="ИССЛЕДУЙ">DISCOVER</p><h2 data-en="Explore the catalogue" data-ru="Каталог технологий">Explore the catalogue</h2></div><span id="results" aria-live="polite">{entries.length} / {entries.length}</span></div>
+<div class="section-head"><div><p class="kicker" data-en="THE DIRECTORY" data-ru="СПРАВОЧНИК">THE DIRECTORY</p><h2 data-en="Find your building blocks." data-ru="Найди нужные инструменты.">Find your building blocks.</h2><p class="section-intro" data-en="Explore the landscape. Filter by what matters. Compare the trade-offs." data-ru="Исследуй экосистему. Настрой фильтры. Сравни особенности.">Explore the landscape. Filter by what matters. Compare the trade-offs.</p></div><span id="results" aria-live="polite">{entries.length} / {entries.length}</span></div>
 <div class="category-shortcuts"><a href={base+'/categories/'} class="secondary" data-en="Browse all categories →" data-ru="Все категории →">Browse all categories →</a>{categories.map(c=><a href={base+'/categories/'+c.id+'/'}><span data-en={c.en} data-ru={c.ru}>{c.en}</span> <small>{entries.filter(e=>e.category===c.id).length}</small></a>)}</div>
 <div class="filters" role="search">
 <label class="search"><span data-en="Search" data-ru="Поиск">Search</span><input id="search" type="search" maxlength="300" placeholder="Name, description, technology…" autocomplete="off"/></label>
@@ -76,9 +88,9 @@ const safe = (url:string) => {try {const u=new URL(url);return ['http:','https:'
 </article>);})}
 </div>
 </section>
-<aside class="note"><h2 data-en="Built for open discovery." data-ru="Открытый каталог.">Built for open discovery.</h2><p data-en="Status is a maintenance signal, not a quality rating. Sync metadata is not a guarantee of full offline operation. Every entry links to its evidence." data-ru="Статус отражает активность, а не качество. Модель синхронизации не гарантирует полноценную офлайн-работу. Каждая запись ссылается на источник.">Status is a maintenance signal, not a quality rating. Sync metadata is not a guarantee of full offline operation. Every entry links to its evidence.</p><a href={repo+'/blob/main/CONTRIBUTING.md'} data-en="How to contribute ↗" data-ru="Как помочь проекту ↗">How to contribute ↗</a></aside>
+<aside class="note"><div><p class="kicker" data-en="A LIVING REFERENCE" data-ru="ЖИВОЙ СПРАВОЧНИК">A LIVING REFERENCE</p><h2 data-en="Built in the open. Better together." data-ru="Открытый проект. Сильнее вместе.">Built in the open. Better together.</h2><p data-en="This directory is a work in progress. Status describes maintenance, not quality; sync metadata is not a promise of complete offline behaviour. Every entry points to its evidence." data-ru="Каталог постоянно развивается. Статус показывает активность, а не качество; данные о синхронизации не гарантируют полной офлайн-работы. У каждой записи есть источник.">This directory is a work in progress. Status describes maintenance, not quality; sync metadata is not a promise of complete offline behaviour. Every entry points to its evidence.</p></div><a class="primary" href={repo+'/blob/main/CONTRIBUTING.md'} data-en="Help shape the directory ↗" data-ru="Помочь развитию каталога ↗">Help shape the directory ↗</a></aside>
 </main>
-<footer class="shell footer"><span>Awesome Local-First · v0.4.0 · CC0</span><a href={repo}>Onmaynec / GitHub ↗</a></footer>
+<footer class="shell footer"><div><span class="footer-mark">◈</span><span>AWESOME LOCAL-FIRST</span><small>AN OPEN FIELD GUIDE · CC0</small></div><a href={repo}>SOURCE ON GITHUB ↗</a></footer>
 <script>
 import catalogue from '../../../data/entries.json';
 import {readFilters,filterParams,csvCatalogue} from '../lib/publish.mjs';
