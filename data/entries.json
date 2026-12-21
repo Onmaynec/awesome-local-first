@@ -2091,6 +2091,25 @@
         "pushed_at": "2026-12-19T04:38:57+00:00"
       },
       "link_state": "ok"
+    },
+    {
+      "id": "pixelarthive",
+      "name": "PixelArtHive",
+      "category": "applications",
+      "url": "https://pixelarthive.com/",
+      "description": {
+        "en": "Browser-based pixel-art converter and upscaler; image processing is reported to run locally, but offline reload support is unverified.",
+        "ru": "Браузерный конвертер и увеличитель пиксельной графики; заявлена локальная обработка изображений, но работа после офлайн-перезагрузки не подтверждена."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "No sync; custom palettes are reported to use browser storage; telemetry has not been fully audited.",
+        "ru": "Синхронизации нет; пользовательские палитры, по имеющимся сведениям, хранятся в браузере; телеметрия полностью не проверена."
+      },
+      "license": "Unknown (no public license verified)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://getprojectradar.com/notes/pixelarthive"
     }
   ]
 }
