@@ -78,7 +78,6 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 
 | Name | Description | CRDT | Sync | License | Status |
 | --- | --- | --- | --- | --- | --- |
-| [Pulsify](https://github.com/Gin-Quin/pulsify) | Typed local-first documents with schema-defined CRDT merging and offline persistence for TypeScript apps. | yes | WebSocket client/server; self-hosted PostgreSQL or SQLite relay, or hosted cloud | Apache-2.0 | active |
 | [DXOS](https://github.com/dxos/dxos) | Decentralized app SDK with ECHO graph storage and collaboration. | yes | P2P / WebRTC | FSL-1.1-Apache-2.0 | active |
 | [Evolu](https://github.com/evoluhq/evolu) | SQLite data layer with encrypted change replication and self-hostable relays. | yes | Encrypted relays | MIT | active |
 | [GUN](https://github.com/amark/gun) | Decentralized graph data with offline persistence and modular identity/security tools. | yes | P2P / relay peers | Zlib OR MIT OR Apache-2.0 | active |
@@ -86,6 +85,7 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [Jazz](https://github.com/garden-co/jazz) | Relational data layer with an opt-in offline client and declarative permissions (2.0 beta). | unknown | Server reconciliation | MIT | beta |
 | [LiveStore](https://github.com/livestorejs/livestore) | Reactive SQLite state built from a synchronized event log. | no | Event log / provider | Apache-2.0 | beta |
 | [NextGraph](https://github.com/nextgraph-org/nextgraph-rs) | Encrypted P2P framework for RDF, rich text and structured documents; GitHub mirror. | yes | P2P / brokers | MIT OR Apache-2.0 | beta |
+| [Pulsify](https://github.com/Gin-Quin/pulsify) | Typed local-first documents with schema-defined CRDT merging and offline persistence for TypeScript apps. | yes | WebSocket client/server; self-hosted PostgreSQL or SQLite relay, or hosted cloud | Apache-2.0 | active |
 | [Verdant](https://github.com/a-type/verdant) | IndexedDB-backed, typed documents with an optional sync server and presence. | yes | HTTP / WebSocket | MIT | beta |
 
 <a id="local-databases"></a>
@@ -148,7 +148,6 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 
 | Name | Description | CRDT | Sync | License | Status |
 | --- | --- | --- | --- | --- | --- |
-| [PixelArtHive](https://pixelarthive.com/) | Browser-based pixel-art tools that process user-selected local images and export results offline after the app is loaded. | n/a | None for image processing; custom palettes stored in the browser | Proprietary (free-to-use; see site terms) | active |
 | [Actual Budget](https://github.com/actualbudget/actual) | Personal budgeting with a local copy of the budget and optional server sync. | yes | Self-hosted server; optional E2EE | MIT | active |
 | [AFFiNE](https://github.com/toeverything/AFFiNE) | Offline-capable workspace for documents, databases and whiteboards. | yes | Optional cloud / self-hosted | MIT + AFFiNE EE License | active |
 | [Anytype (desktop)](https://github.com/anyproto/anytype-ts) | Encrypted knowledge workspace built on local objects and any-sync. | yes | P2P / sync nodes | ASAL-1.0 | active |
@@ -161,6 +160,7 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [Obsidian](https://github.com/obsidianmd/obsidian-releases) | Local Markdown vaults, with optional built-in or external file sync. | unknown | Optional Sync / file sync | Proprietary | active |
 | [Organic Maps](https://github.com/organicmaps/organicmaps) | Offline maps for Android and iOS: download regions in advance for search, routing, GPS navigation and track recording without a connection. | n/a | Map downloads and updates; optional iCloud backup and sync on iOS | Apache-2.0 (code); separate map data terms | active |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Desktop workspace for coordinating AI agents, with project files, history and outputs stored locally by default. | unknown | Optional cloud sync | MIT | active |
+| [PixelArtHive](https://pixelarthive.com/) | Browser-based pixel-art tools that process user-selected local images and export results offline after the app is loaded. | n/a | None for image processing; custom palettes stored in the browser | Proprietary (free-to-use; see site terms) | active |
 | [Planispan](https://github.com/planispan/planispan) | Measure PDF plans and export quantity takeoffs offline. Projects are saved locally in the browser or desktop app. | no | No server sync. Transfer project files manually. | MIT | active |
 | [SiYuan](https://github.com/siyuan-note/siyuan) | Local personal knowledge base with block references and snapshots. | unknown | Optional cloud sync | AGPL-3.0 | active |
 | [Trilium Notes](https://github.com/TriliumNext/Trilium) | Hierarchical notes and personal knowledge graphs; desktop and self-hosted sync. | unknown | Self-hosted sync server | AGPL-3.0 | active |
