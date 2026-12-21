@@ -38,7 +38,7 @@ const next=catalogue.categories[(index+1)%catalogue.categories.length];
   </header>
   <div class="category-action-row">
     <a class="category-filter-link" href={base+'/?category='+encodeURIComponent(c.id)+'#catalogue'} data-en="Open this field in the catalogue ↗" data-ru="Открыть направление в каталоге ↗">Open this field in the catalogue ↗</a>
-    <span data-en="A–Z · {entries.length} RECORDS" data-ru="А–Я · {entries.length} ЗАПИСЕЙ">A–Z · {entries.length} RECORDS</span>
+    <span data-en={'A–Z · '+entries.length+' RECORDS'} data-ru={'А–Я · '+entries.length+' ЗАПИСЕЙ'}>A–Z · {entries.length} RECORDS</span>
   </div>
   {entries.length>0 ? <div class="cards category-project-cards">{entries.map(e=><ProjectCard entry={e} category={c} base={base} statusLabels={{active:'Активный',beta:'Бета',stale:'Нет активности',archived:'Архивный',dead:'Недоступен',unknown:'Неизвестно'}} crdtLabels={{yes:'Да',no:'Нет',optional:'Опционально',unknown:'Неизвестно','n/a':'Неприменимо'}} showControls={false}/>)}</div> : <p class="category-empty" data-en="No entries have been indexed in this field yet." data-ru="В этом направлении пока нет записей.">No entries have been indexed in this field yet.</p>}
   <nav class="category-neighbours" aria-label="Adjacent categories">
