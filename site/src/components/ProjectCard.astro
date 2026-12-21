@@ -1,6 +1,6 @@
 ---
 const {entry:e, category:c, base, statusLabels, crdtLabels, showControls=true} = Astro.props;
-const safe = (url) => { try { const parsed = new URL(url); return ['http:','https:'].includes(parsed.protocol) ? parsed.href : undefined; } catch { return undefined; } };
+const safe = (url: string | undefined) => { try { const parsed = new URL(url); return ['http:','https:'].includes(parsed.protocol) ? parsed.href : undefined; } catch { return undefined; } };
 const searchText = [e.name,e.description?.en,e.description?.ru,e.sync?.en,e.sync?.ru,e.license,c?.en,c?.ru,e.repo].filter(Boolean).join(' ').toLowerCase();
 ---
 <article class="project atlas-project" data-entry={e.id} data-name={e.name} data-pushed={e.github?.pushed_at||""} data-category={e.category} data-status={e.status} data-crdt={e.crdt} data-license={e.license} data-search={searchText}>
@@ -21,19 +21,13 @@ const searchText = [e.name,e.description?.en,e.description?.ru,e.sync?.en,e.sync
     <div><dt>CRDT</dt><dd data-en={e.crdt} data-ru={crdtLabels[e.crdt]||e.crdt}>{e.crdt}</dd></div>
     <div class="sync"><dt data-en="Sync model" data-ru="Модель синхронизации">Sync model</dt><dd data-en={e.sync.en} data-ru={e.sync.ru}>{e.sync.en}</dd></div>
   </dl>
-  {#if e.repo}
-    <p class="project-repository"><span data-en="REPOSITORY" data-ru="РЕПОЗИТОРИЙ">REPOSITORY</span><code>{e.repo}</code></p>
-  {/if}
+  {e.repo && <p class="project-repository"><span data-en="REPOSITORY" data-ru="РЕПОЗИТОРИЙ">REPOSITORY</span><code>{e.repo}</code></p>}
   <div class="card-bottom atlas-card-actions">
     <a class="card-source" href={safe(e.url)} data-en="Project ↗" data-ru="Проект ↗">Project ↗</a>
-    {#if safe(e.source)}
-      <a class="card-evidence" href={safe(e.source)} data-en="Evidence ↗" data-ru="Источник ↗">Evidence ↗</a>
-    {/if}
-    {#if showControls}
-      <div class="card-controls">
-        <button type="button" data-save={e.id} aria-label={'Save '+e.name} aria-pressed="false">☆</button>
-        <button type="button" data-compare={e.id} aria-pressed="false"><span data-en="Compare" data-ru="Сравнить">Compare</span></button>
-      </div>
-    {/if}
+    {safe(e.source) && <a class="card-evidence" href={safe(e.source)} data-en="Evidence ↗" data-ru="Источник ↗">Evidence ↗</a>}
+    {showControls && <div class="card-controls">
+      <button type="button" data-save={e.id} aria-label={'Save '+e.name} aria-pressed="false">☆</button>
+      <button type="button" data-compare={e.id} aria-pressed="false"><span data-en="Compare" data-ru="Сравнить">Compare</span></button>
+    </div>}
   </div>
 </article>
