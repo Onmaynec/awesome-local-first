@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**85 entries · 9 categories.**
+**86 entries · 9 categories.**
 
 ## How to suggest a project
 
@@ -26,7 +26,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [P2P & networking](#p2p-networking) (11)
 - [Storage & persistence](#storage-persistence) (12)
 - [Applications](#applications) (17)
-- [Developer tools](#developer-tools) (9)
+- [Developer tools](#developer-tools) (10)
 - [Resources](#resources) (1)
 - [Engine comparison](docs/comparison.md)
 - [Contributing](CONTRIBUTING.md)
@@ -176,6 +176,7 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser) | Desktop GUI for inspecting and editing SQLite files. | n/a | Local inspection | MPL-2.0 OR GPL-3.0-or-later | active |
 | [Loro Inspector](https://github.com/loro-dev/loro-inspector) | Explore Loro snapshots, document history and the change DAG. | n/a | Document inspection | MIT | stale |
 | [OPFS Explorer](https://github.com/hasanbayatme/opfs-explorer) | Browser DevTools panel for browsing, exporting and editing OPFS files. | n/a | Local inspection | MIT | active |
+| [ReMynd](https://remyndai.com/) | Local-first screen and call memory for macOS and Windows 11. Recordings and searchable history stay on-device by default; a local MCP server connects Claude Code, Codex and other agents. Some AI features use cloud processing. | n/a | Local storage; optional cloud backup and AI processing | Proprietary | active |
 | [SQLite Index Rehearsal](https://github.com/Onmaynec/Sqlite-index-rehearsal) | Benchmarks candidate SQLite indexes on local copies without modifying the original database. | n/a | No sync; local analysis | MIT | active |
 | [SQLite Viewer](https://github.com/inloop/sqlite-viewer) | Browser-based viewer for SQLite database files. | n/a | Local inspection | Apache-2.0 | stale |
 | [sqlite-utils](https://github.com/simonw/sqlite-utils) | CLI and Python library for inspecting, importing and transforming SQLite data. | n/a | Local inspection | Apache-2.0 | active |
