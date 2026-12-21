@@ -362,3 +362,78 @@ img,svg,video,canvas{max-width:100%;height:auto}
  .atlas-project .card-controls{margin-left:auto}
 }
 @media(prefers-reduced-motion:reduce){.atlas-project::before{transition:none}}
+
+
+/* Stage 10 — catalogue as a structured discovery workspace */
+.catalogue{padding-top:38px;scroll-margin-top:24px}
+.catalogue-intro{display:flex;align-items:end;justify-content:space-between;gap:28px;padding:0 0 25px;border-bottom:1px solid var(--line)}
+.catalogue-intro-copy{min-width:0}
+.catalogue-intro .kicker{margin:0 0 9px}
+.catalogue-intro h2{font:500 clamp(2.15rem,4vw,3.35rem)/1.02 Georgia,"Times New Roman",serif;letter-spacing:-.045em}
+.catalogue-deck{max-width:620px;margin:12px 0 0;color:var(--muted);font-size:.94rem;line-height:1.6}
+.catalogue-total{display:flex;flex-direction:column;align-items:flex-end;gap:2px;flex:0 0 auto;padding-bottom:3px}
+.catalogue-total strong{font:500 clamp(2.4rem,4vw,3.7rem)/.95 Georgia,"Times New Roman",serif;color:var(--accent);font-variant-numeric:tabular-nums}
+.catalogue-total span{font: .62rem/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.category-shortcuts{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:0;padding:16px 0 20px;border-bottom:1px solid var(--line)}
+.category-shortcuts-label{margin-right:5px;color:var(--muted);font: .61rem/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.11em}
+.category-shortcuts>a{display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:6px 9px;border-radius:2px;background:transparent;font-size:.73rem;font-weight:550;white-space:nowrap}
+.category-shortcuts>a:not(.category-all){border-color:transparent}
+.category-shortcuts>a:hover{transform:none;background:var(--soft);border-color:var(--line)}
+.category-shortcuts .category-all{color:var(--accent);border-color:var(--line)}
+.category-shortcuts .shortcut-no{color:var(--muted);font: .58rem/1 ui-monospace,SFMono-Regular,Consolas,monospace}
+.category-shortcuts small{margin:0;color:var(--muted);font: .62rem/1 ui-monospace,SFMono-Regular,Consolas,monospace}
+.catalogue-console{margin-top:20px;padding:17px 18px 10px;border:1px solid var(--line);background:var(--panel)}
+.catalogue-console .filters{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;padding:0;margin:0;border:0;border-radius:0;background:transparent;box-shadow:none}
+.catalogue-console .filters .search{grid-column:1/-1}
+.catalogue-console .filters .search-field input{height:48px;border-radius:2px;background:var(--bg);font-size:.94rem}
+.catalogue-console .filters>label:not(.search){gap:6px;font-size:.68rem;letter-spacing:.025em}
+.catalogue-console .filters select{height:42px;border-radius:2px;background:var(--bg);font-size:.8rem}
+.catalogue-console .filters>button{height:42px;align-self:end;border-radius:2px;background:transparent;font-size:.78rem}
+.catalogue-console .filters>button:disabled{opacity:.35}
+.catalogue-console .active-filters{margin:14px 0 5px;padding:11px 0 0;border-top:1px solid var(--line)}
+.catalogue-console .discovery-tools{margin:12px 0 0;padding:12px 0 2px;border-top:1px solid var(--line)}
+.catalogue-console .discovery-tools button,.catalogue-console .discovery-tools .secondary{min-height:36px;border-radius:2px;padding:7px 10px;font-size:.72rem}
+.catalogue-console .discovery-tools #favorites{border-color:var(--line)}
+.catalogue-console .discovery-tools #compare-link{background:transparent}
+.catalogue-console .tools-caption{margin-right:4px;color:var(--muted);font: .59rem/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.1em}
+.catalogue-console .export-tools{margin-top:0;padding-top:10px;border-top:0}
+.catalogue-console .export-tools button{background:transparent}
+.catalogue-console .export-tools [role=status]{font-size:.72rem}
+.catalogue-results-line{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:23px 0 13px;padding-bottom:9px;border-bottom:1px solid var(--line);color:var(--muted);font: .61rem/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.1em}
+.catalogue-results-line #results{font-size:.75rem;letter-spacing:0;font-variant-numeric:tabular-nums;color:var(--accent)}
+.catalogue .cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch}
+.catalogue .cards>.project{min-width:0}
+@media(max-width:1024px){
+ .catalogue-console .filters{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .catalogue-console .filters .search{grid-column:1/-1}
+ .catalogue .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ .catalogue{padding-top:28px}
+ .catalogue-intro{gap:18px}
+ .category-shortcuts{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;padding:13px 0 15px}
+ .category-shortcuts>*{flex:0 0 auto;scroll-snap-align:start}
+ .category-shortcuts-label{position:sticky;left:0;padding:8px 7px 8px 0;background:var(--bg)}
+ .catalogue-console{padding:14px}
+ .catalogue-console .filters{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .catalogue-console .filters .search{grid-column:1/-1}
+}
+@media(max-width:520px){
+ .catalogue-intro{align-items:flex-start}
+ .catalogue-intro h2{font-size:2.1rem}
+ .catalogue-deck{font-size:.84rem;max-width:100%}
+ .catalogue-total strong{font-size:2.15rem}
+ .catalogue-total span{max-width:78px;text-align:right;font-size:.52rem}
+ .catalogue-console{margin-top:15px;padding:12px}
+ .catalogue-console .filters{grid-template-columns:minmax(0,1fr);gap:10px}
+ .catalogue-console .filters .search{grid-column:auto}
+ .catalogue-console .filters .search-field input{height:46px}
+ .catalogue-console .filters>label:not(.search){display:grid;grid-template-columns:88px minmax(0,1fr);align-items:center;gap:9px}
+ .catalogue-console .filters>label:not(.search)>span{font-size:.65rem}
+ .catalogue-console .filters>button{width:100%}
+ .catalogue-console .discovery-tools{gap:7px}
+ .catalogue-console .tools-caption{flex-basis:100%}
+ .catalogue .cards{grid-template-columns:minmax(0,1fr);gap:11px}
+ .catalogue-results-line{margin-top:19px}
+}
+@media(prefers-reduced-motion:reduce){.category-shortcuts{scroll-behavior:auto;scroll-snap-type:none}}
