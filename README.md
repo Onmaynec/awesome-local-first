@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**84 entries · 9 categories.**
+**82 entries · 9 categories.**
 
 ## How to suggest a project
 
@@ -21,11 +21,11 @@ Data should remain useful on the device even without a connection. Sync is not a
 
 - [CRDT libraries](#crdt-libraries) (8)
 - [Sync engines (DB-level)](#sync-engines) (8)
-- [Full-stack frameworks](#full-stack-frameworks) (9)
+- [Full-stack frameworks](#full-stack-frameworks) (8)
 - [Local databases](#local-databases) (10)
 - [P2P & networking](#p2p-networking) (11)
 - [Storage & persistence](#storage-persistence) (12)
-- [Applications](#applications) (16)
+- [Applications](#applications) (15)
 - [Developer tools](#developer-tools) (9)
 - [Resources](#resources) (1)
 - [Engine comparison](docs/comparison.md)
@@ -85,7 +85,6 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [Jazz](https://github.com/garden-co/jazz) | Relational data layer with an opt-in offline client and declarative permissions (2.0 beta). | unknown | Server reconciliation | MIT | beta |
 | [LiveStore](https://github.com/livestorejs/livestore) | Reactive SQLite state built from a synchronized event log. | no | Event log / provider | Apache-2.0 | beta |
 | [NextGraph](https://github.com/nextgraph-org/nextgraph-rs) | Encrypted P2P framework for RDF, rich text and structured documents; GitHub mirror. | yes | P2P / brokers | MIT OR Apache-2.0 | beta |
-| [Pulsify](https://github.com/Gin-Quin/pulsify) | Typed local-first documents with schema-defined CRDT merging and offline persistence for TypeScript apps. | yes | WebSocket client/server; self-hosted PostgreSQL or SQLite relay, or hosted cloud | Apache-2.0 | active |
 | [Verdant](https://github.com/a-type/verdant) | IndexedDB-backed, typed documents with an optional sync server and presence. | yes | HTTP / WebSocket | MIT | beta |
 
 <a id="local-databases"></a>
@@ -160,7 +159,6 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [Obsidian](https://github.com/obsidianmd/obsidian-releases) | Local Markdown vaults, with optional built-in or external file sync. | unknown | Optional Sync / file sync | Proprietary | active |
 | [Organic Maps](https://github.com/organicmaps/organicmaps) | Offline maps for Android and iOS: download regions in advance for search, routing, GPS navigation and track recording without a connection. | n/a | Map downloads and updates; optional iCloud backup and sync on iOS | Apache-2.0 (code); separate map data terms | active |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Desktop workspace for coordinating AI agents, with project files, history and outputs stored locally by default. | unknown | Optional cloud sync | MIT | active |
-| [PixelArtHive](https://pixelarthive.com/) | Browser-based pixel-art tools that process user-selected local images and export results offline after the app is loaded. | n/a | None for image processing; custom palettes stored in the browser | Proprietary (free-to-use; see site terms) | active |
 | [Planispan](https://github.com/planispan/planispan) | Measure PDF plans and export quantity takeoffs offline. Projects are saved locally in the browser or desktop app. | no | No server sync. Transfer project files manually. | MIT | active |
 | [SiYuan](https://github.com/siyuan-note/siyuan) | Local personal knowledge base with block references and snapshots. | unknown | Optional cloud sync | AGPL-3.0 | active |
 | [Trilium Notes](https://github.com/TriliumNext/Trilium) | Hierarchical notes and personal knowledge graphs; desktop and self-hosted sync. | unknown | Self-hosted sync server | AGPL-3.0 | active |
