@@ -39,6 +39,15 @@ const safe = (url:string) => {try {const u=new URL(url);return ['http:','https:'
 <p data-en="Discover software that keeps data useful on the device. Explore the tools, compare their trade-offs and build for a world that isn't always online." data-ru="Открой инструменты, которые сохраняют данные доступными на устройстве. Изучи технологии и создавай приложения для мира, где интернет есть не всегда.">Discover software that keeps data useful on the device. Explore the tools, compare their trade-offs and build for a world that isn't always online.</p>
 <div class="actions"><a class="primary" href="#catalogue" data-en="Explore catalogue ↓" data-ru="Открыть каталог ↓">Explore catalogue ↓</a><a class="secondary" href={repo+'/issues/new'} data-en="Suggest a project ↗" data-ru="Предложить проект ↗">Suggest a project ↗</a></div>
 <div class="stats"><div><strong>{entries.length}</strong><span data-en="Curated entries" data-ru="Записей">Curated entries</span></div><div><strong>{categories.length}</strong><span data-en="Categories" data-ru="Категорий">Categories</span></div><div><strong>{activeCount}</strong><span data-en="Active entries" data-ru="Активных записей">Active entries</span></div></div>
+<div class="hero-art" aria-hidden="true">
+  <div class="hero-art-grid"></div>
+  <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+  <div class="core"><span class="core-mark">◇</span><span class="core-label">LOCAL FIRST</span></div>
+  <span class="orbit-node node-device">DEVICE <b>●</b></span>
+  <span class="orbit-node node-data">YOUR DATA <b>↗</b></span>
+  <span class="orbit-node node-sync">SYNC <b>⇄</b></span>
+  <span class="orbit-caption">OFFLINE BY DEFAULT · OPEN BY DESIGN</span>
+</div>
 </section>
 <section id="catalogue" class="catalogue">
 <div class="section-head"><div><p class="kicker" data-en="DISCOVER" data-ru="ИССЛЕДУЙ">DISCOVER</p><h2 data-en="Explore the catalogue" data-ru="Каталог технологий">Explore the catalogue</h2></div><span id="results" aria-live="polite">{entries.length} / {entries.length}</span></div>
