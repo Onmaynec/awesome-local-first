@@ -1,13 +1,15 @@
 ---
 import catalogue from "../../../data/entries.json";
 import "../styles/catalogue.css";
+import "../styles/hero.css";
 import OfflineStatus from "../components/OfflineStatus.astro";
 import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import ProjectCard from "../components/ProjectCard.astro";
-import Stack from "../components/Stack.astro";
+import Island from "../components/Island.astro";
 import {
   Search,
+  ArrowRight,
   Bookmark,
   SlidersHorizontal,
   ArrowDownAZ,
@@ -91,13 +93,12 @@ const crdtLabels: Record<string, string> = {
               Awesome <span>Local-First</span>
             </h1>
             <p
-              data-en="Discover apps, databases and developer tools that work offline and keep your data on your device."
-              data-ru="Приложения, базы данных и инструменты разработчика, которые работают офлайн и хранят данные на твоём устройстве."
+              data-en="Find apps, databases and developer tools that work offline and keep your data on your device."
+              data-ru="Приложения, базы данных и инструменты для разработки, которые работают офлайн и хранят данные на устройстве."
             >
-              Discover apps, databases and developer tools that work offline and keep your data on your
-              device.
+              Find apps, databases and developer tools that work offline and keep your data on your device.
             </p>
-            <div role="search" class="search">
+            <form role="search" class="search" id="search-form">
               <span aria-hidden="true" set:html={Search} />
               <input
                 id="search"
@@ -109,12 +110,22 @@ const crdtLabels: Record<string, string> = {
                 aria-controls="cards"
               />
               <kbd aria-hidden="true">/</kbd>
-              <button id="clear-search" aria-label="Clear search" hidden>
+              <button id="clear-search" type="button" aria-label="Clear search" hidden>
                 ×
               </button>
+              <button id="show-results" type="submit" aria-label="Show results" aria-controls="catalogue">
+                <span aria-hidden="true" set:html={ArrowRight} />
+              </button>
+            </form>
+            <div class="quick">
+              <span data-en="Explore" data-ru="Подборки">Explore</span>
+              <button data-pick="q" value="SQLite">SQLite</button>
+              <button data-pick="crdt" value="yes">CRDT</button>
+              <button data-pick="category" value="p2p-networking">P2P</button>
+              <button data-pick="category" value="applications" data-en="Apps" data-ru="Приложения">Apps</button>
             </div>
           </div>
-          <Stack />
+          <Island />
         </div>
       </section>
       <div class="shell">
@@ -144,7 +155,7 @@ const crdtLabels: Record<string, string> = {
           </aside>
           <div class="workspace">
             <div class="toolbar">
-              <h2>
+              <h2 id="results-title" tabindex="-1">
                 <span data-en="Projects" data-ru="Проекты">
                   Projects
                 </span>{" "}
@@ -518,6 +529,18 @@ const crdtLabels: Record<string, string> = {
         host.append(clear);
       }
 
+      const picks = [...document.querySelectorAll<HTMLButtonElement>("[data-pick]")].map((button) => ({
+        button,
+        control: button.dataset.pick === "q" ? search : selects.find((s) => s.id === button.dataset.pick)!,
+      }));
+      const motion = matchMedia("(prefers-reduced-motion: no-preference)");
+      function showChange(el: HTMLElement) {
+        if (motion.matches) el.animate?.(
+          [{ opacity: 0.6, translate: "0 4px" }, { opacity: 1, translate: "0 0" }],
+          { duration: 180, easing: "ease-out" },
+        );
+      }
+
       function filter() {
         const tokens = words();
         const ordered = [...cards].sort((a, b) => {
@@ -551,7 +574,12 @@ const crdtLabels: Record<string, string> = {
         )
           focused.focus({ preventScroll: true });
         storePublicQuery();
+        if (byId("results").textContent !== String(count)) showChange(byId("results"));
         byId("results").textContent = String(count);
+        byId("terminal").textContent =
+          tokens.length || selects.some((el) => el.value) || favoritesOnly ? String(count) : "";
+        for (const { button, control } of picks)
+          button.setAttribute("aria-pressed", String(control.value === button.value));
         clearSearch.hidden = !search.value;
         for (const button of fields)
           button.setAttribute("aria-pressed", String(button.dataset.field === selects[0].value));
@@ -606,6 +634,8 @@ const crdtLabels: Record<string, string> = {
           lang === "en" ? "Search projects and technologies…" : "Поиск проектов и технологий…";
         for (const [id, en, ru] of [
           ["grid", "Grid", "Плитка"],
+          ["show-results", "Show results", "Показать результаты"],
+          ["category", "Category", "Категория"],
           ["list", "List", "Список"],
           ["sort", "Sort", "Сортировка"],
           ["search", "Search", "Поиск"],
@@ -634,6 +664,17 @@ const crdtLabels: Record<string, string> = {
         language();
       });
       search.addEventListener("input", filter);
+      byId("search-form").addEventListener("submit", (event) => {
+        event.preventDefault();
+        byId("results-title").focus({ preventScroll: true });
+        byId("catalogue").scrollIntoView();
+      });
+      for (const { button, control } of picks) {
+        button.addEventListener("click", () => {
+          control.value = control.value === button.value ? "" : button.value;
+          filter();
+        });
+      }
       function clearSearchQuery() {
         search.value = "";
         filter();
@@ -665,6 +706,7 @@ const crdtLabels: Record<string, string> = {
       for (const id of ["grid", "list"])
         byId(id).onclick = () => {
           layout(id === "list");
+          showChange(byId("cards"));
           save("layout", id);
         };
       document.addEventListener("keydown", (event) => {

@@ -1,24 +1,5 @@
 ---
-import {
-  Bookmark,
-  GitCompare,
-  ArrowUpRight,
-  ChartPie,
-  Terminal,
-  Shapes,
-  Feather,
-  Database,
-  Box,
-  Layers,
-  CodeXml,
-  BookOpen,
-  Network,
-  RefreshCw,
-  HardDrive,
-  AppWindow,
-  Wrench,
-  Blocks,
-} from "lucide-static";
+import { Bookmark, GitCompare, ArrowUpRight } from "lucide-static";
 const { entry: e, category: c, base, statusLabels, showControls = true } = Astro.props;
 const safe = (url: string | undefined) => {
   try {
@@ -29,25 +10,12 @@ const safe = (url: string | undefined) => {
   }
 };
 const glyphs: Record<string, string> = {
-  "actual-budget": ChartPie,
-  "any-sync-tools": Terminal,
-  anytype: Shapes,
-  appflowy: Feather,
-  automerge: Box,
-  couchdb: Database,
-  pouchdb: Database,
-  "crdt-libraries": Blocks,
-  "sync-engines": RefreshCw,
-  "full-stack-frameworks": Layers,
-  "local-databases": Database,
-  "p2p-networking": Network,
-  "storage-persistence": HardDrive,
-  applications: AppWindow,
-  "developer-tools": Wrench,
-  resources: BookOpen,
+  "actual-budget": "coin",
+  anytype: "crdt-libraries",
+  automerge: "full-stack-frameworks",
+  couchdb: "sofa",
+  pouchdb: "local-databases",
 };
-const palette = ["#6852db", "#0c8a87", "#2771d4", "#da5833", "#304568", "#ac4781", "#417c35"];
-const color = palette[Array.from(e.id as string).reduce((h, c) => h + c.charCodeAt(0), 0) % palette.length];
 const searchText = [
   e.name,
   e.description?.en,
@@ -76,13 +44,15 @@ const searchText = [
   data-search={searchText}
 >
   <div class="card-top">
-    <div class="glyph" style={{ background: color }} aria-hidden="true">
+    <div class="glyph" aria-hidden="true">
       {e.id === "affine" ? (
         <svg viewBox="0 0 32 32" width="30">
           <path d="M3 27L15 4h2l12 23h-5l-8-16-8 16Zm9 0 4-8 4 8Z" fill="white" />
         </svg>
       ) : (
-        <span set:html={glyphs[e.id] || glyphs[e.category] || CodeXml} />
+        <svg viewBox="0 0 20 20" width="40" height="40" shape-rendering="crispEdges">
+          <use href={base + "/icons.svg#" + (glyphs[e.id] || e.category)} />
+        </svg>
       )}
     </div>
     <div>
