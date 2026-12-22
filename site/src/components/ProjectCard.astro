@@ -1,0 +1,128 @@
+---
+import {
+  Bookmark,
+  GitCompare,
+  ArrowUpRight,
+  ChartPie,
+  Terminal,
+  Shapes,
+  Feather,
+  Database,
+  Box,
+  Layers,
+  CodeXml,
+  BookOpen,
+  Network,
+  RefreshCw,
+  HardDrive,
+  AppWindow,
+  Wrench,
+  Blocks,
+} from "lucide-static";
+const { entry: e, category: c, base, statusLabels, showControls = true } = Astro.props;
+const safe = (url: string | undefined) => {
+  try {
+    const parsed = new URL(url);
+    return ["http:", "https:"].includes(parsed.protocol) ? parsed.href : undefined;
+  } catch {
+    return undefined;
+  }
+};
+const glyphs: Record<string, string> = {
+  "actual-budget": ChartPie,
+  "any-sync-tools": Terminal,
+  anytype: Shapes,
+  appflowy: Feather,
+  automerge: Box,
+  couchdb: Database,
+  pouchdb: Database,
+  "crdt-libraries": Blocks,
+  "sync-engines": RefreshCw,
+  "full-stack-frameworks": Layers,
+  "local-databases": Database,
+  "p2p-networking": Network,
+  "storage-persistence": HardDrive,
+  applications: AppWindow,
+  "developer-tools": Wrench,
+  resources: BookOpen,
+};
+const palette = ["#6852db", "#0c8a87", "#2771d4", "#da5833", "#304568", "#ac4781", "#417c35"];
+const color = palette[Array.from(e.id as string).reduce((h, c) => h + c.charCodeAt(0), 0) % palette.length];
+const searchText = [
+  e.name,
+  e.description?.en,
+  e.description?.ru,
+  e.sync?.en,
+  e.sync?.ru,
+  e.license,
+  c?.en,
+  c?.ru,
+  e.repo,
+]
+  .filter(Boolean)
+  .join(" ")
+  .toLowerCase();
+---
+
+<article
+  class="project"
+  data-entry={e.id}
+  data-name={e.name}
+  data-pushed={e.github?.pushed_at || ""}
+  data-category={e.category}
+  data-status={e.status}
+  data-crdt={e.crdt}
+  data-license={e.license}
+  data-search={searchText}
+>
+  <div class="card-top">
+    <div class="glyph" style={{ background: color }} aria-hidden="true">
+      {e.id === "affine" ? (
+        <svg viewBox="0 0 32 32" width="30">
+          <path d="M3 27L15 4h2l12 23h-5l-8-16-8 16Zm9 0 4-8 4 8Z" fill="white" />
+        </svg>
+      ) : (
+        <span set:html={glyphs[e.id] || glyphs[e.category] || CodeXml} />
+      )}
+    </div>
+    <div>
+      <h3>
+        <a href={base + "/projects/" + e.id + "/"}>{e.name}</a>
+      </h3>
+      <a class="category" href={base + "/categories/" + e.category + "/"} data-en={c?.en} data-ru={c?.ru}>
+        {c?.en}
+      </a>
+    </div>
+    {showControls && (
+      <button data-save={e.id} aria-label={"Save " + e.name} aria-pressed="false">
+        <span set:html={Bookmark} />
+      </button>
+    )}
+  </div>
+  <p class="description" data-en={e.description.en} data-ru={e.description.ru}>
+    {e.description.en}
+  </p>
+  <div class="tags">
+    <span class={"status " + e.status} data-en={e.status} data-ru={statusLabels[e.status] || e.status}>
+      {e.status}
+    </span>
+    <span>{e.license}</span>
+    {e.crdt === "yes" && <span>CRDT</span>}
+  </div>
+  <div class="card-bottom">
+    {showControls && (
+      <button data-compare={e.id} aria-pressed="false">
+        <span set:html={GitCompare} />
+        <span data-en="Compare" data-ru="Сравнить">
+          Compare
+        </span>
+      </button>
+    )}
+    <a href={safe(e.url)} target="_blank" rel="noreferrer">
+      <span data-en="Visit" data-ru="Перейти">
+        Visit
+      </span>
+      <span set:html={ArrowUpRight} />
+    </a>
+  </div>
+</article>

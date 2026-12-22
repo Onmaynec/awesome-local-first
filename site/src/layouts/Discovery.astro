@@ -1,24 +1,96 @@
 ---
-import '../styles/catalogue.css';
-import OfflineStatus from '../components/OfflineStatus.astro';
-const {title,description='Discover local-first software and compare project metadata.',noindex=false}=Astro.props;
-const canonical=new URL(Astro.url.pathname,Astro.site);
-const base=import.meta.env.BASE_URL.replace(/\/$/,'');
+import "../styles/catalogue.css";
+import OfflineStatus from "../components/OfflineStatus.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+const {
+  title,
+  description = "Discover local-first software and compare project metadata.",
+  noindex = false,
+} = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 ---
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>{title} | Awesome Local-First</title><meta name="description" content={description}/><link rel="canonical" href={canonical.href}/><meta property="og:title" content={title+" | Awesome Local-First"}/><meta property="og:description" content={description}/><meta property="og:url" content={canonical.href}/><meta property="og:type" content="website"/>{noindex&&<meta name="robots" content="noindex,follow"/>}<link rel="sitemap" href={base+"/sitemap.xml"}/><link rel="icon" href={base+'/favicon.svg'}/><link rel="manifest" href={base+'/manifest.webmanifest'}/><link rel="apple-touch-icon" href={base+'/icon-192.png'}/></head><body>
-<a class="skip" href="#content" data-en="Skip to content" data-ru="К содержанию">Skip to content</a>
-<header class="top"><div class="shell top-inner"><a class="brand" href={base+'/'}><span class="mark" aria-hidden="true">◈</span> Awesome<span class="accent">Local-First</span></a><nav aria-label="Site"><a href={base+'/#catalogue'} data-en="Catalogue" data-ru="Каталог">Catalogue</a><a href={base+'/categories/'} data-en="Categories" data-ru="Категории">Categories</a><a href={base+'/compare/'} data-en="Comparison" data-ru="Сравнение">Comparison</a><a href={base+'/collections/'} data-en="Collections" data-ru="Коллекции">Collections</a><a href="https://github.com/Onmaynec/awesome-local-first">GitHub ↗</a></nav><div class="tools"><button id="language" type="button" aria-label="Switch language">RU</button><button id="theme" type="button" aria-label="Switch theme">☼</button></div></div></header>
-<main id="content" class="shell detail"><OfflineStatus/><slot/></main>
-<footer class="shell footer"><div><span class="footer-mark">◈</span><span>AWESOME LOCAL-FIRST</span><small>AN OPEN FIELD GUIDE · CC0</small></div><a href={base+'/'} data-en="Back to catalogue ↗" data-ru="Назад в каталог ↗">Back to catalogue ↗</a></footer>
-<script>
-const read=(k:string)=>{try{return localStorage.getItem('alf:'+k)}catch{return null}};
-const save=(k:string,v:string)=>{try{localStorage.setItem('alf:'+k,v)}catch{}};
-const langButton=document.getElementById('language')!,themeButton=document.getElementById('theme')!;
-let lang=read('lang')==='ru'?'ru':'en';
-function apply(){document.documentElement.lang=lang;document.querySelectorAll<HTMLElement>('[data-en][data-ru]').forEach(el=>el.textContent=el.dataset[lang]||'');langButton.textContent=lang==='en'?'RU':'EN';langButton.setAttribute('aria-label',lang==='en'?'Switch to Russian':'Переключить на английский');themeButton.setAttribute('aria-label',lang==='en'?'Switch theme':'Переключить тему');document.dispatchEvent(new Event('alf:language'))}
-function theme(v:string){document.documentElement.dataset.theme=v==='dark'?'dark':'light';themeButton.textContent=v==='dark'?'☼':'☾'}
-theme(read('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
-themeButton.addEventListener('click',()=>{const v=document.documentElement.dataset.theme==='dark'?'light':'dark';theme(v);save('theme',v)});
-langButton.addEventListener('click',()=>{lang=lang==='en'?'ru':'en';save('lang',lang);apply()});apply();
-</script>
-</body></html>
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} | Awesome Local-First</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical.href} />
+    <meta property="og:title" content={title + " | Awesome Local-First"} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical.href} />
+    <meta property="og:type" content="website" />
+    {noindex && <meta name="robots" content="noindex,follow" />}
+    <link rel="sitemap" href={base + "/sitemap.xml"} />
+    <link rel="icon" href={base + "/favicon.svg"} />
+    <link rel="manifest" href={base + "/manifest.webmanifest"} />
+    <link rel="apple-touch-icon" href={base + "/icon-192.png"} />
+    <script is:inline>
+      try {
+        const theme = localStorage.getItem("alf:theme");
+        if (theme === "dark" || (!theme && matchMedia("(prefers-color-scheme: dark)").matches))
+          document.documentElement.dataset.theme = "dark";
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#content" data-en="Skip to content" data-ru="К содержанию">
+      Skip to content
+    </a>
+    <SiteHeader />
+    <main id="content" class="shell detail">
+      <slot />
+      <OfflineStatus />
+    </main>
+    <SiteFooter />
+    <script>
+      const read = (k: string) => {
+        try {
+          return localStorage.getItem("alf:" + k);
+        } catch {
+          return null;
+        }
+      };
+      const save = (k: string, v: string) => {
+        try {
+          localStorage.setItem("alf:" + k, v);
+        } catch {}
+      };
+      const langButton = document.getElementById("language")!,
+        themeButton = document.getElementById("theme")!;
+      let lang = read("lang") === "ru" ? "ru" : "en";
+      function apply() {
+        document.documentElement.lang = lang;
+        document
+          .querySelectorAll<HTMLElement>("[data-en][data-ru]")
+          .forEach((el) => (el.textContent = el.dataset[lang] || ""));
+        langButton.textContent = lang === "en" ? "RU" : "EN";
+        langButton.setAttribute(
+          "aria-label",
+          lang === "en" ? "Switch to Russian" : "Переключить на английский",
+        );
+        themeButton.setAttribute("aria-label", lang === "en" ? "Switch theme" : "Переключить тему");
+        document.dispatchEvent(new Event("alf:language"));
+      }
+      function theme(v: string) {
+        document.documentElement.dataset.theme = v === "dark" ? "dark" : "light";
+      }
+      theme(read("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+      themeButton.addEventListener("click", () => {
+        const v = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+        theme(v);
+        save("theme", v);
+      });
+      langButton.addEventListener("click", () => {
+        lang = lang === "en" ? "ru" : "en";
+        save("lang", lang);
+        apply();
+      });
+      apply();
+    </script>
+  </body>
+</html>

@@ -19,7 +19,7 @@ def icon(size):
         pixels.append(0)
         for x in range(size):
             d = (abs(x - size / 2) + abs(y - size / 2)) / size
-            pixels.extend((132, 229, 174) if 0.30 < d < 0.36 or d < 0.15 else (20, 43, 32))
+            pixels.extend((255, 255, 255) if 0.30 < d < 0.36 or d < 0.15 else (104, 66, 238))
     return b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", size, size, 8, 2, 0, 0, 0)) + chunk(b"IDAT", zlib.compress(pixels)) + chunk(b"IEND", b"")
 
 def build():
@@ -28,7 +28,7 @@ def build():
     for n in (192, 512):
         (DIST / f"icon-{n}.png").write_bytes(icon(n))
     manifest = dict(name="Awesome Local-First", short_name="Local-First", id=BASE, start_url=BASE, scope=BASE,
-                    display="standalone", background_color="#101613", theme_color="#101613",
+                    display="standalone", background_color="#6943ef", theme_color="#6943ef",
                     icons=[dict(src=f"{BASE}icon-{n}.png", sizes=f"{n}x{n}", type="image/png", purpose="any") for n in (192, 512)])
     (DIST / "manifest.webmanifest").write_text(json.dumps(manifest), encoding="utf-8")
     (DIST / "offline.html").write_text(
