@@ -12,8 +12,14 @@ class Catalogue(HTMLParser):
         self.ids = []
         self.scripts = []
         self.modules = 0
+        self.images = set()
+        self.sprites = set()
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == "img" and attrs.get("src"):
+            self.images.add(attrs["src"])
+        if tag == "use" and attrs.get("href") and not attrs["href"].startswith("#"):
+            self.sprites.add(attrs["href"])
         if tag == "article" and "data-entry" in attrs:
             self.ids.append(attrs["data-entry"])
         if tag == "script" and attrs.get("type") == "module":
@@ -58,6 +64,21 @@ assert inventory["version"] in (ROOT / "dist/sw.js").read_text(encoding="utf-8")
 print("Verified PWA cache inventory and manifest")
 
 from xml.etree import ElementTree
+
+# Check artwork and every referenced symbol in the same offline snapshot as the HTML.
+assert base + "island.webp" in parser.images
+for image in parser.images:
+    assert image in inventory["urls"], f"Missing offline image: {image}"
+icons = base + "icons.svg"
+assert icons in inventory["urls"]
+symbols = {node.get("id") for node in ElementTree.parse(ROOT / "dist/icons.svg").iter("{http://www.w3.org/2000/svg}symbol")}
+expected_icons = {icons + "#" + category["id"] for category in data["categories"]}
+assert parser.sprites, "No project sprites found"
+for sprite in parser.sprites | expected_icons:
+    path, _, symbol = sprite.partition("#")
+    assert path == icons and symbol in symbols, f"Missing sprite: {sprite}"
+print("Verified offline artwork and project and category icons")
+
 assert (ROOT / "dist/categories/index.html").is_file()
 assert base + "categories/" in inventory["urls"]
 for category in data["categories"]:
