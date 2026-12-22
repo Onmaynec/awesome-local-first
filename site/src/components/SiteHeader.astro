@@ -1,25 +1,63 @@
 ---
-const base=import.meta.env.BASE_URL.replace(/\/$/,'');
-const rawPath=Astro.url.pathname.replace(/\/$/,'')||'/';
-const path=rawPath.startsWith(base)?rawPath.slice(base.length)||'/':rawPath;
-const active=(target:string)=>path===target||path.startsWith(target+'/');
+import { Sun, Moon, Languages, ArrowUpRight } from "lucide-static";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const rawPath = Astro.url.pathname.replace(/\/$/, "") || "/";
+const path = rawPath.startsWith(base) ? rawPath.slice(base.length) || "/" : rawPath;
+const active = (target: string) => path === target || path.startsWith(target + "/");
 ---
+
 <header class="top">
   <div class="shell top-inner">
-    <a class="brand" href={base+'/'} aria-label="Awesome Local-First home">
-      <span class="mark" aria-hidden="true">◇</span>
-      <span>Awesome</span><span class="accent">Local-First</span>
+    <a class="brand" href={base + "/"} aria-label="Awesome Local-First home">
+      <img width="34" height="34" src={base + "/favicon.svg"} alt="" />
+      <span>Awesome</span>
+      <span class="accent">Local-First</span>
     </a>
     <nav aria-label="Primary navigation">
-      <a href={base+'/#catalogue'} aria-current={path==='/'?'page':undefined} data-en="Catalogue" data-ru="Каталог">Catalogue</a>
-      <a href={base+'/categories/'} aria-current={active('/categories')?'page':undefined} data-en="Categories" data-ru="Категории">Categories</a>
-      <a href={base+'/compare/'} aria-current={active('/compare')?'page':undefined} data-en="Comparison" data-ru="Сравнение">Comparison</a>
-      <a href={base+'/collections/'} aria-current={active('/collections')?'page':undefined} data-en="Collections" data-ru="Коллекции">Collections</a>
-      <a href="https://github.com/Onmaynec/awesome-local-first" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      <a
+        href={base + "/#catalogue"}
+        aria-current={path === "/" ? "page" : undefined}
+        data-en="Catalogue"
+        data-ru="Каталог"
+      >
+        Catalogue
+      </a>
+      <a
+        href={base + "/categories/"}
+        aria-current={active("/categories") ? "page" : undefined}
+        data-en="Categories"
+        data-ru="Категории"
+      >
+        Categories
+      </a>
+      <a
+        href={base + "/compare/"}
+        aria-current={active("/compare") ? "page" : undefined}
+        data-en="Compare"
+        data-ru="Сравнение"
+      >
+        Compare
+      </a>
+      <a
+        href={base + "/collections/"}
+        aria-current={active("/collections") ? "page" : undefined}
+        data-en="Collections"
+        data-ru="Коллекции"
+      >
+        Collections
+      </a>
     </nav>
     <div class="tools">
-      <button id="language" type="button" aria-label="Switch language">RU</button>
-      <button id="theme" type="button" aria-label="Switch theme">☼</button>
+      <span aria-hidden="true" set:html={Languages} />
+      <button id="language" type="button" aria-label="Switch language">
+        RU
+      </button>
+      <button id="theme" type="button" aria-label="Switch theme">
+        <span aria-hidden="true" set:html={Moon + Sun} />
+      </button>{" "}
+      <a href="https://github.com/Onmaynec/awesome-local-first" target="_blank" rel="noreferrer">
+        GitHub <span aria-hidden="true" set:html={ArrowUpRight} />
+      </a>
     </div>
   </div>
 </header>

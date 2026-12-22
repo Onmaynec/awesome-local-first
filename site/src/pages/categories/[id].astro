@@ -24,10 +24,10 @@ const previous=catalogue.categories[(index-1+catalogue.categories.length)%catalo
 const next=catalogue.categories[(index+1)%catalogue.categories.length];
 ---
 <Discovery title={c.en} description={description.en}>
-  <nav class="category-breadcrumb" aria-label="Breadcrumb"><a href={base+'/categories/'} data-en="All fields" data-ru="Все направления">All fields</a><span aria-hidden="true">/</span><span data-en={c.en} data-ru={c.ru}>{c.en}</span></nav>
+  <nav class="category-breadcrumb" aria-label="Breadcrumb"><a href={base+'/categories/'} data-en="All categories" data-ru="Все направления">All categories</a><span aria-hidden="true">/</span><span data-en={c.en} data-ru={c.ru}>{c.en}</span></nav>
   <header class="category-hero">
     <div class="category-hero-copy">
-      <p class="kicker" data-en={'FIELD '+String(index+1).padStart(2,'0')+' / THE ATLAS'} data-ru={'НАПРАВЛЕНИЕ '+String(index+1).padStart(2,'0')+' / АТЛАС'}>{'FIELD '+String(index+1).padStart(2,'0')+' / THE ATLAS'}</p>
+      <p class="kicker" data-en={'CATEGORY '+String(index+1).padStart(2,'0')} data-ru={'НАПРАВЛЕНИЕ '+String(index+1).padStart(2,'0')}>{'CATEGORY '+String(index+1).padStart(2,'0')}</p>
       <h1 data-en={c.en} data-ru={c.ru}>{c.en}</h1>
       <p class="category-lede" data-en={description.en} data-ru={description.ru}>{description.en}</p>
     </div>
@@ -37,12 +37,12 @@ const next=catalogue.categories[(index+1)%catalogue.categories.length];
     </div>
   </header>
   <div class="category-action-row">
-    <a class="category-filter-link" href={base+'/?category='+encodeURIComponent(c.id)+'#catalogue'} data-en="Open this field in the catalogue ↗" data-ru="Открыть направление в каталоге ↗">Open this field in the catalogue ↗</a>
+    <a class="category-filter-link" href={base+'/?category='+encodeURIComponent(c.id)+'#catalogue'} data-en="Filter catalogue" data-ru="Показать в каталоге">Filter catalogue</a>
     <span data-en={'A–Z · '+entries.length+' RECORDS'} data-ru={'А–Я · '+entries.length+' ЗАПИСЕЙ'}>A–Z · {entries.length} RECORDS</span>
   </div>
-  {entries.length>0 ? <div class="cards category-project-cards">{entries.map(e=><ProjectCard entry={e} category={c} base={base} statusLabels={{active:'Активный',beta:'Бета',stale:'Нет активности',archived:'Архивный',dead:'Недоступен',unknown:'Неизвестно'}} crdtLabels={{yes:'Да',no:'Нет',optional:'Опционально',unknown:'Неизвестно','n/a':'Неприменимо'}} showControls={false}/>)}</div> : <p class="category-empty" data-en="No entries have been indexed in this field yet." data-ru="В этом направлении пока нет записей.">No entries have been indexed in this field yet.</p>}
+  {entries.length>0 ? <div class="cards category-project-cards">{entries.map(e=><ProjectCard entry={e} category={c} base={base} statusLabels={{active:'Активный',beta:'Бета',stale:'Нет активности',archived:'Архивный',dead:'Недоступен',unknown:'Неизвестно'}} showControls={false}/>)}</div> : <p class="category-empty" data-en="No entries have been indexed in this field yet." data-ru="В этом направлении пока нет записей.">No entries have been indexed in this field yet.</p>}
   <nav class="category-neighbours" aria-label="Adjacent categories">
-    <a href={base+'/categories/'+previous.id+'/'}><span data-en="PREVIOUS FIELD" data-ru="ПРЕДЫДУЩЕЕ НАПРАВЛЕНИЕ">PREVIOUS FIELD</span><strong data-en={previous.en} data-ru={previous.ru}>{previous.en}</strong></a>
-    <a href={base+'/categories/'+next.id+'/'}><span data-en="NEXT FIELD" data-ru="СЛЕДУЮЩЕЕ НАПРАВЛЕНИЕ">NEXT FIELD</span><strong data-en={next.en} data-ru={next.ru}>{next.en}</strong></a>
+    <a href={base+'/categories/'+previous.id+'/'}><span data-en="PREVIOUS" data-ru="ПРЕДЫДУЩЕЕ НАПРАВЛЕНИЕ">PREVIOUS</span><strong data-en={previous.en} data-ru={previous.ru}>{previous.en}</strong></a>
+    <a href={base+'/categories/'+next.id+'/'}><span data-en="NEXT" data-ru="СЛЕДУЮЩЕЕ НАПРАВЛЕНИЕ">NEXT</span><strong data-en={next.en} data-ru={next.ru}>{next.en}</strong></a>
   </nav>
 </Discovery>

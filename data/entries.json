@@ -268,7 +268,7 @@
       "source": "https://github.com/y-crdt/y-crdt/blob/main/LICENSE",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-21T07:33:19+00:00"
+        "pushed_at": "2026-12-21T13:33:44+00:00"
       },
       "link_state": "ok"
     },
@@ -318,7 +318,7 @@
       "source": "https://github.com/couchbase/sync_gateway/blob/main/LICENSE",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-18T17:09:19+00:00"
+        "pushed_at": "2026-12-21T12:41:38+00:00"
       },
       "link_state": "ok"
     },
@@ -418,7 +418,7 @@
       "source": "https://rxdb.info/replication.html",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-21T08:15:27+00:00"
+        "pushed_at": "2026-12-21T13:49:26+00:00"
       },
       "link_state": "ok"
     },
@@ -493,7 +493,7 @@
       "source": "https://dxos.org/docs/echo/introduction/",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-21T10:11:04+00:00"
+        "pushed_at": "2026-12-21T13:37:08+00:00"
       },
       "link_state": "ok"
     },
@@ -593,7 +593,7 @@
       "source": "https://jazz.tools/docs/recipes/local-first/how-sync-works",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-21T09:40:22+00:00"
+        "pushed_at": "2026-12-21T13:38:55+00:00"
       },
       "link_state": "ok"
     },
@@ -768,7 +768,7 @@
       "source": "https://github.com/Onmaynec/ForgeDB#readme",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-21T10:19:55+00:00"
+        "pushed_at": "2026-12-21T11:15:36+00:00"
       },
       "link_state": "ok"
     },
@@ -818,7 +818,7 @@
       "source": "https://pglite.dev/docs/sync",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-18T11:40:34+00:00"
+        "pushed_at": "2026-12-21T13:41:20+00:00"
       },
       "link_state": "ok"
     },
@@ -868,7 +868,7 @@
       "source": "https://sqlite.org/copyright.html",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-21T08:54:21+00:00"
+        "pushed_at": "2026-12-21T13:42:18+00:00"
       },
       "link_state": "ok"
     },
@@ -963,7 +963,7 @@
       "source": "https://github.com/holepunchto/hypercore",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-18T20:54:03+00:00"
+        "pushed_at": "2026-12-21T12:33:10+00:00"
       },
       "link_state": "ok"
     },
@@ -1013,7 +1013,7 @@
       "source": "https://github.com/n0-computer/iroh",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-17T13:05:21+00:00"
+        "pushed_at": "2026-12-21T12:52:29+00:00"
       },
       "link_state": "ok"
     },
@@ -1513,7 +1513,7 @@
       "source": "https://actualbudget.org/docs/contributing/project-details/",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-21T08:57:30+00:00"
+        "pushed_at": "2026-12-21T13:48:02+00:00"
       },
       "link_state": "ok"
     },
@@ -1538,7 +1538,7 @@
       "source": "https://github.com/toeverything/AFFiNE",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-21T10:02:15+00:00"
+        "pushed_at": "2026-12-21T11:42:12+00:00"
       },
       "link_state": "ok"
     },
@@ -1613,7 +1613,7 @@
       "source": "https://github.com/excalidraw/excalidraw",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-20T12:13:42+00:00"
+        "pushed_at": "2026-12-21T10:54:24+00:00"
       },
       "link_state": "ok"
     },
@@ -1663,7 +1663,7 @@
       "source": "https://github.com/laurent22/joplin",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-21T08:32:45+00:00"
+        "pushed_at": "2026-12-21T11:56:27+00:00"
       },
       "link_state": "ok"
     },
@@ -1688,7 +1688,7 @@
       "source": "https://github.com/kiwix/kiwix-desktop#readme",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-21T09:15:26+00:00"
+        "pushed_at": "2026-12-21T12:49:45+00:00"
       },
       "link_state": "ok"
     },
@@ -1713,7 +1713,7 @@
       "source": "https://github.com/logseq/logseq",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-21T10:09:18+00:00"
+        "pushed_at": "2026-12-21T13:52:46+00:00"
       },
       "link_state": "ok"
     },
@@ -1738,7 +1738,7 @@
       "source": "https://obsidian.md/help/Files%2Band%2Bfolders/How%2BObsidian%2Bstores%2Bdata",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-21T10:21:21+00:00"
+        "pushed_at": "2026-12-21T13:21:17+00:00"
       },
       "link_state": "ok"
     },
@@ -1763,7 +1763,7 @@
       "source": "https://organicmaps.app/",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-20T22:27:01+00:00"
+        "pushed_at": "2026-12-21T13:46:41+00:00"
       },
       "link_state": "ok"
     },
@@ -1903,7 +1903,7 @@
       "source": "https://github.com/TriliumNext/Trilium",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-21T09:35:56+00:00"
+        "pushed_at": "2026-12-21T13:15:12+00:00"
       },
       "link_state": "ok"
     },

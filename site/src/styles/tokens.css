@@ -1,75 +1,31 @@
-/* Awesome Local-First — canonical design tokens.
-   Components migrate to these semantic tokens in the following redesign stages. */
-:root{
-  color-scheme:light;
-  --atlas-canvas:#F3F1EA;
-  --atlas-surface:#FBFAF6;
-  --atlas-surface-raised:#EAE8DF;
-  --atlas-text:#1B2420;
-  --atlas-text-muted:#626D66;
-  --atlas-border:#D5D8CE;
-  --atlas-identity:#315B4A;
-  --atlas-signal:#D66A45;
-  --atlas-success:#356B50;
-  --atlas-warning:#85551D;
-  --atlas-danger:#A43E36;
-
-  --atlas-font-display:Georgia,"Times New Roman",serif;
-  --atlas-font-body:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-  --atlas-font-mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;
-
-  --atlas-text-xs:.75rem;
-  --atlas-text-sm:.875rem;
-  --atlas-text-base:1rem;
-  --atlas-text-lg:1.125rem;
-  --atlas-text-xl:1.25rem;
-  --atlas-text-2xl:1.75rem;
-  --atlas-text-3xl:clamp(2rem,3vw,2.5rem);
-  --atlas-text-display:clamp(3rem,6.5vw,5.5rem);
-
-  --atlas-space-1:4px;
-  --atlas-space-2:8px;
-  --atlas-space-3:12px;
-  --atlas-space-4:16px;
-  --atlas-space-5:20px;
-  --atlas-space-6:24px;
-  --atlas-space-8:32px;
-  --atlas-space-10:40px;
-  --atlas-space-12:48px;
-  --atlas-space-16:64px;
-  --atlas-space-20:80px;
-  --atlas-space-24:96px;
-
-  --atlas-radius-sm:4px;
-  --atlas-radius-control:6px;
-  --atlas-radius-md:8px;
-  --atlas-radius-lg:12px;
-  --atlas-radius-xl:16px;
-  --atlas-radius-pill:999px;
-
-  --atlas-content-width:1200px;
-  --atlas-reading-width:72ch;
-  --atlas-control-height:44px;
-  --atlas-touch-target:44px;
-  --atlas-focus-width:3px;
-  --atlas-focus-offset:3px;
-  --atlas-shadow-panel:0 8px 28px rgb(23 40 27 / 6%);
+:root {
+  color-scheme: light;
+  --bg: #f9f9fd;
+  --panel: #fff;
+  --text: #19182c;
+  --secondary: #5c6076;
+  --border: #e3e3ed;
+  --accent: #6139df;
+  --tint: #eeeaff;
+  --muted: #f2f3f8;
+  --hero: #f4f2ff;
+  --glow: #e1dbff;
+  --positive: #127452;
+  --mint: #e2f8ee;
+  --shadow: 0 2px 4px #2b206708;
 }
-:root[data-theme=dark]{
-  color-scheme:dark;
-  --atlas-canvas:#111715;
-  --atlas-surface:#19221E;
-  --atlas-surface-raised:#222D27;
-  --atlas-text:#EDF1E9;
-  --atlas-text-muted:#A5B0A7;
-  --atlas-border:#354239;
-  --atlas-identity:#A5C8B2;
-  --atlas-signal:#F09A75;
-  --atlas-success:#91C7A0;
-  --atlas-warning:#E6BC78;
-  --atlas-danger:#F09A91;
-  --atlas-shadow-panel:0 8px 28px rgb(0 0 0 / 22%);
-}
-@media(prefers-reduced-motion:reduce){
-  :root{scroll-behavior:auto}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #11111b;
+  --panel: #1b1c2a;
+  --text: #f4f3ff;
+  --secondary: #b5b6ca;
+  --border: #343449;
+  --accent: #b69aff;
+  --tint: #332955;
+  --muted: #292a3a;
+  --hero: #191827;
+  --glow: #352964;
+  --positive: #79e3b5;
+  --mint: #153831;
 }
