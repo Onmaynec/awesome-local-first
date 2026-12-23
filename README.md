@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**86 entries · 9 categories.**
+**87 entries · 9 categories.**
 
 ## How to suggest a project
 
@@ -25,7 +25,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Local databases](#local-databases) (10)
 - [P2P & networking](#p2p-networking) (11)
 - [Storage & persistence](#storage-persistence) (12)
-- [Applications](#applications) (17)
+- [Applications](#applications) (18)
 - [Developer tools](#developer-tools) (10)
 - [Resources](#resources) (1)
 - [Engine comparison](docs/comparison.md)
@@ -158,6 +158,7 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [Kiwix Reader (Desktop)](https://github.com/kiwix/kiwix-desktop) | Offline reader for Windows and Linux that opens downloaded ZIM snapshots of Wikipedia and other web resources. | n/a | Download or copy ZIM snapshots; no live sync | GPL-3.0 (desktop client); content licenses vary | active |
 | [Logseq (DB version)](https://github.com/logseq/logseq) | Outliner and knowledge graph; database version and new RTC sync are experimental. | unknown | RTC (alpha) | AGPL-3.0 | beta |
 | [Obsidian](https://github.com/obsidianmd/obsidian-releases) | Local Markdown vaults, with optional built-in or external file sync. | unknown | Optional Sync / file sync | Proprietary | active |
+| [OnceBins](https://oncebins.xiaomidi.fun/) | Offline-first browser QR bin inventory scanner and calibrated Avery 5160 / 4x6 thermal label PDF generator backed by local IndexedDB. | n/a | No cloud sync; manual JSON/CSV local backup and export | Proprietary (freemium: free up to 100 items, $39 one-time Pro unlock) | active |
 | [Organic Maps](https://github.com/organicmaps/organicmaps) | Offline maps for Android and iOS: download regions in advance for search, routing, GPS navigation and track recording without a connection. | n/a | Map downloads and updates; optional iCloud backup and sync on iOS | Apache-2.0 (code); separate map data terms | active |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Desktop workspace for coordinating AI agents, with project files, history and outputs stored locally by default. | unknown | Optional cloud sync | MIT | active |
 | [PixelArtHive](https://pixelarthive.com/) | Browser-based pixel-art converter, pixelation and upscaler. Images are processed locally; already-loaded tools can continue processing local or loaded images offline. The site uses Cloudflare Web Analytics, Google Analytics 4 and Microsoft Clarity. | n/a | No data sync; palettes and preferences use browser localStorage. Initial page/tool loading requires a network connection. | Proprietary (site software; no code redistribution grant) | active |
