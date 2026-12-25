@@ -1928,6 +1928,25 @@
       "link_state": "ok"
     },
     {
+      "id": "oncebins",
+      "name": "OnceBins",
+      "category": "applications",
+      "url": "https://oncebins.xiaomidi.fun/",
+      "description": {
+        "en": "Offline-first browser QR bin inventory scanner and calibrated Avery 5160 / 4x6 thermal label PDF generator backed by local IndexedDB.",
+        "ru": "Офлайн-сканер QR-кодов для учёта складских контейнеров и генератор PDF-этикеток Avery 5160 / 4x6 в браузере с локальным хранением в IndexedDB."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "No cloud sync; manual JSON/CSV local backup and export",
+        "ru": "Без облачной синхронизации; локальный экспорт и резервное копирование в JSON/CSV"
+      },
+      "license": "Proprietary (freemium: free up to 100 items, $39 one-time Pro unlock)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://oncebins.xiaomidi.fun/qr-code-inventory-labels"
+    },
+    {
       "id": "any-sync-tools",
       "name": "Any-Sync Tools",
       "category": "developer-tools",
