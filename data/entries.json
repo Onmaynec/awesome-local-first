@@ -1593,6 +1593,26 @@
       "link_state": "ok"
     },
     {
+      "id": "clear835",
+      "name": "Clear835",
+      "category": "applications",
+      "url": "https://clear835.deepfundai.com/",
+      "description": {
+        "en": "Browser-based X12 835/837 remittance and claim workbench with local parsing, EFT/PLB reconciliation and CSV export. The vendor states that input data is processed in memory; no BAA or HIPAA compliance guarantee.",
+        "ru": "Браузерный инструмент для файлов расчётов и требований X12 835/837: локальный разбор, сверка EFT/PLB и экспорт CSV. По заявлению разработчика, входные данные обрабатываются в памяти; без BAA и гарантий соответствия HIPAA."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "No sync or account; designed for offline processing after page load. Offline reopening is unverified.",
+        "ru": "Без синхронизации и учётной записи; рассчитан на обработку без сети после загрузки страницы. Повторный запуск офлайн не подтверждён."
+      },
+      "license": "Proprietary (Free Preview; planned one-time Solo $19.90 / Clinic $29.00)",
+      "stage": "beta",
+      "status": "beta",
+      "source": "https://clear835.deepfundai.com/",
+      "link_state": "ok"
+    },
+    {
       "id": "excalidraw",
       "name": "Excalidraw",
       "category": "applications",

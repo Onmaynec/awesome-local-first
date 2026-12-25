@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**87 entries · 9 categories.**
+**88 entries · 9 categories.**
 
 ## How to suggest a project
 
@@ -25,7 +25,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Local databases](#local-databases) (10)
 - [P2P & networking](#p2p-networking) (11)
 - [Storage & persistence](#storage-persistence) (12)
-- [Applications](#applications) (18)
+- [Applications](#applications) (19)
 - [Developer tools](#developer-tools) (10)
 - [Resources](#resources) (1)
 - [Engine comparison](docs/comparison.md)
@@ -152,6 +152,7 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | [AFFiNE](https://github.com/toeverything/AFFiNE) | Offline-capable workspace for documents, databases and whiteboards. | yes | Optional cloud / self-hosted | MIT + AFFiNE EE License | active |
 | [Anytype (desktop)](https://github.com/anyproto/anytype-ts) | Encrypted knowledge workspace built on local objects and any-sync. | yes | P2P / sync nodes | ASAL-1.0 | active |
 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Offline-capable desktop workspace with a Yrs-based collaborative data layer. | yes | AppFlowy Cloud / self-hosted | AGPL-3.0 | active |
+| [Clear835](https://clear835.deepfundai.com/) | Browser-based X12 835/837 remittance and claim workbench with local parsing, EFT/PLB reconciliation and CSV export. The vendor states that input data is processed in memory; no BAA or HIPAA compliance guarantee. | n/a | No sync or account; designed for offline processing after page load. Offline reopening is unverified. | Proprietary (Free Preview; planned one-time Solo $19.90 / Clinic $29.00) | beta |
 | [Excalidraw](https://github.com/excalidraw/excalidraw) | Sketching whiteboard with browser autosave and an offline PWA. | unknown | Optional live collaboration | MIT | active |
 | [FieldPulse](https://github.com/Onmaynec/FieldPulse) | Field-service PWA for recording work, checklists and photos offline after assignments are loaded. | no | IndexedDB queue; server sync with version conflict detection | MIT | beta |
 | [Joplin (clients)](https://github.com/laurent22/joplin) | Offline-first notes and tasks; supports several sync targets and E2EE. | unknown | Optional server / cloud storage | AGPL-3.0-or-later | active |
