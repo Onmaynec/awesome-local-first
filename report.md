@@ -1,7 +1,7 @@
 # Link check / Проверка ссылок
 
 Checked / Проверено: 2026-12-25 (UTC)
-Entries / Записи: 87
+Entries / Записи: 88
 Findings / Замечания: 0
 
 No findings / Замечаний нет.
