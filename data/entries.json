@@ -1613,6 +1613,26 @@
       "link_state": "ok"
     },
     {
+      "id": "dailyvox",
+      "name": "DailyVox",
+      "category": "applications",
+      "url": "https://getdailyvox.com/",
+      "repo": "intrepidkarthi/dailyvox",
+      "description": {
+        "en": "Voice journal for iPhone, iPad and Android: entries are recorded and transcribed on the device and stored locally, with no account or server. The Android app requests no internet permission.",
+        "ru": "Голосовой дневник для iPhone, iPad и Android: записи делаются и расшифровываются на устройстве и хранятся локально, без учётной записи и сервера. Приложение для Android не запрашивает доступ к интернету."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "No server; optional iCloud sync between the user's own Apple devices (off by default); no sync on Android, encrypted backup file to move devices",
+        "ru": "Без сервера; опциональная синхронизация через iCloud между собственными устройствами Apple (по умолчанию выключена); на Android синхронизации нет, перенос через зашифрованную резервную копию"
+      },
+      "license": "MIT (app code); Twin engine proprietary",
+      "stage": "active",
+      "status": "active",
+      "source": "https://getdailyvox.com/privacy"
+    },
+    {
       "id": "excalidraw",
       "name": "Excalidraw",
       "category": "applications",
