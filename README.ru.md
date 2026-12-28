@@ -10,7 +10,7 @@
 
 Данные на устройстве должны оставаться полезными без сети. Синхронизация — не обязательное условие для работы. Здесь можно сравнить подходы, а не только собрать закладки: у каждой записи есть сведения о конфликтах, синхронизации, лицензии и состоянии проекта.
 
-**88 записей · 9 категорий.**
+**89 записей · 9 категорий.**
 
 ## Как предложить проект
 
@@ -25,7 +25,7 @@
 - [Локальные базы данных](#local-databases) (10)
 - [P2P и сети](#p2p-networking) (11)
 - [Хранение и сохранность данных](#storage-persistence) (12)
-- [Приложения](#applications) (19)
+- [Приложения](#applications) (20)
 - [Инструменты разработчика](#developer-tools) (10)
 - [Ресурсы](#resources) (1)
 - [Сравнение движков](docs/comparison.ru.md)
@@ -159,6 +159,7 @@
 | [Kiwix Reader (Desktop)](https://github.com/kiwix/kiwix-desktop) | Офлайн-читалка для Windows и Linux: открывает заранее скачанные ZIM-снимки Википедии и других веб-ресурсов. | n/a | Загрузка или копирование ZIM-снимков; без непрерывной синхронизации | GPL-3.0 (desktop client); content licenses vary | active |
 | [Logseq (DB version)](https://github.com/logseq/logseq) | Аутлайнер и граф знаний; версия с БД и новый RTC экспериментальны. | unknown | RTC (alpha) | AGPL-3.0 | beta |
 | [Obsidian](https://github.com/obsidianmd/obsidian-releases) | Локальные хранилища Markdown с опциональной встроенной или внешней синхронизацией. | unknown | Опциональная Sync / файлы | Proprietary | active |
+| [OnceBill](https://oncebill.xiaomidi.fun/) | Офлайн-PWA в браузере для счетов и смет подрядчиков с локальным хранением в IndexedDB, точными расчётами в целых центах и печатью PDF. | n/a | Без облачной синхронизации; локальное резервное копирование/восстановление в JSON и печать в PDF | Proprietary (freemium: free tier locally in browser, optional $29 one-time 3-device 1.x Pro unlock) | active |
 | [OnceBins](https://oncebins.xiaomidi.fun/) | Офлайн-сканер QR-кодов для учёта складских контейнеров и генератор PDF-этикеток Avery 5160 / 4x6 в браузере с локальным хранением в IndexedDB. | n/a | Без облачной синхронизации; локальный экспорт и резервное копирование в JSON/CSV | Proprietary (freemium: free up to 100 items, $39 one-time Pro unlock) | active |
 | [Organic Maps](https://github.com/organicmaps/organicmaps) | Карты для Android и iOS: после загрузки региона поиск, маршруты, GPS-навигация и запись треков работают без сети. | n/a | Загрузка и обновление карт; опциональные копирование и синхронизация через iCloud на iOS | Apache-2.0 (code); separate map data terms | active |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Рабочая среда для координации ИИ-агентов. Файлы проектов, история и результаты по умолчанию хранятся на устройстве. | unknown | Опциональная облачная синхронизация | MIT | active |
