@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**88 entries · 9 categories.**
+**89 entries · 9 categories.**
 
 ## How to suggest a project
 
@@ -25,7 +25,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Local databases](#local-databases) (10)
 - [P2P & networking](#p2p-networking) (11)
 - [Storage & persistence](#storage-persistence) (12)
-- [Applications](#applications) (19)
+- [Applications](#applications) (20)
 - [Developer tools](#developer-tools) (10)
 - [Resources](#resources) (1)
 - [Engine comparison](docs/comparison.md)
