@@ -1948,6 +1948,27 @@
       "link_state": "ok"
     },
     {
+      "id": "pin",
+      "name": "Pin",
+      "category": "applications",
+      "url": "https://github.com/Sonnik73/Pin",
+      "repo": "Sonnik73/Pin",
+      "description": {
+        "en": "Offline planner for Android and Windows with recurring tasks, habits, notes, a restorable archive, and Markdown export.",
+        "ru": "Офлайн-планировщик для Android и Windows с повторяющимися задачами, привычками, заметками, восстановлением из архива и экспортом в Markdown."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "Optional Google Drive or user-controlled planner archive. Concurrent edits merge by field, with a choice for conflicting changes.",
+        "ru": "Опционально Google Диск или общий архив под контролем пользователя. Независимые правки объединяются по полям, конфликтующие можно сравнить вручную."
+      },
+      "license": "GPL-3.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/Sonnik73/Pin/blob/dev/docs/PRIVACY.md",
+      "link_state": "ok"
+    },
+    {
       "id": "any-sync-tools",
       "name": "Any-Sync Tools",
       "category": "developer-tools",
