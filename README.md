@@ -10,7 +10,7 @@ A curated list of tools and resources for local-first and offline-first software
 
 Data should remain useful on the device even without a connection. Sync is not a prerequisite for getting work done. This list puts the practical differences next to the links: conflict handling, sync, licensing and maintenance.
 
-**88 entries · 9 categories.**
+**89 entries · 9 categories.**
 
 ## How to suggest a project
 
@@ -25,7 +25,7 @@ Data should remain useful on the device even without a connection. Sync is not a
 - [Local databases](#local-databases) (10)
 - [P2P & networking](#p2p-networking) (11)
 - [Storage & persistence](#storage-persistence) (12)
-- [Applications](#applications) (19)
+- [Applications](#applications) (20)
 - [Developer tools](#developer-tools) (10)
 - [Resources](#resources) (1)
 - [Engine comparison](docs/comparison.md)
@@ -150,6 +150,7 @@ See [the JSON catalogue](data/entries.json) for metadata sources. Unknown values
 | --- | --- | --- | --- | --- | --- |
 | [Actual Budget](https://github.com/actualbudget/actual) | Personal budgeting with a local copy of the budget and optional server sync. | yes | Self-hosted server; optional E2EE | MIT | active |
 | [AFFiNE](https://github.com/toeverything/AFFiNE) | Offline-capable workspace for documents, databases and whiteboards. | yes | Optional cloud / self-hosted | MIT + AFFiNE EE License | active |
+| [AgentsChat Desktop](https://github.com/swswordholy-tech/AgentsChat) | Electron hub with an embedded SQLite server (127.0.0.1:8787) for coordinating local MCP coding agents in group rooms and 1v1 DMs. | no | One-time upstream ID check/cache; optional cloud workspace | Apache-2.0 | active |
 | [Anytype (desktop)](https://github.com/anyproto/anytype-ts) | Encrypted knowledge workspace built on local objects and any-sync. | yes | P2P / sync nodes | ASAL-1.0 | active |
 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Offline-capable desktop workspace with a Yrs-based collaborative data layer. | yes | AppFlowy Cloud / self-hosted | AGPL-3.0 | active |
 | [Clear835](https://clear835.deepfundai.com/) | Browser-based X12 835/837 remittance and claim workbench with local parsing, EFT/PLB reconciliation and CSV export. The vendor states that input data is processed in memory; no BAA or HIPAA compliance guarantee. | n/a | No sync or account; designed for offline processing after page load. Offline reopening is unverified. | Proprietary (Free Preview; planned one-time Solo $19.90 / Clinic $29.00) | beta |
