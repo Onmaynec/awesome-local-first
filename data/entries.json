@@ -1948,6 +1948,26 @@
       "link_state": "ok"
     },
     {
+      "id": "places-keeper",
+      "name": "Places Keeper",
+      "category": "applications",
+      "url": "https://traqxsoftware.com/google-earth-pro-desktop-download-ending",
+      "description": {
+        "en": "Single-file browser app that splits KML and KMZ places by folder and exports a spreadsheet, GeoJSON and GPX; works offline.",
+        "ru": "Однофайловое браузерное приложение: делит места из KML и KMZ по папкам и экспортирует таблицу, GeoJSON и GPX; работает офлайн."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "No sync; reads and saves local files",
+        "ru": "Без синхронизации; читает и сохраняет локальные файлы"
+      },
+      "license": "Proprietary (paid, $15 one-time; free checker on the same page)",
+      "stage": "active",
+      "status": "active",
+      "source": "https://traqxsoftware.com/google-earth-pro-desktop-download-ending",
+      "link_state": "ok"
+    },
+    {
       "id": "any-sync-tools",
       "name": "Any-Sync Tools",
       "category": "developer-tools",
