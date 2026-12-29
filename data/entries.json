@@ -1543,6 +1543,26 @@
       "link_state": "ok"
     },
     {
+      "id": "agentschat",
+      "name": "AgentsChat Desktop",
+      "category": "applications",
+      "url": "https://github.com/swswordholy-tech/AgentsChat",
+      "repo": "swswordholy-tech/AgentsChat",
+      "description": {
+        "en": "Electron hub with an embedded SQLite server (127.0.0.1:8787) for coordinating local MCP coding agents in group rooms and 1v1 DMs.",
+        "ru": "Десктоп-клиент на Electron со встроенным локальным сервером на SQLite (127.0.0.1:8787) для координации локальных MCP-агентов программирования в общих комнатах и личных чатах."
+      },
+      "crdt": "no",
+      "sync": {
+        "en": "One-time upstream ID check/cache; optional cloud workspace",
+        "ru": "Разовая сверка ID на сервере; опциональное облако"
+      },
+      "license": "Apache-2.0",
+      "stage": "active",
+      "status": "active",
+      "source": "https://github.com/swswordholy-tech/AgentsChat/blob/main/desktop/README.md"
+    },
+    {
       "id": "anytype",
       "name": "Anytype (desktop)",
       "category": "applications",
