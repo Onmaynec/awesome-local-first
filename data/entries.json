@@ -1813,6 +1813,46 @@
       "link_state": "ok"
     },
     {
+      "id": "bunny-cleaner-heic",
+      "name": "Bunny Cleaner HEIC to JPG",
+      "category": "applications",
+      "url": "https://bunnycleaner.com/heic-to-jpg/",
+      "description": {
+        "en": "Converts up to ten HEIC or HEIF images on the device. Save individual JPEGs or a ZIP archive.",
+        "ru": "Преобразует до десяти снимков HEIC или HEIF на устройстве. Результат можно сохранить отдельными файлами JPEG или одним архивом ZIP."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "No file sync. Internet access is needed to load the web tool.",
+        "ru": "Без синхронизации файлов. Для загрузки инструмента нужен интернет."
+      },
+      "license": "unknown",
+      "stage": "active",
+      "status": "active",
+      "source": "https://bunnycleaner.com/heic-to-jpg/",
+      "link_state": "ok"
+    },
+    {
+      "id": "bunny-sign-pdf",
+      "name": "Bunny Sign PDF",
+      "category": "applications",
+      "url": "https://sign.bunnypdf.com/sign-pdf/",
+      "description": {
+        "en": "Places a drawn signature or text on a PDF locally and saves a copy. The visible mark has no digital certificate.",
+        "ru": "Добавляет нарисованную подпись или текст в PDF на устройстве и сохраняет копию. У видимой подписи нет цифрового сертификата."
+      },
+      "crdt": "n/a",
+      "sync": {
+        "en": "No file sync. Internet access is needed to load the web tool.",
+        "ru": "Без синхронизации файлов. Для загрузки инструмента нужен интернет."
+      },
+      "license": "unknown",
+      "stage": "active",
+      "status": "active",
+      "source": "https://sign.bunnypdf.com/sign-pdf/",
+      "link_state": "ok"
+    },
+    {
       "id": "pixelarthive",
       "name": "PixelArtHive",
       "category": "applications",
